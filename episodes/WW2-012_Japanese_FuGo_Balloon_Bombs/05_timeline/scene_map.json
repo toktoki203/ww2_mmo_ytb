@@ -1,0 +1,53 @@
+{
+  "episode_id": "WW2-012",
+  "acts": [
+    {
+      "name": "Act 1 - Silent Paper Spheres Drift Out of the Stratosphere",
+      "start": 0.0,
+      "scenes": ["04_visuals/scene_01.png", "04_visuals/scene_07.png", "04_visuals/scene_01.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 2 - Doolittle Raid Revenge and Discovering the Jet Stream",
+      "start": 108.24,
+      "scenes": ["04_visuals/scene_02.png", "04_visuals/scene_03.png", "04_visuals/scene_02.png"],
+      "fade_black_out": false
+    },
+    {
+      "name": "Act 3 - Mulberry Washi Paper and Schoolgirl Factories",
+      "start": 235.34,
+      "scenes": ["04_visuals/scene_04.png", "04_visuals/scene_03.png", "04_visuals/scene_04.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 4 - The Automatic Sandbag Ballast Brain",
+      "start": 327.57,
+      "scenes": ["04_visuals/scene_05.png", "04_visuals/scene_01.png", "04_visuals/scene_05.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 5 - Launching 9,300 Balloons Across the Pacific Ocean",
+      "start": 441.83,
+      "scenes": ["04_visuals/scene_06.png", "04_visuals/scene_07.png", "04_visuals/scene_06.png", "04_visuals/scene_01.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 6 - Sandbag Geology, Interceptors, and the News Blackout",
+      "start": 627.02,
+      "scenes": ["04_visuals/scene_08.png", "04_visuals/scene_12.png", "04_visuals/scene_09.png", "04_visuals/scene_08.png", "04_visuals/scene_12.png", "04_visuals/scene_09.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 7 - A Paper Balloon Shuts Down Hanford Nuclear Reactors",
+      "start": 880.22,
+      "scenes": ["04_visuals/scene_10.png", "04_visuals/scene_01.png", "04_visuals/scene_10.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 8 - The Bly, Oregon Tragedy and Postwar Reconciliation",
+      "start": 959.83,
+      "scenes": ["04_visuals/scene_11.png", "04_visuals/scene_07.png", "04_visuals/scene_11.png", "04_visuals/scene_04.png", "04_visuals/scene_11.png"],
+      "fade_black_out": false
+    }
+  ]
+}

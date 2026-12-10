@@ -1,0 +1,163 @@
+{
+  "channel": "Know_About_History",
+  "channel_handle": "@know_about_history",
+  "channel_id": "UCdWogGpeerFYFMMwFrdcK1w",
+  "schedule_rule": {
+    "pattern": "alternating_daily",
+    "slot_odd": {
+      "label": "East Coast US Pre-Dinner / Sydney Morning",
+      "est": "15:00 EST",
+      "vietnam_ict": "03:00 ICT (next calendar day)",
+      "utc": "20:00Z"
+    },
+    "slot_even": {
+      "label": "West Coast US Evening / Post-Dinner",
+      "est": "21:00 EST (18:00 PST)",
+      "vietnam_ict": "09:00 ICT (next calendar day)",
+      "utc": "02:00Z"
+    },
+    "note": "Exact publishAt timestamps are anchored sequentially once each episode's final MP4 passes full QC and receives Brian audio. Never upload unverified videos."
+  },
+  "queue": [
+    {
+      "order": 1,
+      "episode_id": "WW2-006",
+      "slug": "Operation_Mincemeat",
+      "title": "How a Dead Man Fooled German Intelligence — Operation Mincemeat (1943)",
+      "score": 98.0,
+      "slot": "odd_0300_VN_1500_EST",
+      "target_publish_at_utc": "2026-12-08T20:00:00Z",
+      "target_publish_vn": "2026-12-09 03:00 ICT",
+      "status": "scheduled",
+      "video_id": "m202UdBfXjQ",
+      "watch_url": "https://www.youtube.com/watch?v=m202UdBfXjQ",
+      "studio_url": "https://studio.youtube.com/video/m202UdBfXjQ/edit"
+    },
+    {
+      "order": 2,
+      "episode_id": "WW2-007",
+      "slug": "Boeing_Wonderland_Fake_Town",
+      "title": "Why America Built a Fake Town on Top of a B-17 Bomber Factory During WWII",
+      "score": 96.0,
+      "slot": "even_0900_VN_2100_EST",
+      "target_publish_at_utc": "2026-12-10T02:00:00Z",
+      "target_publish_vn": "2026-12-10 09:00 ICT",
+      "status": "scheduled",
+      "video_id": "0lZDql_xoSM",
+      "watch_url": "https://www.youtube.com/watch?v=0lZDql_xoSM",
+      "studio_url": "https://studio.youtube.com/video/0lZDql_xoSM/edit"
+    },
+    {
+      "order": 3,
+      "episode_id": "WW2-008",
+      "slug": "Colditz_Castle_Glider",
+      "title": "The \"Escape-Proof\" Castle: How POWs Built a Plane in the Roof",
+      "score": 97.0,
+      "slot": "odd_0300_VN_1500_EST",
+      "target_publish_at_utc": "2026-12-10T20:00:00Z",
+      "target_publish_vn": "2026-12-11 03:00 ICT",
+      "status": "scheduled",
+      "video_id": "c1cJweJxN_M",
+      "watch_url": "https://www.youtube.com/watch?v=c1cJweJxN_M",
+      "studio_url": "https://studio.youtube.com/video/c1cJweJxN_M/edit"
+    },
+    {
+      "order": 4,
+      "episode_id": "WW2-009",
+      "slug": "Operation_Bernhard_Counterfeit",
+      "title": "£134 Million in Fake Cash: Hitler's Secret War on the Pound",
+      "score": 96.0,
+      "slot": "even_0900_VN_2100_EST",
+      "target_publish_at_utc": "2026-12-12T02:00:00Z",
+      "target_publish_vn": "2026-12-12 09:00 ICT",
+      "status": "scheduled",
+      "video_id": "N0aM8RUy2q4",
+      "watch_url": "https://www.youtube.com/watch?v=N0aM8RUy2q4",
+      "studio_url": "https://studio.youtube.com/video/N0aM8RUy2q4/edit"
+    },
+    {
+      "order": 5,
+      "episode_id": "WW2-010",
+      "slug": "Battle_for_Castle_Itter",
+      "title": "1 Sherman vs the Waffen-SS: When US and German Troops Teamed Up",
+      "score": 94.0,
+      "slot": "odd_0300_VN_1500_EST",
+      "target_publish_at_utc": "2026-12-12T20:00:00Z",
+      "target_publish_vn": "2026-12-13 03:00 ICT",
+      "status": "scheduled",
+      "video_id": "yZPlU5dWuXM",
+      "watch_url": "https://www.youtube.com/watch?v=yZPlU5dWuXM",
+      "studio_url": "https://studio.youtube.com/video/yZPlU5dWuXM/edit"
+    },
+    {
+      "order": 6,
+      "episode_id": "WW2-011",
+      "slug": "Operation_PLUTO_Channel_Pipelines",
+      "title": "1 Million Gallons a Day: The Underwater Pipes That Fueled D-Day",
+      "score": 95.0,
+      "slot": "even_0900_VN_2100_EST",
+      "target_publish_at_utc": "2026-12-14T02:00:00Z",
+      "target_publish_vn": "2026-12-14 09:00 ICT",
+      "status": "scheduled",
+      "video_id": "zJRtUITEU9Q",
+      "watch_url": "https://www.youtube.com/watch?v=zJRtUITEU9Q",
+      "studio_url": "https://studio.youtube.com/video/zJRtUITEU9Q/edit"
+    },
+    {
+      "order": 7,
+      "episode_id": "WW2-012",
+      "slug": "Japanese_FuGo_Balloon_Bombs",
+      "title": "9,300 Paper Bombs: Japan's Silent Weapon That Reached the US",
+      "score": 95.0,
+      "slot": "odd_0300_VN_1500_EST",
+      "target_publish_at_utc": "2026-12-14T20:00:00Z",
+      "target_publish_vn": "2026-12-15 03:00 ICT",
+      "status": "scheduled",
+      "video_id": "BKVXnJ-sw4c",
+      "watch_url": "https://www.youtube.com/watch?v=BKVXnJ-sw4c",
+      "studio_url": "https://studio.youtube.com/video/BKVXnJ-sw4c/edit"
+    },
+    {
+      "order": 8,
+      "episode_id": "WW2-013",
+      "slug": "US_Navy_Ice_Cream_Barge",
+      "title": "The $1 Million Concrete Ship: Why Japan Knew the War Was Lost",
+      "score": 91.0,
+      "slot": "even_0900_VN_2100_EST",
+      "target_publish_at_utc": "2026-12-16T02:00:00Z",
+      "target_publish_vn": "2026-12-16 09:00 ICT",
+      "status": "scheduled",
+      "video_id": "CLTwHDhzWzU",
+      "watch_url": "https://www.youtube.com/watch?v=CLTwHDhzWzU",
+      "studio_url": "https://studio.youtube.com/video/CLTwHDhzWzU/edit"
+    },
+    {
+      "order": 9,
+      "episode_id": "WW2-014",
+      "slug": "Operation_Gunnerside_Heavy_Water",
+      "title": "6 Skiers vs Hitler's Nuke: The Raid That Fired Zero Shots",
+      "score": 95.0,
+      "slot": "odd_0300_VN_1500_EST",
+      "target_publish_at_utc": "2026-12-16T20:00:00Z",
+      "target_publish_vn": "2026-12-17 03:00 ICT",
+      "status": "scheduled",
+      "video_id": "QK2_r0hTr4E",
+      "watch_url": "https://www.youtube.com/watch?v=QK2_r0hTr4E",
+      "studio_url": "https://studio.youtube.com/video/QK2_r0hTr4E/edit"
+    },
+    {
+      "order": 10,
+      "episode_id": "WW2-015",
+      "slug": "Altaussee_Salt_Mine_Monuments_Men",
+      "title": "8 Bombs Under the Mountain: The Race to Save 6,500 Masterpieces",
+      "score": 95.0,
+      "slot": "even_0900_VN_2100_EST",
+      "target_publish_at_utc": "2026-12-18T02:00:00Z",
+      "target_publish_vn": "2026-12-18 09:00 ICT",
+      "status": "scheduled",
+      "video_id": "vdyhV28n8o0",
+      "watch_url": "https://www.youtube.com/watch?v=vdyhV28n8o0",
+      "studio_url": "https://studio.youtube.com/video/vdyhV28n8o0/edit"
+    }
+  ]
+}

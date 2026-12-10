@@ -1,0 +1,59 @@
+{
+  "episode_id": "WW2-007",
+  "acts": [
+    {
+      "name": "Act 1 - The Fake Suburb on Top of a Bomber Factory",
+      "start": 0.0,
+      "scenes": ["04_visuals/scene_01.png", "04_visuals/scene_04.png", "04_visuals/scene_08.png", "04_visuals/scene_01.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 2 - West Coast Panic After Pearl Harbor",
+      "start": 90.41,
+      "scenes": ["04_visuals/scene_02.png", "04_visuals/scene_05.png", "04_visuals/scene_02.png", "04_visuals/scene_03.png"],
+      "fade_black_out": false
+    },
+    {
+      "name": "Act 3 - Real Submarine Attacks on the Pacific Coast",
+      "start": 212.12,
+      "scenes": ["04_visuals/scene_03.png", "04_visuals/scene_02.png", "04_visuals/scene_03.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 4 - Why Boeing Plant Two Was a Giant Bullseye",
+      "start": 297.92,
+      "scenes": ["04_visuals/scene_04.png", "04_visuals/scene_05.png", "04_visuals/scene_04.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 5 - Hollywood Joins the Army Corps of Engineers",
+      "start": 369.52,
+      "scenes": ["04_visuals/scene_06.png", "04_visuals/scene_05.png", "04_visuals/scene_06.png", "04_visuals/scene_07.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 6 - Major John Detlie and Building Boeing Wonderland",
+      "start": 534.61,
+      "scenes": ["04_visuals/scene_06.png", "04_visuals/scene_07.png", "04_visuals/scene_08.png", "04_visuals/scene_01.png", "04_visuals/scene_07.png", "04_visuals/scene_08.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 7 - Thirty Thousand Workers Beneath the Plywood Town",
+      "start": 775.99,
+      "scenes": ["04_visuals/scene_04.png", "04_visuals/scene_09.png", "04_visuals/scene_04.png", "04_visuals/scene_09.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 8 - The Lost Aerial Film Roll and Confused Pilots",
+      "start": 888.83,
+      "scenes": ["04_visuals/scene_10.png", "04_visuals/scene_01.png", "04_visuals/scene_10.png", "04_visuals/scene_05.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 9 - June 1945 Reveal, Dismantling, and Historical Verdict",
+      "start": 1020.71,
+      "scenes": ["04_visuals/scene_11.png", "04_visuals/scene_12.png", "04_visuals/scene_01.png", "04_visuals/scene_11.png", "04_visuals/scene_12.png"],
+      "fade_black_out": false
+    }
+  ]
+}

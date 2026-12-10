@@ -1,0 +1,28 @@
+{
+  "uploaded_at_utc": "2026-12-08T08:30:41+00:00",
+  "channel": {
+    "channel_id": "UCdWogGpeerFYFMMwFrdcK1w",
+    "title": "Know_About_History",
+    "custom_url": "@know_about_history",
+    "subscriber_count": "42",
+    "video_count": "116",
+    "expected_channel": "know_about_history",
+    "channel_matched": true
+  },
+  "video_id": "m202UdBfXjQ",
+  "watch_url": "https://www.youtube.com/watch?v=m202UdBfXjQ",
+  "studio_url": "https://studio.youtube.com/video/m202UdBfXjQ/edit",
+  "privacy_status": "private",
+  "publish_at": "2026-12-08T20:00:00Z",
+  "title": "How a Dead Man Fooled German Intelligence — Operation Mincemeat (1943)",
+  "tag_count": 20,
+  "thumbnail_uploaded": true,
+  "captions_uploaded": false,
+  "source_video": {
+    "path": "/home/antigravity/toktoki203/ww2_mmo_ytb/episodes/WW2-006_Operation_Mincemeat/06_video/final.mp4",
+    "size_mb": 1136.73,
+    "duration_sec": 2465.62,
+    "resolution": "1920x1080",
+    "faststart": true
+  }
+}

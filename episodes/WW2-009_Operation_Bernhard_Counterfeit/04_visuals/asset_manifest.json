@@ -1,0 +1,86 @@
+{
+  "provider": "openai",
+  "model": "gpt-image-2.6-flare",
+  "quality": "medium",
+  "color_mode": "pure_monochrome_grayscale_R_eq_G_eq_B",
+  "total": 12,
+  "failed": 0,
+  "assets": [
+    {
+      "id": "scene_01",
+      "file": "scene_01.png",
+      "status": "cached",
+      "path": "episodes/WW2-009_Operation_Bernhard_Counterfeit/04_visuals/scene_01.png"
+    },
+    {
+      "id": "scene_02",
+      "file": "scene_02.png",
+      "status": "cached",
+      "path": "episodes/WW2-009_Operation_Bernhard_Counterfeit/04_visuals/scene_02.png"
+    },
+    {
+      "id": "scene_03",
+      "file": "scene_03.png",
+      "status": "cached",
+      "path": "episodes/WW2-009_Operation_Bernhard_Counterfeit/04_visuals/scene_03.png"
+    },
+    {
+      "id": "scene_04",
+      "file": "scene_04.png",
+      "status": "cached",
+      "path": "episodes/WW2-009_Operation_Bernhard_Counterfeit/04_visuals/scene_04.png"
+    },
+    {
+      "id": "scene_05",
+      "file": "scene_05.png",
+      "status": "cached",
+      "path": "episodes/WW2-009_Operation_Bernhard_Counterfeit/04_visuals/scene_05.png"
+    },
+    {
+      "id": "scene_06",
+      "file": "scene_06.png",
+      "status": "cached",
+      "path": "episodes/WW2-009_Operation_Bernhard_Counterfeit/04_visuals/scene_06.png"
+    },
+    {
+      "id": "scene_07",
+      "file": "scene_07.png",
+      "status": "cached",
+      "path": "episodes/WW2-009_Operation_Bernhard_Counterfeit/04_visuals/scene_07.png"
+    },
+    {
+      "id": "scene_08",
+      "file": "scene_08.png",
+      "status": "cached",
+      "path": "episodes/WW2-009_Operation_Bernhard_Counterfeit/04_visuals/scene_08.png"
+    },
+    {
+      "id": "scene_09",
+      "file": "scene_09.png",
+      "status": "generated",
+      "path": "episodes/WW2-009_Operation_Bernhard_Counterfeit/04_visuals/scene_09.png",
+      "max_rgb_chroma_diff": 0,
+      "size": null
+    },
+    {
+      "id": "scene_10",
+      "file": "scene_10.png",
+      "status": "cached",
+      "path": "episodes/WW2-009_Operation_Bernhard_Counterfeit/04_visuals/scene_10.png"
+    },
+    {
+      "id": "scene_11",
+      "file": "scene_11.png",
+      "status": "cached",
+      "path": "episodes/WW2-009_Operation_Bernhard_Counterfeit/04_visuals/scene_11.png"
+    },
+    {
+      "id": "scene_12",
+      "file": "scene_12.png",
+      "status": "generated",
+      "path": "episodes/WW2-009_Operation_Bernhard_Counterfeit/04_visuals/scene_12.png",
+      "max_rgb_chroma_diff": 0,
+      "size": null
+    }
+  ]
+}

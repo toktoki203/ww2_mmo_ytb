@@ -1,0 +1,16 @@
+# WW2-006 Image Prompts — Operation Mincemeat (1943)
+
+All 12 assets use the locked pure black-and-white monochrome copperplate ink engraving template from `VISUAL_STYLE_GUIDE.md` and MUST be post-processed via `pipeline/normalize_visual.py` to guarantee `max_rgb_chroma_diff == 0`, zero borders, and authentic subtle archival print texture.
+
+1. **scene_01.png** (`GENERATED & NORMALIZED`) — Morning of April 30, 1943 off La Bota beach near Huelva, Spain: Spanish sardine fisherman in wooden rowboat discovering floating Royal Marines officer in trench coat & Mae West life jacket with chained black briefcase.
+2. **scene_02.png** (`GENERATED & NORMALIZED — note: minor text on chart, consider regenerating once quota resets`) — Early 1943 Whitehall underground war room: British Navy & Army officers studying Mediterranean charts with dividers under shaded lamps.
+3. **scene_03.png** (`GENERATED & NORMALIZED`) — Winter 1943 London MI5/NID office: Royal Navy lieutenant commander and tall bespectacled RAF officer examining dossiers across desk with typewriter, rotary phone, and filing cabinets.
+4. **scene_04.png** (`PENDING IMAGE QUOTA`) — January 1943 Hackney municipal mortuary corridor: heavy riveted steel cold-storage doors, wall dial thermometer, enamel lamp, austere respectful atmosphere.
+5. **scene_05.png** (`PENDING IMAGE QUOTA`) — April 1943 London tabletop close-up of Major Martin's "pocket litter": worn khaki sleeve, leather wallet, blank identity pass, theater stubs, keys, matches, silver St. Christopher medallion, unprinted envelopes (no legible text).
+6. **scene_06.png** (`PENDING IMAGE QUOTA`) — April 1943 Admiralty desk close-up: black leather official briefcase secured by leather-sheathed courier chain looped to a trench coat belt, beside wax seal stamp and brass lamp.
+7. **scene_07.png** (`PENDING IMAGE QUOTA`) — Night of April 18–19, 1943 at Holy Loch / Greenock, Scotland: foggy naval harbor with British S-class submarine moored beside a tender while officers load a long steel canister onto the wet deck.
+8. **scene_08.png** (`PENDING IMAGE QUOTA`) — Pre-dawn 04:15 April 30, 1943 off Huelva, Spain: surfaced British submarine in dark coastal swell; silhouettes of officers on forward casing lowering life-jacketed figure toward distant faint Spanish shore.
+9. **scene_09.png** (`PENDING IMAGE QUOTA`) — May 1943 shuttered Madrid intelligence office: gloved hands using a slender steel rod to roll a damp letter out of an intact wax-sealed envelope under an overhead lamp beside a vintage bellows copying camera.
+10. **scene_10.png** (`PENDING IMAGE QUOTA`) — May 1943 Berlin German High Command conference room: Wehrmacht staff officers in 1943 uniforms standing around an expansive European map table with division markers positioned toward Greece and the Balkans beneath tall neoclassical windows.
+11. **scene_11.png** (`PENDING IMAGE QUOTA`) — Dawn July 10, 1943 Operation Husky: wide maritime view of the Allied amphibious invasion armada — landing craft, destroyers, and transports crossing choppy Mediterranean waters toward the rugged hills of Sicily.
+12. **scene_12.png** (`PENDING IMAGE QUOTA`) — Quiet Spanish coastal cemetery in Huelva: weathered white marble military headstone framed by cypress trees, low stone wall, and soft overcast sky (no readable inscription).

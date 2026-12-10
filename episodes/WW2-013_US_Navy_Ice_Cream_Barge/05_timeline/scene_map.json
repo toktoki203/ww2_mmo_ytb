@@ -1,0 +1,47 @@
+{
+  "episode_id": "WW2-013",
+  "acts": [
+    {
+      "name": "Act 1 - The Concrete Floating Ice Cream Factory at Ulithi",
+      "start": 0.0,
+      "scenes": ["04_visuals/scene_01.png", "04_visuals/scene_09.png", "04_visuals/scene_01.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 2 - General Order 99: How Prohibition Made the Navy Dry",
+      "start": 120.53,
+      "scenes": ["04_visuals/scene_02.png", "04_visuals/scene_03.png", "04_visuals/scene_04.png", "04_visuals/scene_03.png"],
+      "fade_black_out": false
+    },
+    {
+      "name": "Act 3 - Eating Ice Cream Out of Helmets on the Sinking Lexington",
+      "start": 290.42,
+      "scenes": ["04_visuals/scene_05.png", "04_visuals/scene_04.png", "04_visuals/scene_05.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 4 - Pilot Rescue Ransoms and Airborne Operation Freeze",
+      "start": 394.96,
+      "scenes": ["04_visuals/scene_06.png", "04_visuals/scene_07.png", "04_visuals/scene_06.png", "04_visuals/scene_07.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 5 - Building a Million-Dollar Concrete Refrigeration Barge",
+      "start": 600.43,
+      "scenes": ["04_visuals/scene_08.png", "04_visuals/scene_09.png", "04_visuals/scene_08.png", "04_visuals/scene_09.png"],
+      "fade_black_out": false
+    },
+    {
+      "name": "Act 6 - Ten Gallons Every Seven Minutes Across the Pacific",
+      "start": 805.38,
+      "scenes": ["04_visuals/scene_09.png", "04_visuals/scene_10.png", "04_visuals/scene_01.png", "04_visuals/scene_11.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 7 - The Psychological Shock to Japan and Lasting Legacy",
+      "start": 982.34,
+      "scenes": ["04_visuals/scene_11.png", "04_visuals/scene_12.png", "04_visuals/scene_01.png", "04_visuals/scene_12.png"],
+      "fade_black_out": false
+    }
+  ]
+}

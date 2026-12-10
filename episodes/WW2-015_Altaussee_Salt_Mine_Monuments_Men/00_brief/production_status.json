@@ -1,0 +1,26 @@
+{
+  "episode_id": "WW2-015",
+  "title": "How a Small Team of Art Historians Rescued Europe's Treasures From a Rigged Salt Mine",
+  "updated_at_utc": "2026-12-08T11:01:34+00:00",
+  "stages": {
+    "competitor_research": "pending",
+    "historical_research": "pending",
+    "fact_check": "pending",
+    "scriptwriting": "pending",
+    "script_qc": "pending",
+    "audio_generation_or_intake": "pending",
+    "audio_qc": "pending",
+    "subtitle_alignment": "pending",
+    "storyboard_and_visuals": "pending",
+    "video_render_preview": "pending",
+    "video_render_final": "pending",
+    "thumbnail_and_metadata": "pending",
+    "final_qc": "pending",
+    "user_approval": "pending",
+    "youtube_upload": "completed"
+  },
+  "youtube_target_channel": "know_about_history",
+  "blockers": [],
+  "youtube_video_id": "vdyhV28n8o0",
+  "youtube_studio_url": "https://studio.youtube.com/video/vdyhV28n8o0/edit"
+}

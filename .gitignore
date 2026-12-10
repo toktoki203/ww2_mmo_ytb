@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+*.tmp.mp4
+.env
+*client_secret*.json
+*youtube_token*.json
+episodes/*/06_video/*.mp4
+episodes/*/06_video/segments/
+episodes/*/03_audio/*.mp3
+episodes/*/03_audio/*.wav
+episodes/*/04_visuals/*.png
+episodes/*/07_thumbnail/*.png
+episodes/*/09_quality_control/*.png
+episodes/*/09_quality_control/qc_frames/
+episodes/*/09_quality_control/preview_qc/
+!episodes/.gitkeep

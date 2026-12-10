@@ -1,0 +1,6 @@
+# Fact-Check Audit — WW2-014: Operation Gunnerside
+
+- [x] **Accurate team breakdown:** Explicitly clarifies that **6** Gunnerside commandos parachuted on Feb 16, 1943 (Joachim Rønneberg, Knut Haukelid, Birger Strømsheim, Hans Storhaug, Fredrik Kayser, Kasper Idland) and linked up with the 4-man Grouse/Swallow advance team so **9 commandos** carried out the actual Feb 27–28 assault (4 demolition + 5 cover), avoiding confusion with the title's "Six Norwegian Skiers" (the Gunnerside team).
+- [x] **Verified dates & numbers:** Oct 18, 1942 Grouse; Nov 19, 1942 Freshman tragedy; Feb 16, 1943 Gunnerside drop; Feb 27–28, 1943 Vemork raid (00:30 AM, 30s fuses, 18 cells, >500 kg heavy water, 0 shots, 0 casualties, 200+ mile ski escape to Sweden); Nov 16, 1943 USAAF raid (22 Norwegian civilians killed); Feb 20, 1944 *SF Hydro* sinking (14 Norwegian + 4 German killed, 29 survived); 2005 Barrel #26 recovery.
+- [x] **Honest historical verdict:** Accurately reflects Alsos Mission & modern consensus that Germany was far from an atomic bomb, while showing why Allied leadership could not take the risk in 1943.
+- [x] **Zero fabricated dialogue/thoughts:** Grounded in Rønneberg, Haukelid, NIA Vemork, and Bascomb archives.

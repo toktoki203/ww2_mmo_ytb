@@ -1,0 +1,28 @@
+{
+  "uploaded_at_utc": "2026-12-08T09:58:40+00:00",
+  "channel": {
+    "channel_id": "UCdWogGpeerFYFMMwFrdcK1w",
+    "title": "Know_About_History",
+    "custom_url": "@know_about_history",
+    "subscriber_count": "42",
+    "video_count": "116",
+    "expected_channel": "know_about_history",
+    "channel_matched": true
+  },
+  "video_id": "zJRtUITEU9Q",
+  "watch_url": "https://www.youtube.com/watch?v=zJRtUITEU9Q",
+  "studio_url": "https://studio.youtube.com/video/zJRtUITEU9Q/edit",
+  "privacy_status": "private",
+  "publish_at": "2026-12-14T02:00:00Z",
+  "title": "How Britain Hid Secret Fuel Pipelines Under the English Channel — Operation PLUTO",
+  "tag_count": 16,
+  "thumbnail_uploaded": true,
+  "captions_uploaded": false,
+  "source_video": {
+    "path": "/home/antigravity/toktoki203/ww2_mmo_ytb/episodes/WW2-011_Operation_PLUTO_Channel_Pipelines/06_video/final.mp4",
+    "size_mb": 1057.87,
+    "duration_sec": 1231.32,
+    "resolution": "1920x1080",
+    "faststart": true
+  }
+}

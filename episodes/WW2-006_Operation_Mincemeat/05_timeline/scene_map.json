@@ -1,0 +1,65 @@
+{
+  "episode_id": "WW2-006",
+  "acts": [
+    {
+      "name": "Act 1 - Cold Open: The Body Off Huelva",
+      "start": 0.0,
+      "scenes": ["04_visuals/scene_01.png", "04_visuals/scene_06.png", "04_visuals/scene_10.png", "04_visuals/scene_01.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 2 - The Problem of Sicily (Operation Husky)",
+      "start": 122.0,
+      "scenes": ["04_visuals/scene_02.png", "04_visuals/scene_11.png", "04_visuals/scene_02.png", "04_visuals/scene_03.png"],
+      "fade_black_out": false
+    },
+    {
+      "name": "Act 3 - The Trout Memo & the Catalina Crash",
+      "start": 349.0,
+      "scenes": ["04_visuals/scene_03.png", "04_visuals/scene_01.png", "04_visuals/scene_06.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 4 - Operation Mincemeat & Glyndwr Michael",
+      "start": 506.0,
+      "scenes": ["04_visuals/scene_03.png", "04_visuals/scene_04.png", "04_visuals/scene_03.png", "04_visuals/scene_04.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 5 - Building Major William Martin",
+      "start": 815.0,
+      "scenes": ["04_visuals/scene_05.png", "04_visuals/scene_03.png", "04_visuals/scene_05.png", "04_visuals/scene_06.png"],
+      "fade_black_out": false
+    },
+    {
+      "name": "Act 5B - The Vital Letters & the Black Eyelash",
+      "start": 1110.0,
+      "scenes": ["04_visuals/scene_06.png", "04_visuals/scene_02.png", "04_visuals/scene_06.png", "04_visuals/scene_05.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 6 - Voyage of HMS Seraph to Spain",
+      "start": 1291.0,
+      "scenes": ["04_visuals/scene_04.png", "04_visuals/scene_07.png", "04_visuals/scene_08.png", "04_visuals/scene_07.png", "04_visuals/scene_08.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 7 - Huelva, Madrid & London Forensics",
+      "start": 1593.0,
+      "scenes": ["04_visuals/scene_01.png", "04_visuals/scene_12.png", "04_visuals/scene_09.png", "04_visuals/scene_06.png", "04_visuals/scene_09.png", "04_visuals/scene_03.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 8 - Berlin Takes the Bait & Operation Husky",
+      "start": 1870.0,
+      "scenes": ["04_visuals/scene_10.png", "04_visuals/scene_02.png", "04_visuals/scene_10.png", "04_visuals/scene_11.png", "04_visuals/scene_11.png", "04_visuals/scene_10.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 9 - Legacy & The Real Man Beneath the Uniform",
+      "start": 2286.0,
+      "scenes": ["04_visuals/scene_12.png", "04_visuals/scene_05.png", "04_visuals/scene_12.png"],
+      "fade_black_out": false
+    }
+  ]
+}

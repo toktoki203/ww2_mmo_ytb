@@ -1,0 +1,28 @@
+{
+  "uploaded_at_utc": "2026-12-08T09:42:14+00:00",
+  "channel": {
+    "channel_id": "UCdWogGpeerFYFMMwFrdcK1w",
+    "title": "Know_About_History",
+    "custom_url": "@know_about_history",
+    "subscriber_count": "42",
+    "video_count": "116",
+    "expected_channel": "know_about_history",
+    "channel_matched": true
+  },
+  "video_id": "yZPlU5dWuXM",
+  "watch_url": "https://www.youtube.com/watch?v=yZPlU5dWuXM",
+  "studio_url": "https://studio.youtube.com/video/yZPlU5dWuXM/edit",
+  "privacy_status": "private",
+  "publish_at": "2026-12-12T20:00:00Z",
+  "title": "When American and German Soldiers Fought Side by Side Against the SS (1945)",
+  "tag_count": 17,
+  "thumbnail_uploaded": true,
+  "captions_uploaded": false,
+  "source_video": {
+    "path": "/home/antigravity/toktoki203/ww2_mmo_ytb/episodes/WW2-010_Battle_for_Castle_Itter/06_video/final.mp4",
+    "size_mb": 1044.98,
+    "duration_sec": 1232.07,
+    "resolution": "1920x1080",
+    "faststart": true
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "uploaded_at_utc": "2026-12-08T09:25:39+00:00",
+  "channel": {
+    "channel_id": "UCdWogGpeerFYFMMwFrdcK1w",
+    "title": "Know_About_History",
+    "custom_url": "@know_about_history",
+    "subscriber_count": "42",
+    "video_count": "116",
+    "expected_channel": "know_about_history",
+    "channel_matched": true
+  },
+  "video_id": "N0aM8RUy2q4",
+  "watch_url": "https://www.youtube.com/watch?v=N0aM8RUy2q4",
+  "studio_url": "https://studio.youtube.com/video/N0aM8RUy2q4/edit",
+  "privacy_status": "private",
+  "publish_at": "2026-12-12T02:00:00Z",
+  "title": "How Nazi Germany Printed £134 Million in Fake British Pounds — Operation Bernhard",
+  "tag_count": 16,
+  "thumbnail_uploaded": true,
+  "captions_uploaded": false,
+  "source_video": {
+    "path": "/home/antigravity/toktoki203/ww2_mmo_ytb/episodes/WW2-009_Operation_Bernhard_Counterfeit/06_video/final.mp4",
+    "size_mb": 1218.16,
+    "duration_sec": 1387.39,
+    "resolution": "1920x1080",
+    "faststart": true
+  }
+}

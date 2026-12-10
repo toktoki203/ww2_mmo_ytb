@@ -1,0 +1,127 @@
+{
+  "schema_version": "3.0",
+  "channel": "WW2 Documentary (Untold Stories of World War II)",
+  "notes": "Tracks all produced and in-progress episodes to prevent duplicate topics and enable autonomous resumption. Prior episodes WW2-001 through WW2-005 were produced outside this repository; populate their canonical IDs/titles here once imported or confirmed.",
+  "episodes": [
+    {
+      "episode_id": "WW2-006",
+      "title": "How a Dead Man Fooled German Intelligence — Operation Mincemeat (1943)",
+      "path": "episodes/WW2-006_Operation_Mincemeat",
+      "status": "scheduled",
+      "created_at_utc": "2026-12-08T04:25:25+00:00",
+      "publish_at_utc": "2026-12-08T20:00:00Z",
+      "publish_vn": "2026-12-09 03:00 ICT",
+      "video_id": "m202UdBfXjQ",
+      "watch_url": "https://www.youtube.com/watch?v=m202UdBfXjQ",
+      "studio_url": "https://studio.youtube.com/video/m202UdBfXjQ/edit"
+    },
+    {
+      "episode_id": "WW2-007",
+      "title": "Why America Built a Fake Town on Top of a B-17 Bomber Factory During WWII",
+      "path": "episodes/WW2-007_Boeing_Wonderland_Fake_Town",
+      "status": "scheduled",
+      "created_at_utc": "2026-12-08T06:43:50+00:00",
+      "publish_at_utc": "2026-12-10T02:00:00Z",
+      "publish_vn": "2026-12-10 09:00 ICT",
+      "video_id": "0lZDql_xoSM",
+      "watch_url": "https://www.youtube.com/watch?v=0lZDql_xoSM",
+      "studio_url": "https://studio.youtube.com/video/0lZDql_xoSM/edit"
+    },
+    {
+      "episode_id": "WW2-008",
+      "title": "The \"Escape-Proof\" Castle: How POWs Built a Plane in the Roof",
+      "path": "episodes/WW2-008_Colditz_Castle_Glider",
+      "status": "scheduled",
+      "created_at_utc": "2026-12-08T07:33:54+00:00",
+      "publish_at_utc": "2026-12-10T20:00:00Z",
+      "publish_vn": "2026-12-11 03:00 ICT",
+      "video_id": "c1cJweJxN_M",
+      "watch_url": "https://www.youtube.com/watch?v=c1cJweJxN_M",
+      "studio_url": "https://studio.youtube.com/video/c1cJweJxN_M/edit"
+    },
+    {
+      "episode_id": "WW2-009",
+      "title": "£134 Million in Fake Cash: Hitler's Secret War on the Pound",
+      "path": "episodes/WW2-009_Operation_Bernhard_Counterfeit",
+      "status": "scheduled",
+      "created_at_utc": "2026-12-08T07:39:33+00:00",
+      "publish_at_utc": "2026-12-12T02:00:00Z",
+      "publish_vn": "2026-12-12 09:00 ICT",
+      "video_id": "N0aM8RUy2q4",
+      "watch_url": "https://www.youtube.com/watch?v=N0aM8RUy2q4",
+      "studio_url": "https://studio.youtube.com/video/N0aM8RUy2q4/edit"
+    },
+    {
+      "episode_id": "WW2-010",
+      "title": "1 Sherman vs the Waffen-SS: When US and German Troops Teamed Up",
+      "path": "episodes/WW2-010_Battle_for_Castle_Itter",
+      "status": "scheduled",
+      "created_at_utc": "2026-12-08T07:45:26+00:00",
+      "publish_at_utc": "2026-12-12T20:00:00Z",
+      "publish_vn": "2026-12-13 03:00 ICT",
+      "video_id": "yZPlU5dWuXM",
+      "watch_url": "https://www.youtube.com/watch?v=yZPlU5dWuXM",
+      "studio_url": "https://studio.youtube.com/video/yZPlU5dWuXM/edit"
+    },
+    {
+      "episode_id": "WW2-011",
+      "title": "1 Million Gallons a Day: The Underwater Pipes That Fueled D-Day",
+      "path": "episodes/WW2-011_Operation_PLUTO_Channel_Pipelines",
+      "status": "scheduled",
+      "created_at_utc": "2026-12-08T07:49:05+00:00",
+      "publish_at_utc": "2026-12-14T02:00:00Z",
+      "publish_vn": "2026-12-14 09:00 ICT",
+      "video_id": "zJRtUITEU9Q",
+      "watch_url": "https://www.youtube.com/watch?v=zJRtUITEU9Q",
+      "studio_url": "https://studio.youtube.com/video/zJRtUITEU9Q/edit"
+    },
+    {
+      "episode_id": "WW2-012",
+      "title": "9,300 Paper Bombs: Japan's Silent Weapon That Reached the US",
+      "path": "episodes/WW2-012_Japanese_FuGo_Balloon_Bombs",
+      "status": "scheduled",
+      "created_at_utc": "2026-12-08T07:52:13+00:00",
+      "publish_at_utc": "2026-12-14T20:00:00Z",
+      "publish_vn": "2026-12-15 03:00 ICT",
+      "video_id": "BKVXnJ-sw4c",
+      "watch_url": "https://www.youtube.com/watch?v=BKVXnJ-sw4c",
+      "studio_url": "https://studio.youtube.com/video/BKVXnJ-sw4c/edit"
+    },
+    {
+      "episode_id": "WW2-013",
+      "title": "The $1 Million Concrete Ship: Why Japan Knew the War Was Lost",
+      "path": "episodes/WW2-013_US_Navy_Ice_Cream_Barge",
+      "status": "scheduled",
+      "created_at_utc": "2026-12-08T07:58:14+00:00",
+      "publish_at_utc": "2026-12-16T02:00:00Z",
+      "publish_vn": "2026-12-16 09:00 ICT",
+      "video_id": "CLTwHDhzWzU",
+      "watch_url": "https://www.youtube.com/watch?v=CLTwHDhzWzU",
+      "studio_url": "https://studio.youtube.com/video/CLTwHDhzWzU/edit"
+    },
+    {
+      "episode_id": "WW2-014",
+      "title": "6 Skiers vs Hitler's Nuke: The Raid That Fired Zero Shots",
+      "path": "episodes/WW2-014_Operation_Gunnerside_Heavy_Water",
+      "status": "scheduled",
+      "created_at_utc": "2026-12-08T08:01:28+00:00",
+      "publish_at_utc": "2026-12-16T20:00:00Z",
+      "publish_vn": "2026-12-17 03:00 ICT",
+      "video_id": "QK2_r0hTr4E",
+      "watch_url": "https://www.youtube.com/watch?v=QK2_r0hTr4E",
+      "studio_url": "https://studio.youtube.com/video/QK2_r0hTr4E/edit"
+    },
+    {
+      "episode_id": "WW2-015",
+      "title": "8 Bombs Under the Mountain: The Race to Save 6,500 Masterpieces",
+      "path": "episodes/WW2-015_Altaussee_Salt_Mine_Monuments_Men",
+      "status": "scheduled",
+      "created_at_utc": "2026-12-08T08:06:49+00:00",
+      "publish_at_utc": "2026-12-18T02:00:00Z",
+      "publish_vn": "2026-12-18 09:00 ICT",
+      "video_id": "vdyhV28n8o0",
+      "watch_url": "https://www.youtube.com/watch?v=vdyhV28n8o0",
+      "studio_url": "https://studio.youtube.com/video/vdyhV28n8o0/edit"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "uploaded_at_utc": "2026-12-08T10:15:21+00:00",
+  "channel": {
+    "channel_id": "UCdWogGpeerFYFMMwFrdcK1w",
+    "title": "Know_About_History",
+    "custom_url": "@know_about_history",
+    "subscriber_count": "42",
+    "video_count": "116",
+    "expected_channel": "know_about_history",
+    "channel_matched": true
+  },
+  "video_id": "BKVXnJ-sw4c",
+  "watch_url": "https://www.youtube.com/watch?v=BKVXnJ-sw4c",
+  "studio_url": "https://studio.youtube.com/video/BKVXnJ-sw4c/edit",
+  "privacy_status": "private",
+  "publish_at": "2026-12-14T20:00:00Z",
+  "title": "Why Japan Launched 9,300 Paper Balloons Across the Pacific to Attack America",
+  "tag_count": 13,
+  "thumbnail_uploaded": true,
+  "captions_uploaded": false,
+  "source_video": {
+    "path": "/home/antigravity/toktoki203/ww2_mmo_ytb/episodes/WW2-012_Japanese_FuGo_Balloon_Bombs/06_video/final.mp4",
+    "size_mb": 1051.71,
+    "duration_sec": 1244.76,
+    "resolution": "1920x1080",
+    "faststart": true
+  }
+}

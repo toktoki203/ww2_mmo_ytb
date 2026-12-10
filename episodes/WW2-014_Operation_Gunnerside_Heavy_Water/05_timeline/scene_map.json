@@ -1,0 +1,53 @@
+{
+  "episode_id": "WW2-014",
+  "acts": [
+    {
+      "name": "Act 1 - Crawling Into the Vemork Heavy-Water Fortress",
+      "start": 0.0,
+      "scenes": ["04_visuals/scene_09.png", "04_visuals/scene_01.png", "04_visuals/scene_10.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 2 - Why Heavy Water Mattered to Germany's Atomic Program",
+      "start": 105.36,
+      "scenes": ["04_visuals/scene_02.png", "04_visuals/scene_01.png", "04_visuals/scene_03.png", "04_visuals/scene_02.png"],
+      "fade_black_out": false
+    },
+    {
+      "name": "Act 3 - Operation Grouse and the Operation Freshman Tragedy",
+      "start": 305.99,
+      "scenes": ["04_visuals/scene_04.png", "04_visuals/scene_05.png", "04_visuals/scene_04.png", "04_visuals/scene_05.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 4 - Six Norwegian Skiers Drop Onto Hardangervidda",
+      "start": 464.67,
+      "scenes": ["04_visuals/scene_06.png", "04_visuals/scene_03.png", "04_visuals/scene_06.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 5 - Climbing the Impossible 500-Foot Ice Gorge",
+      "start": 581.01,
+      "scenes": ["04_visuals/scene_01.png", "04_visuals/scene_07.png", "04_visuals/scene_07.png"],
+      "fade_black_out": false
+    },
+    {
+      "name": "Act 6 - Cambridge Bolt Cutters, Cable Duct, and Missing Glasses",
+      "start": 715.0,
+      "scenes": ["04_visuals/scene_08.png", "04_visuals/scene_09.png", "04_visuals/scene_10.png", "04_visuals/scene_10.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 7 - Zero Shots Fired and the 200-Mile Ski Escape",
+      "start": 910.79,
+      "scenes": ["04_visuals/scene_07.png", "04_visuals/scene_11.png", "04_visuals/scene_11.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 8 - The Bombing of Vemork, SF Hydro, and Historical Verdict",
+      "start": 1039.63,
+      "scenes": ["04_visuals/scene_01.png", "04_visuals/scene_12.png", "04_visuals/scene_12.png", "04_visuals/scene_11.png", "04_visuals/scene_01.png"],
+      "fade_black_out": false
+    }
+  ]
+}

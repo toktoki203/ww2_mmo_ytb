@@ -1,0 +1,31 @@
+{
+  "episode_id": "WW2-006",
+  "title": "How a Dead Man Fooled German Military Intelligence in 1943",
+  "updated_at_utc": "2026-12-08T08:30:41+00:00",
+  "stages": {
+    "competitor_research": "completed",
+    "historical_research": "completed",
+    "fact_check": "completed",
+    "scriptwriting": "completed",
+    "script_qc": "completed",
+    "audio_generation_or_intake": "completed",
+    "audio_qc": "completed",
+    "subtitle_alignment": "completed",
+    "storyboard_and_visuals": "in_progress_3_of_12_pure_bw_ready",
+    "video_render_preview": "pending",
+    "video_render_final": "pending",
+    "thumbnail_and_metadata": "metadata_completed_thumbnails_pending_image_quota",
+    "final_qc": "pending",
+    "user_approval": "pending",
+    "youtube_upload": "completed"
+  },
+  "youtube_target_channel": "know_about_history",
+  "target_schedule_slot": "odd_0300_VN_1500_EST",
+  "blockers": [
+    "Remaining 9 illustrations (scene_04..12) + scene_02 text-free redo + 2 thumbnails await either Gemini Tier-1 billing activation or built-in image quota reset (~2.5h)."
+  ],
+  "audio_duration_sec": 2465.664,
+  "audio_duration_hms": "00:41:05.66",
+  "youtube_video_id": "m202UdBfXjQ",
+  "youtube_studio_url": "https://studio.youtube.com/video/m202UdBfXjQ/edit"
+}

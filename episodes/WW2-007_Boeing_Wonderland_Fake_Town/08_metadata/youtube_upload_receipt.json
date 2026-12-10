@@ -1,0 +1,28 @@
+{
+  "uploaded_at_utc": "2026-12-08T08:47:21+00:00",
+  "channel": {
+    "channel_id": "UCdWogGpeerFYFMMwFrdcK1w",
+    "title": "Know_About_History",
+    "custom_url": "@know_about_history",
+    "subscriber_count": "42",
+    "video_count": "116",
+    "expected_channel": "know_about_history",
+    "channel_matched": true
+  },
+  "video_id": "0lZDql_xoSM",
+  "watch_url": "https://www.youtube.com/watch?v=0lZDql_xoSM",
+  "studio_url": "https://studio.youtube.com/video/0lZDql_xoSM/edit",
+  "privacy_status": "private",
+  "publish_at": "2026-12-10T02:00:00Z",
+  "title": "Why America Built a Fake Town on Top of a B-17 Bomber Factory During WWII",
+  "tag_count": 16,
+  "thumbnail_uploaded": true,
+  "captions_uploaded": false,
+  "source_video": {
+    "path": "/home/antigravity/toktoki203/ww2_mmo_ytb/episodes/WW2-007_Boeing_Wonderland_Fake_Town/06_video/final.mp4",
+    "size_mb": 1075.54,
+    "duration_sec": 1238.5,
+    "resolution": "1920x1080",
+    "faststart": true
+  }
+}

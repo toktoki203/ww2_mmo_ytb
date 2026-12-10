@@ -1,0 +1,55 @@
+name: Weekly YouTube Studio Audit (Sunday 08:00 VN)
+
+on:
+  schedule:
+    # 01:00 UTC every Sunday = 08:00 AM ICT (Vietnam time)
+    - cron: '0 1 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  weekly-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install YouTube API dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install google-api-python-client google-auth google-auth-httplib2 google-auth-oauthlib
+
+      - name: Run Hybrid Pro Weekly YouTube Audit
+        env:
+          YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+        run: |
+          python3 pipeline/youtube_weekly_audit.py audit
+
+      - name: Commit weekly report and snapshot
+        run: |
+          git config user.name "WW2 Analytics Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add analytics/weekly/ analytics/snapshots/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "analytics: weekly YouTube audit ($(TZ='Asia/Ho_Chi_Minh' date +%Y-%m-%d))"
+            git push
+          fi
+
+      - name: Publish Sunday Audit as GitHub Issue (auto-emails repo owner)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          DATE_VN="$(TZ='Asia/Ho_Chi_Minh' date +%Y-%m-%d)"
+          gh issue create \
+            --title "📊 Weekly YouTube Audit (@know_about_history) — ${DATE_VN}" \
+            --body-file analytics/weekly/LATEST_AUDIT.md

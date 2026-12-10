@@ -1,0 +1,28 @@
+{
+  "uploaded_at_utc": "2026-12-08T10:49:14+00:00",
+  "channel": {
+    "channel_id": "UCdWogGpeerFYFMMwFrdcK1w",
+    "title": "Know_About_History",
+    "custom_url": "@know_about_history",
+    "subscriber_count": "42",
+    "video_count": "116",
+    "expected_channel": "know_about_history",
+    "channel_matched": true
+  },
+  "video_id": "QK2_r0hTr4E",
+  "watch_url": "https://www.youtube.com/watch?v=QK2_r0hTr4E",
+  "studio_url": "https://studio.youtube.com/video/QK2_r0hTr4E/edit",
+  "privacy_status": "private",
+  "publish_at": "2026-12-16T20:00:00Z",
+  "title": "How Six Norwegian Skiers Sabotaged Hitler’s Atomic Plant Without Firing a Shot",
+  "tag_count": 15,
+  "thumbnail_uploaded": true,
+  "captions_uploaded": false,
+  "source_video": {
+    "path": "/home/antigravity/toktoki203/ww2_mmo_ytb/episodes/WW2-014_Operation_Gunnerside_Heavy_Water/06_video/final.mp4",
+    "size_mb": 1076.68,
+    "duration_sec": 1282.64,
+    "resolution": "1920x1080",
+    "faststart": true
+  }
+}

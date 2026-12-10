@@ -1,0 +1,53 @@
+{
+  "episode_id": "WW2-011",
+  "acts": [
+    {
+      "name": "Act 1 - Holiday Bungalows Hiding High-Pressure Fuel Pumps",
+      "start": 0.0,
+      "scenes": ["04_visuals/scene_01.png", "04_visuals/scene_07.png", "04_visuals/scene_01.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 2 - The Cross-Channel Fuel Bottleneck",
+      "start": 93.71,
+      "scenes": ["04_visuals/scene_02.png", "04_visuals/scene_03.png", "04_visuals/scene_02.png"],
+      "fade_black_out": false
+    },
+    {
+      "name": "Act 3 - Arthur Hartley Invents the Hollow Submarine Cable (HAIS)",
+      "start": 231.87,
+      "scenes": ["04_visuals/scene_03.png", "04_visuals/scene_04.png", "04_visuals/scene_09.png", "04_visuals/scene_04.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 4 - HMS Conundrums: Giant Floating Spools of Steel Pipe",
+      "start": 435.94,
+      "scenes": ["04_visuals/scene_05.png", "04_visuals/scene_06.png", "04_visuals/scene_05.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 5 - Disguised Pumping Stations and the Fake Dover Oil Dock",
+      "start": 536.15,
+      "scenes": ["04_visuals/scene_07.png", "04_visuals/scene_01.png", "04_visuals/scene_08.png", "04_visuals/scene_07.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 6 - D-Day and the Failures of Operation BAMBI",
+      "start": 708.17,
+      "scenes": ["04_visuals/scene_02.png", "04_visuals/scene_09.png", "04_visuals/scene_06.png", "04_visuals/scene_09.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 7 - Operation DUMBO: One Million Gallons a Day Under Dover",
+      "start": 878.44,
+      "scenes": ["04_visuals/scene_06.png", "04_visuals/scene_10.png", "04_visuals/scene_11.png", "04_visuals/scene_10.png", "04_visuals/scene_11.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 8 - Honest Verdict and Postwar Channel Salvage",
+      "start": 1078.94,
+      "scenes": ["04_visuals/scene_11.png", "04_visuals/scene_12.png", "04_visuals/scene_01.png", "04_visuals/scene_12.png"],
+      "fade_black_out": false
+    }
+  ]
+}

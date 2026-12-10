@@ -1,0 +1,1558 @@
+1
+00:00:00,100 --> 00:00:03,459
+Along the windswept shingle coast
+of Kent in southern England,
+
+2
+00:00:03,550 --> 00:00:07,327
+tucked beside quiet seaside lanes
+at Dungeness and Greatstone,
+
+3
+00:00:07,379 --> 00:00:10,465
+stood an ordinary row of
+whitewashed holiday bungalows,
+
+4
+00:00:10,556 --> 00:00:13,967
+a coastal garage, and a modest
+neighborhood ice cream parlor.
+
+5
+00:00:14,347 --> 00:00:18,676
+From the air, German reconnaissance pilots
+flying high over the Strait of Dover
+
+6
+00:00:18,696 --> 00:00:23,624
+saw nothing worth wasting a single bomb
+on—just sleepy English seaside cottages
+
+7
+00:00:23,644 --> 00:00:25,219
+waiting for peacetime tourists.
+
+8
+00:00:25,597 --> 00:00:29,496
+Yet if you stepped behind the lace curtains
+and plastered parlor walls of those
+
+9
+00:00:29,516 --> 00:00:32,654
+holiday cottages in the
+winter of nineteen forty-four,
+
+10
+00:00:32,758 --> 00:00:36,626
+there were no armchairs, no tea
+tables, and no ice cream freezers.
+
+11
+00:00:37,003 --> 00:00:41,371
+Packed wall-to-wall inside reinforced
+concrete chambers sat thunderous
+
+12
+00:00:41,391 --> 00:00:45,538
+five-hundred-horsepower electric
+centrifugal pumps and rows of diesel
+
+13
+00:00:45,558 --> 00:00:49,991
+reciprocating engines pushing aviation-grade
+gasoline under fifteen hundred
+
+14
+00:00:50,011 --> 00:00:53,936
+pounds per square inch of pressure
+straight beneath the English Channel into
+
+15
+00:00:53,956 --> 00:00:54,556
+France.
+
+16
+00:00:54,842 --> 00:00:59,561
+This was Operation PLUTO—short for
+Pipe-Lines Under The Ocean—the world's first
+
+17
+00:00:59,581 --> 00:01:02,185
+undersea high-pressure
+oil pipeline system.
+
+18
+00:01:02,563 --> 00:01:06,918
+Conceived in nineteen forty-two as an
+audacious engineering gamble to fuel the
+
+19
+00:01:06,938 --> 00:01:11,801
+liberation of Western Europe without
+exposing vulnerable oil tankers to German
+
+20
+00:01:11,821 --> 00:01:16,697
+U-boats, coastal guns, and Channel
+gales, Operation PLUTO eventually laid
+
+21
+00:01:16,717 --> 00:01:20,102
+seventeen active pipelines
+across the Strait of Dover,
+
+22
+00:01:20,206 --> 00:01:24,607
+pumped more than one million imperial
+gallons of petrol a day across the seabed,
+
+23
+00:01:24,959 --> 00:01:29,118
+and delivered roughly one hundred
+seventy-two to one hundred eighty million
+
+24
+00:01:29,138 --> 00:01:33,331
+gallons of fuel to the Allied
+armies advancing toward the Rhine.
+
+25
+00:01:33,709 --> 00:01:37,999
+To understand why Britain turned holiday
+bungalows into high-pressure pumping
+
+26
+00:01:38,019 --> 00:01:42,407
+stations and towed floating thirty-foot
+steel bobbins across one of the busiest
+
+27
+00:01:42,433 --> 00:01:46,501
+and stormiest waterways on earth,
+you have to understand the ruthless
+
+28
+00:01:46,521 --> 00:01:49,464
+mathematical bottleneck of
+modern mechanized warfare.
+
+29
+00:01:49,842 --> 00:01:54,418
+By the spring of nineteen forty-two,
+Allied planners were already drafting early
+
+30
+00:01:54,438 --> 00:01:58,826
+blueprints for the eventual cross-Channel
+invasion of Nazi-occupied France.
+
+31
+00:01:59,204 --> 00:02:02,771
+Every single calculation ran straight
+into the same brutal problem:
+
+32
+00:02:02,862 --> 00:02:03,462
+fuel.
+
+33
+00:02:04,442 --> 00:02:08,576
+A single armored division on the move
+burned tens of thousands of gallons of
+
+34
+00:02:08,596 --> 00:02:09,781
+gasoline every day.
+
+35
+00:02:10,160 --> 00:02:12,478
+Add hundreds of thousands of cargo trucks,
+
+36
+00:02:12,543 --> 00:02:17,166
+half-tracks, amphibious landing craft,
+bulldozers, and tactical fighter-bombers
+
+37
+00:02:17,230 --> 00:02:21,781
+operating from forward airstrips, and
+an Allied army fighting across France
+
+38
+00:02:21,801 --> 00:02:26,260
+would require millions of gallons of
+liquid fuel every single week—rain or
+
+39
+00:02:26,280 --> 00:02:27,882
+shine, storm or calm.
+
+40
+00:02:28,259 --> 00:02:33,148
+In conventional amphibious warfare, fuel
+crossed water aboard oil tankers and
+
+41
+00:02:33,168 --> 00:02:37,510
+was pumped ashore through harbor jetties
+or floated onto beaches in five-gallon
+
+42
+00:02:37,530 --> 00:02:38,220
+jerrycans.
+
+43
+00:02:38,598 --> 00:02:42,510
+Yet every planner in London knew the
+German Wehrmacht would systematically
+
+44
+00:02:42,530 --> 00:02:45,772
+demolish major French ports
+like Cherbourg, Le Havre,
+
+45
+00:02:45,889 --> 00:02:47,517
+and Boulogne before surrendering them.
+
+46
+00:02:47,895 --> 00:02:51,671
+Even if coastal tankers could
+anchor off open Normandy beaches,
+
+47
+00:02:51,723 --> 00:02:55,173
+they presented slow, flammable
+targets for German E-boats,
+
+48
+00:02:55,277 --> 00:02:59,945
+submarines, mines, and Luftwaffe
+raiders—and a single summer gale could halt
+
+49
+00:02:59,965 --> 00:03:04,145
+offshore offloading for days, freezing
+Allied tanks dry in mid-advance.
+
+50
+00:03:04,522 --> 00:03:08,949
+In early April nineteen forty-two,
+Vice Admiral Lord Louis Mountbatten,
+
+51
+00:03:08,988 --> 00:03:11,879
+Chief of Combined Operations,
+met with Geoffrey Lloyd,
+
+52
+00:03:12,009 --> 00:03:16,364
+Britain's Secretary for Petroleum, and
+asked a question that struck almost every
+
+53
+00:03:16,384 --> 00:03:20,882
+experienced oilman as impossible: could
+British engineers build a continuous
+
+54
+00:03:20,902 --> 00:03:24,080
+underwater fuel pipeline straight
+across the English Channel?
+
+55
+00:03:24,457 --> 00:03:27,882
+At first, conventional oil-industry
+experts shook their heads.
+
+56
+00:03:28,259 --> 00:03:32,953
+Rigid welded land pipelines took weeks
+of heavy barge work to lay even across a
+
+57
+00:03:32,973 --> 00:03:36,775
+calm river, let alone across
+twenty to seventy miles of tidal,
+
+58
+00:03:37,009 --> 00:03:41,540
+rocky, enemy-patrolled ocean swept by
+six-knot currents and sudden storms.
+
+59
+00:03:41,918 --> 00:03:45,948
+Any ship laying pipe across the English
+Channel would have to finish the entire
+
+60
+00:03:45,968 --> 00:03:50,231
+crossing in a single night or a
+single uninterrupted run before German
+
+61
+00:03:50,251 --> 00:03:51,488
+reconnaissance spotted it.
+
+62
+00:03:51,866 --> 00:03:56,494
+Then, on April fifteenth, nineteen
+forty-two, the problem landed on the desk of
+
+63
+00:03:56,514 --> 00:04:00,987
+Arthur Clifford Hartley, the chief engineer
+of the Anglo-Iranian Oil Company—the
+
+64
+00:04:01,007 --> 00:04:02,973
+company known today as BP.
+
+65
+00:04:04,032 --> 00:04:06,701
+At first glance, Hartley
+agreed with the skeptics.
+
+66
+00:04:07,081 --> 00:04:10,870
+Then a flash of intuition connected
+two completely separate worlds of
+
+67
+00:04:10,896 --> 00:04:11,547
+engineering.
+
+68
+00:04:11,925 --> 00:04:15,701
+Years earlier, while solving a steep
+mountain pumping problem in Iran,
+
+69
+00:04:15,909 --> 00:04:19,939
+Hartley had discovered that a surprisingly
+narrow three-inch steel pipeline
+
+70
+00:04:19,959 --> 00:04:23,962
+running at very high pressure could push
+over one hundred thousand gallons of
+
+71
+00:04:23,982 --> 00:04:28,793
+fuel a day—equivalent to twenty-five
+thousand jerrycans—across forty miles of
+
+72
+00:04:28,813 --> 00:04:29,620
+rugged terrain.
+
+73
+00:04:29,998 --> 00:04:32,732
+If a single narrow pipe
+could move that much petrol,
+
+74
+00:04:32,758 --> 00:04:35,831
+he reasoned, you did not need
+a massive rigid steel conduit.
+
+75
+00:04:36,209 --> 00:04:40,368
+Instead, you could build a fuel pipeline
+the exact way Britain had been laying
+
+76
+00:04:40,388 --> 00:04:45,258
+submarine telegraph and power cables
+across the world's oceans for eighty years.
+
+77
+00:04:45,636 --> 00:04:50,004
+Hartley proposed stripping the copper
+electrical core out of a standard armored
+
+78
+00:04:50,024 --> 00:04:54,157
+submarine power cable and replacing
+it with a flexible extruded lead
+
+79
+00:04:54,177 --> 00:04:58,871
+tube—creating a hollow, armored undersea
+fuel hose that could be coiled in huge
+
+80
+00:04:58,891 --> 00:05:03,428
+circular tanks aboard converted cable
+ships and paid out continuously over the
+
+81
+00:05:03,448 --> 00:05:07,003
+stern at five knots while sailing
+straight from England to France.
+
+82
+00:05:07,380 --> 00:05:11,892
+Backing his vision immediately,
+Anglo-Iranian chairman Sir William Fraser
+
+83
+00:05:11,912 --> 00:05:16,241
+introduced Hartley to Siemens Brothers,
+the veteran British submarine cable
+
+84
+00:05:16,261 --> 00:05:17,159
+manufacturer.
+
+85
+00:05:17,537 --> 00:05:20,479
+Within days, engineers
+sketched out the first design,
+
+86
+00:05:20,649 --> 00:05:25,297
+named HAIS—an acronym for Hartley,
+Anglo-Iranian, and Siemens.
+
+87
+00:05:26,350 --> 00:05:31,311
+A HAIS pipeline was an engineering marvel
+wrapped in layers of precision armor.
+
+88
+00:05:31,691 --> 00:05:36,462
+At its core sat a hollow extruded lead
+pipe—initially two inches in internal
+
+89
+00:05:36,482 --> 00:05:40,844
+diameter, later upgraded to three inches
+to more than double flow capacity.
+
+90
+00:05:41,222 --> 00:05:45,876
+Around that soft lead core, machines
+wound layers of asphalt-coated paper and
+
+91
+00:05:45,896 --> 00:05:50,525
+vinylite resin tape, followed by four
+overlapping bands of high-tensile steel
+
+92
+00:05:50,545 --> 00:05:54,679
+tape to prevent the lead from bursting
+under internal pressures exceeding twelve
+
+93
+00:05:54,698 --> 00:05:56,469
+hundred pounds per square inch.
+
+94
+00:05:56,847 --> 00:06:01,176
+Over that went protective jute bedding,
+a heavy armor jacket of galvanized steel
+
+95
+00:06:01,196 --> 00:06:04,360
+wires to resist ocean
+currents and seabed abrasion,
+
+96
+00:06:04,399 --> 00:06:05,988
+and a final tarred outer serving.
+
+97
+00:06:06,365 --> 00:06:10,290
+To keep the hollow lead tube from
+collapsing flat under its own weight when
+
+98
+00:06:10,310 --> 00:06:14,535
+coiled or squeezed by deep sea pressure,
+engineers filled the finished pipe
+
+99
+00:06:14,555 --> 00:06:17,602
+internally with pressurized
+water during manufacturing,
+
+100
+00:06:17,850 --> 00:06:18,839
+loading, and laying.
+
+101
+00:06:19,217 --> 00:06:20,597
+Speed was extraordinary.
+
+102
+00:06:20,974 --> 00:06:24,282
+Less than a month after Hartley's
+April fifteenth proposal,
+
+103
+00:06:24,373 --> 00:06:29,483
+on May tenth, nineteen forty-two, the
+British Post Office cable ship CS Alert
+
+104
+00:06:29,503 --> 00:06:34,730
+successfully laid a one-hundred-twenty-yard
+prototype HAIS line across the River
+
+105
+00:06:34,750 --> 00:06:38,780
+Medway and pressure-tested it using
+pumps borrowed from the Manchester Ship
+
+106
+00:06:38,800 --> 00:06:39,646
+Canal Company.
+
+107
+00:06:40,024 --> 00:06:43,683
+By August nineteen forty-two,
+full-scale manufacturing began.
+
+108
+00:06:44,060 --> 00:06:48,533
+On December twenty-ninth, nineteen
+forty-two, a converted coastal merchantman
+
+109
+00:06:48,553 --> 00:06:53,259
+renamed HMS Holdfast sailed into the
+rough winter waters of the Bristol Channel
+
+110
+00:06:53,279 --> 00:06:58,546
+and laid thirty miles of two-inch HAIS
+cable from Swansea in Wales to Watermouth
+
+111
+00:06:58,566 --> 00:07:03,090
+in Devon—proving that an armored hollow
+fuel cable could survive real ocean
+
+112
+00:07:03,110 --> 00:07:06,339
+tides and deliver petrol
+reliably across open water.
+
+113
+00:07:06,717 --> 00:07:10,850
+Still, British planners refused to
+stake the invasion of Europe on a single
+
+114
+00:07:10,870 --> 00:07:15,558
+design—especially because lead was a
+scarce strategic metal in wartime Britain.
+
+115
+00:07:15,935 --> 00:07:20,030
+In early nineteen forty-three, two
+petroleum engineers from the Burmah Oil
+
+116
+00:07:20,050 --> 00:07:24,165
+Company and the Iraq Petroleum Company,
+Bernard Ellis and Henry Hammick,
+
+117
+00:07:24,230 --> 00:07:28,611
+came forward with a second, radically
+bolder concept named HAMEL after their
+
+118
+00:07:28,631 --> 00:07:29,243
+surnames.
+
+119
+00:07:30,332 --> 00:07:34,726
+Everyone assumed rigid three-inch mild
+steel pipe could never be wound onto a
+
+120
+00:07:34,746 --> 00:07:36,296
+ship like soft lead cable.
+
+121
+00:07:36,675 --> 00:07:40,770
+Ellis and Hammick tested it anyway—and
+discovered a startling metallurgical
+
+122
+00:07:40,790 --> 00:07:45,171
+fact: if you wound three-inch steel tubing
+gently around a drum at least thirty
+
+123
+00:07:45,191 --> 00:07:49,462
+feet in diameter, the steel would bend
+smoothly without kinking or buckling,
+
+124
+00:07:49,813 --> 00:07:53,251
+and unroll straight back out onto
+the seabed behind a towing ship.
+
+125
+00:07:53,628 --> 00:07:58,048
+The obvious catch was size: no ordinary
+ship's hold could fit a thirty-foot
+
+126
+00:07:58,068 --> 00:08:01,584
+rotating spool carrying dozens
+of miles of heavy steel pipe.
+
+127
+00:08:01,962 --> 00:08:04,813
+So Ellis and Hammick
+eliminated the ship altogether.
+
+128
+00:08:05,191 --> 00:08:09,572
+At Tilbury Docks on the Thames, shipbuilders
+fabricated giant hollow floating
+
+129
+00:08:09,592 --> 00:08:12,365
+steel bobbins nicknamed HMS Conundrums.
+
+130
+00:08:12,743 --> 00:08:15,373
+Each Conundrum stood
+thirty feet in diameter,
+
+131
+00:08:15,477 --> 00:08:19,598
+stretched ninety feet from flange to
+flange, and resembled a colossal floating
+
+132
+00:08:19,618 --> 00:08:22,066
+cotton reel taller than
+a three-story house.
+
+133
+00:08:22,444 --> 00:08:26,206
+Empty, a single Conundrum weighed
+roughly two hundred fifty tons;
+
+134
+00:08:26,298 --> 00:08:30,366
+wound tight with up to seventy miles
+of flash-welded three-inch steel pipe
+
+135
+00:08:30,386 --> 00:08:34,936
+manufactured in four-thousand-foot
+continuous lengths along half-mile welding
+
+136
+00:08:34,956 --> 00:08:39,650
+factories on shore, a loaded Conundrum
+tipped the scales at sixteen hundred
+
+137
+00:08:39,670 --> 00:08:40,270
+tons.
+
+138
+00:08:40,542 --> 00:08:44,715
+Towed into the English Channel by a
+pair of powerful Royal Navy tugs with a
+
+139
+00:08:44,735 --> 00:08:48,686
+third tug steering astern, the floating
+Conundrum simply rolled through the
+
+140
+00:08:48,706 --> 00:08:53,374
+waves like a giant waterwheel, spinning
+out continuous miles of welded steel
+
+141
+00:08:53,394 --> 00:08:55,777
+pipeline directly onto the Channel floor.
+
+142
+00:08:56,154 --> 00:09:01,174
+While cable factories and dockyards worked
+around the clock building HAIS cables
+
+143
+00:09:01,194 --> 00:09:05,744
+and floating Conundrums, an equally
+colossal secret unfolded onshore across
+
+144
+00:09:05,764 --> 00:09:06,610
+southern England.
+
+145
+00:09:07,674 --> 00:09:12,328
+Cross-Channel pipelines were useless
+unless millions of gallons of fuel arrived
+
+146
+00:09:12,348 --> 00:09:16,177
+silently at the English coast without
+tipping off German intelligence.
+
+147
+00:09:16,556 --> 00:09:20,833
+Britain's Petroleum Board had already
+built a thousand-mile hidden underground
+
+148
+00:09:20,853 --> 00:09:25,547
+trunk network—the Government Pipelines
+and Storage System—linking west-coast
+
+149
+00:09:25,567 --> 00:09:30,299
+tanker ports like Avonmouth and the Mersey
+refineries near Liverpool safely away
+
+150
+00:09:30,319 --> 00:09:31,752
+from Luftwaffe bombers.
+
+151
+00:09:32,129 --> 00:09:35,189
+Engineers quietly tapped
+into that underground artery,
+
+152
+00:09:35,450 --> 00:09:39,622
+running high-capacity branch lines
+down to two coastal launching terminals
+
+153
+00:09:39,642 --> 00:09:42,012
+chosen in June nineteen forty-three.
+
+154
+00:09:42,390 --> 00:09:46,153
+The first terminal sat on the Isle
+of Wight, at Sandown and Shanklin,
+
+155
+00:09:46,283 --> 00:09:51,002
+aimed across sixty-five to seventy nautical
+miles of open sea toward the French
+
+156
+00:09:51,022 --> 00:09:52,663
+port of Cherbourg in Normandy.
+
+157
+00:09:53,041 --> 00:09:56,335
+Keeping with the Walt Disney
+codename theme started by PLUTO,
+
+158
+00:09:56,400 --> 00:10:00,046
+planners named the Isle of
+Wight-to-Cherbourg system Operation BAMBI.
+
+159
+00:10:00,424 --> 00:10:05,039
+The second terminal sat further east at
+Dungeness and Greatstone on Romney Marsh
+
+160
+00:10:05,059 --> 00:10:08,984
+in Kent, aimed across the narrowest
+twenty-three-nautical-mile throat of the
+
+161
+00:10:09,004 --> 00:10:11,569
+Strait of Dover toward
+Ambleteuse and Boulogne.
+
+162
+00:10:11,947 --> 00:10:15,384
+Planners christened this shorter
+eastern artery Operation DUMBO.
+
+163
+00:10:15,762 --> 00:10:18,822
+Secrecy on shore bordered
+on theatrical genius.
+
+164
+00:10:19,200 --> 00:10:23,268
+To protect the high-pressure pumping
+terminals from German reconnaissance and
+
+165
+00:10:23,288 --> 00:10:28,405
+bombing, Royal Engineers and civilian
+contractors built massive concrete pump
+
+166
+00:10:28,431 --> 00:10:33,132
+houses disguised from the outside as
+completely innocuous seaside structures.
+
+167
+00:10:33,509 --> 00:10:37,728
+At Sandown, pumps roared behind the
+facades of an old Victorian fort,
+
+168
+00:10:37,858 --> 00:10:40,879
+a seaside amusement park,
+and Brown's Ice Cream Parlor.
+
+169
+00:10:41,257 --> 00:10:45,111
+Along Leonard Road in Greatstone and
+on the shingle headland of Dungeness,
+
+170
+00:10:45,163 --> 00:10:49,635
+heavy Mather and Platt centrifugal pumps
+and diesel engines hid inside charming
+
+171
+00:10:49,655 --> 00:10:52,962
+single-story holiday
+bungalows—complete with mock curtains,
+
+172
+00:10:53,028 --> 00:10:55,306
+painted window frames, and fake chimneys.
+
+173
+00:10:55,684 --> 00:10:59,766
+Even delivery lorry drivers hauling
+equipment to the sites were forbidden to
+
+174
+00:10:59,786 --> 00:11:03,997
+know their exact destinations, receiving
+last-minute routing instructions by
+
+175
+00:11:04,017 --> 00:11:08,275
+calling military dispatchers from
+public roadside telephone boxes.
+
+176
+00:11:09,328 --> 00:11:13,488
+Meanwhile, to make absolutely certain
+German reconnaissance analysts looked in
+
+177
+00:11:13,508 --> 00:11:18,112
+the wrong direction before D-Day, Allied
+deception planners under Operation
+
+178
+00:11:18,132 --> 00:11:22,774
+Fortitude hired young Scottish architect
+Basil Spence to construct a sprawling
+
+179
+00:11:22,794 --> 00:11:24,981
+three-acre fake oil dock at Dover.
+
+180
+00:11:25,359 --> 00:11:28,627
+Built from camouflaged
+scaffolding, fiberboard tanks,
+
+181
+00:11:28,731 --> 00:11:33,034
+dummy jetties, and salvaged old sewage
+pipes, the elaborate decoy looked so
+
+182
+00:11:33,054 --> 00:11:36,518
+convincing from twenty thousand
+feet that King George the Sixth,
+
+183
+00:11:36,596 --> 00:11:41,302
+General Dwight Eisenhower, and Field
+Marshal Bernard Montgomery even staged
+
+184
+00:11:41,322 --> 00:11:45,521
+public inspection visits to the dummy
+dock to reinforce German delusions that
+
+185
+00:11:45,541 --> 00:11:47,794
+the main invasion would
+strike the Pas-de-Calais.
+
+186
+00:11:48,171 --> 00:11:51,270
+Then came June sixth,
+nineteen forty-four: D-Day.
+
+187
+00:11:51,648 --> 00:11:55,788
+Here, real archival history parts
+sharply from popular wartime myth.
+
+188
+00:11:56,166 --> 00:11:59,942
+Operation PLUTO did not fuel
+the D-Day landings on Omaha,
+
+189
+00:12:00,242 --> 00:12:03,262
+Utah, Gold, Juno, and Sword beaches.
+
+190
+00:12:03,640 --> 00:12:07,643
+In June and July nineteen forty-four,
+Allied divisions fighting through the
+
+191
+00:12:07,663 --> 00:12:12,260
+Normandy hedgerows ran entirely on
+petrol unloaded from coastal tankers,
+
+192
+00:12:12,338 --> 00:12:16,328
+ship-to-shore buoy hoses at
+Port-en-Bessin, and millions of five-gallon
+
+193
+00:12:16,348 --> 00:12:16,999
+jerrycans.
+
+194
+00:12:17,377 --> 00:12:21,537
+Cherbourg itself was not captured
+until late June, and German mines and
+
+195
+00:12:21,557 --> 00:12:25,411
+underwater demolitions kept its
+harbor approaches impassable for weeks
+
+196
+00:12:25,437 --> 00:12:26,037
+afterward.
+
+197
+00:12:26,387 --> 00:12:29,981
+When Force PLUTO's specialized
+cable ships—HMS Latimer,
+
+198
+00:12:30,098 --> 00:12:35,352
+HMS Sancroft, HMS Holdfast, and the
+Conundrum tugs—finally launched Operation
+
+199
+00:12:35,372 --> 00:12:38,588
+BAMBI from the Isle of Wight
+to Cherbourg on August twelfth,
+
+200
+00:12:38,718 --> 00:12:43,555
+nineteen forty-four, the seventy-mile
+crossing immediately exposed the brutal
+
+201
+00:12:43,575 --> 00:12:47,481
+gap between peacetime rehearsals
+and wartime ocean realities.
+
+202
+00:12:48,542 --> 00:12:50,547
+Almost everything that could go wrong did.
+
+203
+00:12:50,927 --> 00:12:56,024
+On the very first lay, HMS Latimer
+paid out seventy miles of HAIS cable
+
+204
+00:12:56,044 --> 00:13:00,634
+successfully—only for an escorting
+British destroyer's anchor to snag and rip
+
+205
+00:13:00,654 --> 00:13:03,166
+the line open before pumping even began.
+
+206
+00:13:03,544 --> 00:13:08,980
+Two days later, HMS Sancroft's second
+HAIS cable suffered shore-end damage
+
+207
+00:13:09,000 --> 00:13:09,755
+during connection.
+
+208
+00:13:10,133 --> 00:13:14,214
+On August twenty-seventh, the first giant
+Conundrum drum jammed while trying to
+
+209
+00:13:14,234 --> 00:13:15,862
+rotate off the Isle of Wight.
+
+210
+00:13:16,239 --> 00:13:20,555
+As Sir Donald Banks of the Petroleum
+Warfare Department candidly admitted
+
+211
+00:13:20,575 --> 00:13:24,065
+afterward, while naval crews had
+mastered laying cable at sea,
+
+212
+00:13:24,351 --> 00:13:28,251
+connecting the heavy armored shore
+ends in roaring surf and repairing
+
+213
+00:13:28,271 --> 00:13:32,229
+shallow-water leaks proved far
+harder under live combat conditions.
+
+214
+00:13:32,607 --> 00:13:36,018
+Finally, on September
+twenty-second, nineteen forty-four,
+
+215
+00:13:36,161 --> 00:13:39,104
+a HAIS line across the
+BAMBI route went live,
+
+216
+00:13:39,195 --> 00:13:43,700
+delivering roughly fifty-six thousand
+imperial gallons a day into Cherbourg,
+
+217
+00:13:44,078 --> 00:13:48,739
+followed seven days later by a working
+HAMEL steel line laid by Conundrum Two.
+
+218
+00:13:49,117 --> 00:13:51,552
+Yet celebration lasted
+less than two weeks.
+
+219
+00:13:51,930 --> 00:13:56,141
+On October third, when engineers raised
+pumping pressure from fifty bar to
+
+220
+00:13:56,161 --> 00:14:00,907
+seventy bar—over one thousand pounds
+per square inch—to push more fuel across
+
+221
+00:14:00,927 --> 00:14:05,107
+the long seventy-mile run, both
+pipelines ruptured simultaneously:
+
+222
+00:14:05,588 --> 00:14:10,732
+the HAIS line blew a faulty coupling, and
+the steel HAMEL pipe tore open against
+
+223
+00:14:10,771 --> 00:14:12,581
+a jagged rock ledge on the seabed.
+
+224
+00:14:12,958 --> 00:14:15,979
+The next day, October
+fourth, nineteen forty-four,
+
+225
+00:14:16,122 --> 00:14:19,404
+Allied commanders shut Operation
+BAMBI down permanently.
+
+226
+00:14:19,781 --> 00:14:23,368
+After months of immense effort, the
+Isle of Wight route had delivered barely
+
+227
+00:14:23,388 --> 00:14:28,134
+three thousand three hundred long
+tons—roughly nine hundred thirty-five thousand
+
+228
+00:14:28,154 --> 00:14:29,755
+imperial gallons—of fuel.
+
+229
+00:14:30,133 --> 00:14:34,370
+By then, the Allied breakout from
+Normandy had already swept clear across
+
+230
+00:14:34,390 --> 00:14:38,062
+northern France, rendering Cherbourg
+far behind the front lines.
+
+231
+00:14:38,440 --> 00:14:42,678
+If the story had ended at Cherbourg,
+Operation PLUTO would be remembered as a
+
+232
+00:14:42,698 --> 00:14:44,312
+brave engineering failure.
+
+233
+00:14:44,690 --> 00:14:48,863
+Instead, the liberation of the
+Pas-de-Calais coast in September nineteen
+
+234
+00:14:48,883 --> 00:14:52,938
+forty-four opened the narrow Strait
+of Dover—and handed Arthur Hartley's
+
+235
+00:14:52,958 --> 00:14:55,497
+engineers their redemption
+in Operation DUMBO.
+
+236
+00:14:56,580 --> 00:15:00,896
+From Dungeness in Kent to the outer
+harbor beach of Boulogne in France—chosen
+
+237
+00:15:00,916 --> 00:15:05,414
+after mines ruled out nearby Ambleteuse—the
+Channel crossing shrank from seventy
+
+238
+00:15:05,434 --> 00:15:09,972
+miles down to roughly twenty-three
+nautical miles, or about thirty-one statute
+
+239
+00:15:09,992 --> 00:15:11,437
+miles of seabed cable.
+
+240
+00:15:11,816 --> 00:15:14,251
+Shorter length meant
+far lower friction loss,
+
+241
+00:15:14,304 --> 00:15:17,376
+dramatically faster laying
+times, and easier maintenance.
+
+242
+00:15:17,754 --> 00:15:22,942
+On October twenty-sixth, nineteen
+forty-four, HMS Sancroft completed the first
+
+243
+00:15:22,962 --> 00:15:27,955
+DUMBO HAIS pipeline into Boulogne, and
+petrol began surging under the Strait of
+
+244
+00:15:27,975 --> 00:15:29,720
+Dover without interruption.
+
+245
+00:15:30,098 --> 00:15:34,205
+That very first line stayed in continuous
+operation right through the end of the
+
+246
+00:15:34,225 --> 00:15:34,968
+war in Europe.
+
+247
+00:15:35,345 --> 00:15:38,809
+Lesson by lesson learned from
+BAMBI, Force PLUTO hit its stride.
+
+248
+00:15:39,186 --> 00:15:42,064
+Throughout November and
+December nineteen forty-four,
+
+249
+00:15:42,142 --> 00:15:46,784
+cable ships and Conundrum tugs shuttled
+back and forth across the foggy winter
+
+250
+00:15:46,804 --> 00:15:51,283
+Strait of Dover under minesweeper escort,
+reeling out pipeline after pipeline.
+
+251
+00:15:51,660 --> 00:15:56,458
+By December, seventeen working pipelines
+lay side by side along the Channel
+
+252
+00:15:56,478 --> 00:16:01,882
+seabed—eleven armored HAIS lead cables
+and six welded HAMEL steel lines,
+
+253
+00:16:02,129 --> 00:16:06,582
+each capable of pumping roughly one
+hundred twenty thousand imperial gallons
+
+254
+00:16:06,634 --> 00:16:08,066
+every twenty-four hours.
+
+255
+00:16:08,444 --> 00:16:12,343
+At Dungeness's hidden cottage control
+rooms, duty officers tracked pressure
+
+256
+00:16:12,363 --> 00:16:15,853
+gauges and wall boards studded
+with colored indicator disks,
+
+257
+00:16:15,944 --> 00:16:20,377
+linked by direct submarine telephone lines
+straight to French receiving tanks on
+
+258
+00:16:20,397 --> 00:16:21,830
+the cliffs north of Boulogne.
+
+259
+00:16:22,207 --> 00:16:26,731
+From Boulogne, Royal Engineers and
+American pipeline companies bolted together
+
+260
+00:16:26,751 --> 00:16:31,048
+hundreds of miles of six-inch overland
+Victaulic-jointed steel pipes,
+
+261
+00:16:31,139 --> 00:16:34,212
+pushing PLUTO's gasoline
+steadily forward through Calais,
+
+262
+00:16:34,473 --> 00:16:39,427
+Ghent, Antwerp, Eindhoven, and ultimately
+all the way across the Rhine River to
+
+263
+00:16:39,447 --> 00:16:41,204
+Emmerich inside Germany itself.
+
+264
+00:16:42,274 --> 00:16:46,551
+Operational data proved the stunning
+resilience of Hartley's submarine-cable
+
+265
+00:16:46,571 --> 00:16:47,183
+concept.
+
+266
+00:16:47,562 --> 00:16:51,918
+While the unarmored steel HAMEL pipes
+gradually corroded in salt water and
+
+267
+00:16:51,938 --> 00:16:55,876
+failed as expected after fifty-two
+to one hundred twelve days of
+
+268
+00:16:55,896 --> 00:17:00,928
+service—surpassing their original six-week
+design estimate—not a single properly
+
+269
+00:17:00,948 --> 00:17:05,492
+commissioned HAIS cable on the DUMBO
+route ever failed from mechanical wear.
+
+270
+00:17:05,870 --> 00:17:10,121
+Across the entire operation, total fuel
+leakage between the pumping tanks in
+
+271
+00:17:10,141 --> 00:17:14,392
+Kent and the receiving terminals in
+France measured less than one point one
+
+272
+00:17:14,411 --> 00:17:15,011
+percent.
+
+273
+00:17:15,258 --> 00:17:19,938
+By early nineteen forty-five, as Allied
+armies slammed through the winter snows
+
+274
+00:17:19,958 --> 00:17:22,354
+of the Ardennes and
+prepared to cross the Rhine,
+
+275
+00:17:22,498 --> 00:17:26,807
+Operation DUMBO was pumping more than
+one million imperial gallons of petrol
+
+276
+00:17:26,859 --> 00:17:32,308
+every single day—with peak daily system
+capacity surpassing one point three five
+
+277
+00:17:32,328 --> 00:17:36,488
+million gallons—completely immune to
+winter Channel gales that frequently pinned
+
+278
+00:17:36,508 --> 00:17:37,940
+coastal tankers in port.
+
+279
+00:17:38,318 --> 00:17:42,120
+When Allied commanders finally shut
+the pumps down on August seventh,
+
+280
+00:17:42,185 --> 00:17:46,820
+nineteen forty-five to conserve military
+manpower after Germany's surrender,
+
+281
+00:17:47,146 --> 00:17:51,761
+Operation PLUTO had delivered between
+one hundred seventy-two million and one
+
+282
+00:17:51,781 --> 00:17:56,149
+hundred eighty million imperial
+gallons—roughly eight hundred million liters—of
+
+283
+00:17:56,169 --> 00:17:58,565
+fuel across the seabed to Western Europe.
+
+284
+00:17:58,943 --> 00:18:02,550
+An honest historical verdict
+requires balancing two truths.
+
+285
+00:18:02,927 --> 00:18:05,193
+Postwar British official historian D.
+
+286
+00:18:05,622 --> 00:18:06,123
+J.
+
+287
+00:18:06,143 --> 00:18:10,121
+Payton-Smith pointed out rigorously
+that PLUTO contributed virtually nothing
+
+288
+00:18:10,141 --> 00:18:13,539
+during the decisive summer
+breakout of nineteen forty-four,
+
+289
+00:18:13,643 --> 00:18:16,417
+and that across the entire
+Northwest Europe campaign,
+
+290
+00:18:16,833 --> 00:18:21,345
+tankers and captured ports like Antwerp
+still carried roughly ninety-two percent
+
+291
+00:18:21,365 --> 00:18:25,753
+of Allied petroleum supplies, while
+PLUTO delivered roughly eight percent.
+
+292
+00:18:26,840 --> 00:18:31,000
+Yet numbers alone miss the strategic
+relief DUMBO delivered during the brutal
+
+293
+00:18:31,020 --> 00:18:33,494
+winter and spring of nineteen forty-five.
+
+294
+00:18:33,873 --> 00:18:37,890
+Delivering a guaranteed million gallons
+a day straight from British refineries
+
+295
+00:18:37,910 --> 00:18:42,330
+to the Rhine without docking a single
+tanker freed precious coastal fuel ships
+
+296
+00:18:42,350 --> 00:18:46,887
+to redeploy to the Pacific war against
+Japan—and ensured Field Marshal
+
+297
+00:18:46,907 --> 00:18:51,028
+Montgomery's Twenty-First Army Group
+never stalled for lack of storm-proof
+
+298
+00:18:51,048 --> 00:18:53,704
+petrol during the final
+offensive into Germany.
+
+299
+00:18:54,082 --> 00:18:58,606
+General Dwight Eisenhower wrote in his
+official Supreme Commander's report that
+
+300
+00:18:58,626 --> 00:19:03,366
+Operation PLUTO was second in daring
+only to the artificial Mulberry harbors,
+
+301
+00:19:03,392 --> 00:19:06,998
+crediting it with providing vital
+winter and spring fuel supplies.
+
+302
+00:19:07,376 --> 00:19:11,569
+Even after the guns fell silent,
+PLUTO delivered one final surprise.
+
+303
+00:19:11,946 --> 00:19:16,165
+Between September nineteen forty-six
+and October nineteen forty-nine,
+
+304
+00:19:16,321 --> 00:19:20,754
+British salvage vessels—including the
+veterans Holdfast and Latimer—returned to
+
+305
+00:19:20,774 --> 00:19:24,947
+the English Channel with heavy winches
+to clear the seabed for postwar fishing
+
+306
+00:19:24,967 --> 00:19:25,567
+trawlers.
+
+307
+00:19:25,931 --> 00:19:29,661
+Remarkably, salvage crews hauled up
+more than eighty-five percent of the
+
+308
+00:19:29,681 --> 00:19:33,821
+underwater network: roughly twenty-two
+thousand long tons of high-grade lead,
+
+309
+00:19:34,056 --> 00:19:38,984
+three thousand three hundred long tons
+of steel, and even seventy-five thousand
+
+310
+00:19:39,004 --> 00:19:43,554
+imperial gallons of perfectly usable
+wartime petrol still sealed inside the
+
+311
+00:19:43,574 --> 00:19:45,410
+intact HAIS cables.
+
+312
+00:19:45,787 --> 00:19:49,570
+Sold to fuel Britain's cash-strapped
+postwar housing and industrial
+
+313
+00:19:49,590 --> 00:19:53,788
+reconstruction, the recovered metal
+actually turned a substantial profit over
+
+314
+00:19:53,808 --> 00:19:54,980
+the cost of salvage.
+
+315
+00:19:55,358 --> 00:19:59,075
+More enduring still was the engineering
+revolution Arthur Hartley and his
+
+316
+00:19:59,095 --> 00:20:00,892
+colleagues accidentally launched.
+
+317
+00:20:01,269 --> 00:20:06,015
+Before nineteen forty-two, pumping
+pressurized hydrocarbons across dozens of
+
+318
+00:20:06,035 --> 00:20:10,058
+miles of deep, storm-swept ocean
+floor was considered science fiction.
+
+319
+00:20:10,436 --> 00:20:15,481
+Every modern subsea oil and gas pipeline—and
+every flexible armored umbilical
+
+320
+00:20:15,501 --> 00:20:18,613
+powering offshore energy
+platforms in the North Sea,
+
+321
+00:20:18,665 --> 00:20:23,554
+the Gulf of Mexico, and deep oceans
+worldwide—traces its direct engineering
+
+322
+00:20:23,574 --> 00:20:28,437
+ancestry back to a handful of disguised
+English holiday cottages and seventeen
+
+323
+00:20:28,457 --> 00:20:30,905
+silent pipes laid beneath
+the English Channel.

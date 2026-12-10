@@ -1,0 +1,28 @@
+{
+  "uploaded_at_utc": "2026-12-08T09:07:01+00:00",
+  "channel": {
+    "channel_id": "UCdWogGpeerFYFMMwFrdcK1w",
+    "title": "Know_About_History",
+    "custom_url": "@know_about_history",
+    "subscriber_count": "42",
+    "video_count": "116",
+    "expected_channel": "know_about_history",
+    "channel_matched": true
+  },
+  "video_id": "c1cJweJxN_M",
+  "watch_url": "https://www.youtube.com/watch?v=c1cJweJxN_M",
+  "studio_url": "https://studio.youtube.com/video/c1cJweJxN_M/edit",
+  "privacy_status": "private",
+  "publish_at": "2026-12-10T20:00:00Z",
+  "title": "How Allied Prisoners Built a Full-Size Glider Inside a Nazi Castle",
+  "tag_count": 17,
+  "thumbnail_uploaded": true,
+  "captions_uploaded": false,
+  "source_video": {
+    "path": "/home/antigravity/toktoki203/ww2_mmo_ytb/episodes/WW2-008_Colditz_Castle_Glider/06_video/final.mp4",
+    "size_mb": 1266.87,
+    "duration_sec": 1475.85,
+    "resolution": "1920x1080",
+    "faststart": true
+  }
+}

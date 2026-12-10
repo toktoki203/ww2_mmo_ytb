@@ -1,0 +1,59 @@
+{
+  "episode_id": "WW2-008",
+  "acts": [
+    {
+      "name": "Act 1 - The Impossible Discovery Inside Colditz Castle",
+      "start": 0.0,
+      "scenes": ["04_visuals/scene_02.png", "04_visuals/scene_01.png", "04_visuals/scene_02.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 2 - Why Oflag IV-C Became an Escape University",
+      "start": 73.16,
+      "scenes": ["04_visuals/scene_01.png", "04_visuals/scene_03.png", "04_visuals/scene_01.png", "04_visuals/scene_03.png"],
+      "fade_black_out": false
+    },
+    {
+      "name": "Act 3 - Tony Rolt Spots the Chapel Roof Blind Spot",
+      "start": 291.94,
+      "scenes": ["04_visuals/scene_04.png", "04_visuals/scene_01.png", "04_visuals/scene_04.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 4 - Bill Goldfinch Designs a Glider From a Library Book",
+      "start": 356.34,
+      "scenes": ["04_visuals/scene_05.png", "04_visuals/scene_04.png", "04_visuals/scene_05.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 5 - The False Wall and the Twelve Apostles",
+      "start": 508.1,
+      "scenes": ["04_visuals/scene_06.png", "04_visuals/scene_03.png", "04_visuals/scene_06.png"],
+      "fade_black_out": false
+    },
+    {
+      "name": "Act 6 - Gramophone-Spring Saws and Bed-Slat Wing Ribs",
+      "start": 626.49,
+      "scenes": ["04_visuals/scene_07.png", "04_visuals/scene_08.png", "04_visuals/scene_07.png", "04_visuals/scene_08.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 7 - Sleeping Bags and Boiled Millet Porridge",
+      "start": 832.74,
+      "scenes": ["04_visuals/scene_09.png", "04_visuals/scene_08.png", "04_visuals/scene_09.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 8 - The Concrete Bathtub Catapult",
+      "start": 926.82,
+      "scenes": ["04_visuals/scene_10.png", "04_visuals/scene_04.png", "04_visuals/scene_10.png", "04_visuals/scene_02.png"],
+      "fade_black_out": true
+    },
+    {
+      "name": "Act 9 - Liberation, Lost Original, and Proof It Could Fly",
+      "start": 1084.18,
+      "scenes": ["04_visuals/scene_11.png", "04_visuals/scene_02.png", "04_visuals/scene_05.png", "04_visuals/scene_12.png", "04_visuals/scene_10.png", "04_visuals/scene_12.png"],
+      "fade_black_out": false
+    }
+  ]
+}

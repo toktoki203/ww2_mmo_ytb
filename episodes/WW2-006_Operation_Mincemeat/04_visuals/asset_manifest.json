@@ -1,0 +1,21 @@
+{
+  "episode_id": "WW2-006",
+  "style": "Pure Black-and-White Monochrome Vintage Ink Engraving / Traditional Copperplate Etching",
+  "color_policy": "pure_bw_monochrome_zero_sepia_plus_subtle_archival_texture",
+  "normalizer": "pipeline/normalize_visual.py",
+  "all_assets_verified": true,
+  "assets": [
+    {"asset_id": "scene_01", "file": "04_visuals/scene_01.png", "chapter": "Act 1 & Act 7 — La Bota Beach Discovery", "resolution": "1920x1080", "max_rgb_chroma_diff": 0, "status": "approved_pure_bw"},
+    {"asset_id": "scene_02", "file": "04_visuals/scene_02.png", "chapter": "Act 2 — Whitehall Mediterranean Strategy", "resolution": "1920x1080", "max_rgb_chroma_diff": 0, "status": "approved_pure_bw"},
+    {"asset_id": "scene_03", "file": "04_visuals/scene_03.png", "chapter": "Act 3 & Act 4 — Montagu & Cholmondeley Planning Office", "resolution": "1920x1080", "max_rgb_chroma_diff": 0, "status": "approved_pure_bw"},
+    {"asset_id": "scene_04", "file": "04_visuals/scene_04.png", "chapter": "Act 4 — Hackney Mortuary Cold Vault", "resolution": "1920x1080", "max_rgb_chroma_diff": 0, "status": "approved_pure_bw"},
+    {"asset_id": "scene_05", "file": "04_visuals/scene_05.png", "chapter": "Act 5 — Major Martin Pocket Litter", "resolution": "1920x1080", "max_rgb_chroma_diff": 0, "status": "approved_pure_bw"},
+    {"asset_id": "scene_06", "file": "04_visuals/scene_06.png", "chapter": "Act 5 — Chained Briefcase & Vital Letters", "resolution": "1920x1080", "max_rgb_chroma_diff": 0, "status": "approved_pure_bw"},
+    {"asset_id": "scene_07", "file": "04_visuals/scene_07.png", "chapter": "Act 6 — Holy Loch & HMS Seraph Loading", "resolution": "1920x1080", "max_rgb_chroma_diff": 0, "status": "approved_pure_bw"},
+    {"asset_id": "scene_08", "file": "04_visuals/scene_08.png", "chapter": "Act 6 — Pre-Dawn Release Off Huelva", "resolution": "1920x1080", "max_rgb_chroma_diff": 0, "status": "approved_pure_bw"},
+    {"asset_id": "scene_09", "file": "04_visuals/scene_09.png", "chapter": "Act 7 — Madrid Steel-Rod Letter Extraction", "resolution": "1920x1080", "max_rgb_chroma_diff": 0, "status": "approved_pure_bw"},
+    {"asset_id": "scene_10", "file": "04_visuals/scene_10.png", "chapter": "Act 8 — Berlin High Command War Room", "resolution": "1920x1080", "max_rgb_chroma_diff": 0, "status": "approved_pure_bw"},
+    {"asset_id": "scene_11", "file": "04_visuals/scene_11.png", "chapter": "Act 8 — Operation Husky Armada Approaching Sicily", "resolution": "1920x1080", "max_rgb_chroma_diff": 0, "status": "approved_pure_bw"},
+    {"asset_id": "scene_12", "file": "04_visuals/scene_12.png", "chapter": "Act 9 — Huelva Cemetery Memorial & Reflection", "resolution": "1920x1080", "max_rgb_chroma_diff": 0, "status": "approved_pure_bw"}
+  ]
+}
