@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Resolve WW2-016's editorial scene anchors against current Brian word timings.
+"""Resolve supplied WW2 editorial scene anchors against current Brian timings.
 
 This does not generate or stretch narration, estimate timestamps, or certify audio
 content. Run again whenever narration or its WordBoundary timing file changes.
 An explicitly requested provisional map can be built without an MP3; otherwise an
 actual audio file and a matching measured duration are required.
+The existing WW2-016 CLI remains the default. Other approved episodes require an
+explicit episode ID and their own actual editorial plan and scene specification.
 """
 
 from __future__ import annotations
@@ -17,6 +19,8 @@ import re
 import subprocess
 import tempfile
 from pathlib import Path
+
+ALLOWED_EPISODES = frozenset(f"WW2-{number:03d}" for number in range(16, 25))
 
 
 def digest(path: Path) -> str:
@@ -48,7 +52,11 @@ def build_map(
     timestamps_path: Path,
     audio_path: Path,
     allow_missing_audio: bool = False,
+    *,
+    episode_id: str = "WW2-016",
 ) -> dict:
+    if episode_id not in ALLOWED_EPISODES:
+        raise ValueError("Episode ID must be one of the approved WW2-016 through WW2-024 episodes")
     script_path = episode_dir / "02_script/narration.txt"
     spec_path = episode_dir / "04_visuals/scenes_spec.json"
     plan = json.loads(plan_path.read_text(encoding="utf-8"))
@@ -56,8 +64,18 @@ def build_map(
     spec = json.loads(spec_path.read_text(encoding="utf-8"))
     source = tokens(script_path.read_text(encoding="utf-8"))
 
-    if plan.get("episode_id") != "WW2-016":
-        raise ValueError("This editorial plan must identify WW2-016")
+    if not isinstance(plan, dict) or plan.get("episode_id") != episode_id:
+        raise ValueError("Editorial plan episode ID does not match the explicitly selected episode")
+    if not isinstance(plan.get("beats"), list) or not plan["beats"]:
+        raise ValueError("An actual, nonempty editorial anchor plan is required")
+    expected_scenes = {f"scene_{number:02d}.png" for number in range(1, 13)}
+    if (
+        not isinstance(spec, list)
+        or len(spec) != 12
+        or any(not isinstance(scene, dict) for scene in spec)
+        or {scene.get("filename") for scene in spec} != expected_scenes
+    ):
+        raise ValueError("The episode scene specification must define exactly twelve distinct scene filenames")
     if timing.get("voice") != "en-US-BrianNeural":
         raise ValueError("Timing file does not identify the approved Brian voice")
     if timing.get("rate") != "-4%":
@@ -167,7 +185,7 @@ def build_map(
             raise ValueError(f"Editorial beat shorter than one second: {act['name']}")
 
     return {
-        "episode_id": "WW2-016",
+        "episode_id": episode_id,
         "timing_status": (
             "measured_audio_duration_matches_word_timing_metadata"
             if actual_duration is not None else "PROVISIONAL_NO_MASTER_AUDIO"
@@ -197,6 +215,7 @@ def build_map(
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--episode-dir", type=Path, required=True)
+    parser.add_argument("--episode-id", choices=sorted(ALLOWED_EPISODES), default="WW2-016")
     parser.add_argument("--plan", type=Path)
     parser.add_argument("--timestamps", type=Path)
     parser.add_argument("--audio", type=Path)
@@ -212,6 +231,7 @@ def main() -> int:
         args.timestamps or episode / "05_timeline/word_timestamps.json",
         args.audio or episode / "03_audio/narration_master.mp3",
         args.allow_missing_audio,
+        episode_id=args.episode_id,
     )
     # Validate the interface to the existing timeline builder in a temporary
     # directory. Never leave a provisional final timeline behind as a side effect.
@@ -236,7 +256,7 @@ def main() -> int:
     if any(abs(a["end"] - b["start"]) > 0.001 for a, b in zip(shots, shots[1:])):
         raise ValueError("Generated timeline has a gap or overlap")
     validation = {
-        "episode_id": "WW2-016",
+        "episode_id": args.episode_id,
         "check": "scene_map_integration_with_existing_build_timeline",
         "status": "PASS_PLANNING_ONLY",
         "timing_status": result["timing_status"],

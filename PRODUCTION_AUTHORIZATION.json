@@ -45,5 +45,10 @@
   "preserve_workflow": ".github/workflows/weekly_youtube_audit.yml",
   "never_log_or_commit_credentials": true,
   "no_permission_to_publish_without_media_qc": true,
-  "preserved_workflow_sha256": "71b14a8f42212ce907f3e66ce7c7cdcbee1ae86d2b89afabee3006d9e0dbb246"
+  "preserved_workflow_sha256": "71b14a8f42212ce907f3e66ce7c7cdcbee1ae86d2b89afabee3006d9e0dbb246",
+  "original_private_narration_github_export": {
+    "authorized": false,
+    "reason": "Automatic approval review specifically rejected publishing the original private Drive MP3 to the public repository under the source/workflow authorization.",
+    "alternative": "Synthesize Brian from the approved public script in temporary runner storage; regenerate alignment and perform fresh audio/video QC; exclude raw master MP3 from Git and artifacts."
+  }
 }

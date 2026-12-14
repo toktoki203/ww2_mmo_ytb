@@ -1,0 +1,196 @@
+name: WW2 Publish Verified Episode
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - production/publish_requests/WW2-*.json
+      - production/finalize_requests/WW2-*.json
+  workflow_dispatch:
+    inputs:
+      request:
+        description: Committed publish_requests or finalize_requests JSON with actual review
+        required: true
+        type: string
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  resolve:
+    if: github.repository == 'toktoki203/ww2_mmo_ytb' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      request_path: ${{ steps.request.outputs.request_path }}
+      episode_id: ${{ steps.request.outputs.episode_id }}
+      operation: ${{ steps.request.outputs.operation }}
+      control_path: ${{ steps.request.outputs.control_path }}
+    steps:
+      - name: Checkout publication request
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Select exactly one committed publication request
+        id: request
+        run: python -B pipeline/ww2_render_bundle.py select-request --kind publish
+
+  publish:
+    name: Publish ${{ needs.resolve.outputs.episode_id }}
+    needs: resolve
+    if: github.repository == 'toktoki203/ww2_mmo_ytb' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    concurrency:
+      group: ww2-publish-${{ needs.resolve.outputs.episode_id }}
+      cancel-in-progress: false
+    env:
+      REQUEST_PATH: ${{ needs.resolve.outputs.request_path }}
+      CONTROL_PATH: ${{ needs.resolve.outputs.control_path }}
+      OPERATION: ${{ needs.resolve.outputs.operation }}
+    steps:
+      - name: Checkout exact publication policy and request
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Set up Python 3.12
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.12'
+      - name: Verify source artifact and reject previous upload attempts
+        id: source
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$OPERATION" = finalize ]; then
+            python -B pipeline/ww2_render_bundle.py verify-source --request "$REQUEST_PATH" --finalize-request "$CONTROL_PATH"
+          else
+            python -B pipeline/ww2_render_bundle.py verify-source --request "$REQUEST_PATH"
+          fi
+      - name: Download the exact verified render artifact
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          artifact-ids: ${{ steps.source.outputs.artifact_id }}
+          run-id: ${{ steps.source.outputs.run_id }}
+          repository: toktoki203/ww2_mmo_ytb
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/ww2-render-bundle
+          merge-multiple: true
+      - name: Download exact known-video checkpoint for finalize-only recovery
+        if: needs.resolve.outputs.operation == 'finalize'
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          artifact-ids: ${{ steps.source.outputs.checkpoint_artifact_id }}
+          run-id: ${{ steps.source.outputs.checkpoint_run_id }}
+          repository: toktoki203/ww2_mmo_ytb
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/ww2-publish-state
+          merge-multiple: true
+      - name: Verify downloaded checkpoint and unchanged publication request
+        if: needs.resolve.outputs.operation == 'finalize'
+        run: |
+          python -B pipeline/ww2_render_bundle.py verify-checkpoint \
+            --request "$REQUEST_PATH" --finalize-request "$CONTROL_PATH" \
+            --checkpoint "$RUNNER_TEMP/ww2-publish-state/checkpoint.json"
+      - name: Install technical QC and Google API dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          python -m pip install --quiet --disable-pip-version-check 'numpy>=1.26,<3' 'Pillow>=10,<13' 'google-api-python-client>=2.140,<3' 'google-auth[requests]>=2.30,<3' 'google-auth-httplib2>=0.2,<1'
+      - name: Validate immutable media and actual review receipt
+        env:
+          REVIEW_PATH: ${{ steps.source.outputs.review_path }}
+          SOURCE_ARTIFACT_ID: ${{ steps.source.outputs.artifact_id }}
+          SOURCE_RUN_ID: ${{ steps.source.outputs.run_id }}
+          SOURCE_RUN_ATTEMPT: ${{ steps.source.outputs.run_attempt }}
+          SOURCE_ARTIFACT_DIGEST: ${{ steps.source.outputs.artifact_digest }}
+        run: |
+          python -B pipeline/ww2_publish_verified.py validate \
+            --request "$REQUEST_PATH" --review "$REVIEW_PATH" \
+            --package-root "$RUNNER_TEMP/ww2-render-bundle" --checkpoint "$RUNNER_TEMP/ww2-publish-state/checkpoint.json" \
+            --source-artifact-id "$SOURCE_ARTIFACT_ID" --source-run-id "$SOURCE_RUN_ID" \
+            --source-run-attempt "$SOURCE_RUN_ATTEMPT" --source-artifact-digest "$SOURCE_ARTIFACT_DIGEST" \
+            --expected-channel know_about_history --category-id 22 --confirm-approved
+      - name: Prepare sanitized upload intent
+        if: needs.resolve.outputs.operation == 'publish'
+        run: |
+          python -B pipeline/ww2_render_bundle.py write-intent \
+            --request "$REQUEST_PATH" --out "$RUNNER_TEMP/ww2-publish-state/upload_intent.json"
+      - name: Persist intent before any video insertion
+        id: intent_artifact
+        if: needs.resolve.outputs.operation == 'publish'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: ww2-upload-intent-${{ needs.resolve.outputs.episode_id }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/ww2-publish-state/upload_intent.json
+          if-no-files-found: error
+          include-hidden-files: false
+          retention-days: 90
+      - name: Verify intent is durably stored in this run
+        if: needs.resolve.outputs.operation == 'publish'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          INTENT_ARTIFACT_ID: ${{ steps.intent_artifact.outputs.artifact-id }}
+          INTENT_ARTIFACT_DIGEST: ${{ steps.intent_artifact.outputs.artifact-digest }}
+        run: |
+          python -B pipeline/ww2_render_bundle.py confirm-intent \
+            --request "$REQUEST_PATH" --artifact-id "$INTENT_ARTIFACT_ID" --artifact-digest "$INTENT_ARTIFACT_DIGEST"
+      - name: Upload reviewed video privately
+        id: upload_private
+        if: needs.resolve.outputs.operation == 'publish'
+        timeout-minutes: 30
+        env:
+          YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+          REVIEW_PATH: ${{ steps.source.outputs.review_path }}
+          SOURCE_ARTIFACT_ID: ${{ steps.source.outputs.artifact_id }}
+          SOURCE_RUN_ID: ${{ steps.source.outputs.run_id }}
+          SOURCE_RUN_ATTEMPT: ${{ steps.source.outputs.run_attempt }}
+          SOURCE_ARTIFACT_DIGEST: ${{ steps.source.outputs.artifact_digest }}
+          INTENT_ARTIFACT_ID: ${{ steps.intent_artifact.outputs.artifact-id }}
+        run: |
+          python -B pipeline/ww2_publish_verified.py upload-private \
+            --request "$REQUEST_PATH" --review "$REVIEW_PATH" \
+            --package-root "$RUNNER_TEMP/ww2-render-bundle" --checkpoint "$RUNNER_TEMP/ww2-publish-state/checkpoint.json" \
+            --source-artifact-id "$SOURCE_ARTIFACT_ID" --source-run-id "$SOURCE_RUN_ID" \
+            --source-run-attempt "$SOURCE_RUN_ATTEMPT" --source-artifact-digest "$SOURCE_ARTIFACT_DIGEST" \
+            --intent "$RUNNER_TEMP/ww2-publish-state/upload_intent.json" --intent-artifact-id "$INTENT_ARTIFACT_ID" \
+            --expected-channel know_about_history --category-id 22 --confirm-approved
+      - name: Persist private upload checkpoint even after failure
+        id: checkpoint_artifact
+        if: always() && steps.upload_private.outcome != 'skipped' && steps.upload_private.outcome != ''
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: ww2-upload-checkpoint-${{ needs.resolve.outputs.episode_id }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/ww2-publish-state/checkpoint.json
+          if-no-files-found: error
+          include-hidden-files: false
+          retention-days: 90
+      - name: Finalize thumbnail captions and approved schedule
+        id: finalize
+        if: success() && (needs.resolve.outputs.operation == 'finalize' || (steps.upload_private.outcome == 'success' && steps.checkpoint_artifact.outcome == 'success'))
+        timeout-minutes: 10
+        env:
+          YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+          REVIEW_PATH: ${{ steps.source.outputs.review_path }}
+          SOURCE_ARTIFACT_ID: ${{ steps.source.outputs.artifact_id }}
+          SOURCE_RUN_ID: ${{ steps.source.outputs.run_id }}
+          SOURCE_RUN_ATTEMPT: ${{ steps.source.outputs.run_attempt }}
+          SOURCE_ARTIFACT_DIGEST: ${{ steps.source.outputs.artifact_digest }}
+        run: |
+          python -B pipeline/ww2_publish_verified.py finalize \
+            --request "$REQUEST_PATH" --review "$REVIEW_PATH" \
+            --package-root "$RUNNER_TEMP/ww2-render-bundle" --checkpoint "$RUNNER_TEMP/ww2-publish-state/checkpoint.json" \
+            --source-artifact-id "$SOURCE_ARTIFACT_ID" --source-run-id "$SOURCE_RUN_ID" \
+            --source-run-attempt "$SOURCE_RUN_ATTEMPT" --source-artifact-digest "$SOURCE_ARTIFACT_DIGEST" \
+            --expected-channel know_about_history --category-id 22 --confirm-approved
+      - name: Persist sanitized publication outcome
+        if: always() && steps.finalize.outcome != 'skipped' && steps.finalize.outcome != ''
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: ww2-publication-receipt-${{ needs.resolve.outputs.episode_id }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/ww2-publish-state/checkpoint.json
+          if-no-files-found: error
+          include-hidden-files: false
+          retention-days: 90

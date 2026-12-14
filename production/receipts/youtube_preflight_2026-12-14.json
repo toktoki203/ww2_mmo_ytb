@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-12-14T03:25:14.157410+00:00",
+  "status": "connection_verified",
+  "expected_channel": {
+    "id": "UCdWogGpeerFYFMMwFrdcK1w",
+    "handle": "@know_about_history"
+  },
+  "channel_identity_verified": true,
+  "channel": {
+    "id": "UCdWogGpeerFYFMMwFrdcK1w",
+    "handle": "@know_about_history"
+  },
+  "scope_metadata": {
+    "known": true,
+    "source": "google_granted_scopes",
+    "grants": {
+      "youtube_readonly": true,
+      "youtube_upload": true,
+      "youtube_force_ssl": true,
+      "youtube_full_access": false
+    }
+  },
+  "read_operation": "channels.list(mine=true)",
+  "upload_or_schedule_performed": false,
+  "upload_or_schedule_permission_tested": false,
+  "failure_category": null
+}

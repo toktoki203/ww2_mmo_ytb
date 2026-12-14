@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-12-14T03:42:18.622422+00:00",
+  "status": "PASS_IMPLEMENTATION_CHECKS_ONLY",
+  "repository": "toktoki203/ww2_mmo_ytb",
+  "source_readiness_commit": "b4f6e1b3637b92bbcf3a408fe0a5170648acc3e4",
+  "verification": {
+    "command": "python -B -m unittest discover -s pipeline -p 'test_ww2_*.py'",
+    "tests_passed": 50,
+    "tests_failed": 0,
+    "isolated_real_input_mapper_and_timeline": {
+      "result": "PASS_PLANNING_ONLY",
+      "shots": 63,
+      "scene_paths": 12,
+      "start_sec": 0,
+      "end_sec": 1060.464,
+      "matches_current_timeline": true,
+      "scope": "Original reference master; preserves original 016 CLI and explicit episode-ID mode. No new TTS executed."
+    }
+  },
+  "tested_file_sha256": {
+    ".github/workflows/ww2_render_episode.yml": "f27e7804d519feb4584189d432e87b133efd65ebfdb663863e84a90c23c6185c",
+    ".github/workflows/ww2_publish_episode.yml": "9ec6793591eaea37c8fb04686fd1a6eb918e6d560c5aff75733213669884bb1f",
+    "pipeline/ww2_render_bundle.py": "ac8b1697378267e7b2783c85de223fffd332ddc81bec3c60d285572e10fd23c1",
+    "pipeline/ww2_release_gate.py": "684e68ae5b0e51c8ff317cce003607677a310c28e53135d6259964dd741bbc49",
+    "pipeline/ww2_publish_verified.py": "e665944b0dcab753a6631ae3fbbb613bcccf31fa2cfb85cc48a4042b8a1a7a0d",
+    "pipeline/test_ww2_publication.py": "50e46ce2d883d6900eb1ea4bd1c129b88e4b7f438d921e5f8a189ae146964967",
+    "pipeline/test_ww2_workflow.py": "f4cef5187c0c46bec82a8ccd013d173ce5ea4ef599e96aefac38b192d8992fec",
+    "pipeline/build_ww2_016_scene_map.py": "f9239cb541bd6e697cac5efcc7aa7e5adad81917ac7ac0c506c08598ceca791f"
+  },
+  "weekly_audit_sha256": "71b14a8f42212ce907f3e66ce7c7cdcbee1ae86d2b89afabee3006d9e0dbb246",
+  "canonical_description_sha256": "ccb77309b198f399b349a4bca9c0ffa76bc373ee038929293c39b89b0afead31",
+  "youtube_preflight_run_id": 49205186480,
+  "full_episode_render_performed": false,
+  "actual_visual_review_pass_created": false,
+  "youtube_upload_performed": false,
+  "youtube_schedule_created": false,
+  "remaining_media_inputs": [
+    "scene_04.png through scene_12.png",
+    "thumbnail_A.png"
+  ],
+  "production_request_created": false,
+  "planned_default_audio_mode": "brian_in_runner",
+  "runner_synthesis_executed": false,
+  "raw_original_audio_github_export": "blocked_by_automatic_approval_review_and_stopped",
+  "raw_master_allowed_in_render_artifact": false
+}
