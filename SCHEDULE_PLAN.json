@@ -158,6 +158,113 @@
       "video_id": "vdyhV28n8o0",
       "watch_url": "https://www.youtube.com/watch?v=vdyhV28n8o0",
       "studio_url": "https://studio.youtube.com/video/vdyhV28n8o0/edit"
+    },
+    {
+      "order": 11,
+      "episode_id": "WW2-016",
+      "slug": "Battle_off_Samar_Taffy3",
+      "title": "3 Tiny Destroyers vs Yamato: The Suicide Charge Japan Feared",
+      "target_publish_at_utc": "2026-12-14T11:00:00Z",
+      "target_publish_vn": "2026-12-14 18:00 ICT",
+      "status": "awaiting_images",
+      "drive_folder_id": "1kTQ07bhYMIvsk7afP4S9POA9DtY3k77T",
+      "note": "Target only; not uploaded or scheduled on YouTube."
+    },
+    {
+      "order": 12,
+      "episode_id": "WW2-017",
+      "slug": "VT_Proximity_Fuze",
+      "title": "The Radar Shell: America's Secret Ammo That Broke the Bulge",
+      "target_publish_at_utc": "2026-12-15T11:00:00Z",
+      "target_publish_vn": "2026-12-15 18:00 ICT",
+      "status": "planned_inputs_incomplete",
+      "drive_folder_id": "1Qyrw2RCTBWr5Q6yi_0CfcBV6AXFkFmAv",
+      "note": "Target only; not uploaded or scheduled on YouTube."
+    },
+    {
+      "order": 13,
+      "episode_id": "WW2-018",
+      "slug": "St_Nazaire_Raid",
+      "title": "4.5 Tons of TNT: The Suicide Ship That Destroyed Hitler's Dock",
+      "target_publish_at_utc": "2026-12-16T11:00:00Z",
+      "target_publish_vn": "2026-12-16 18:00 ICT",
+      "status": "planned_inputs_incomplete",
+      "drive_folder_id": "1KZFu8gqeSjF88BftoARipfqhibO9oi5p",
+      "note": "Target only; not uploaded or scheduled on YouTube."
+    },
+    {
+      "order": 14,
+      "episode_id": "WW2-019",
+      "slug": "Bouncing_Bomb_Dambusters",
+      "title": "60 Feet Above Water: The Spinning Bomb That Broke Nazi Dams",
+      "target_publish_at_utc": "2026-12-17T11:00:00Z",
+      "target_publish_vn": "2026-12-17 18:00 ICT",
+      "status": "planned_inputs_incomplete",
+      "drive_folder_id": "1_b2igTrroRFasm5ncW_v697MIscejLNX",
+      "note": "Target only; not uploaded or scheduled on YouTube."
+    },
+    {
+      "order": 15,
+      "episode_id": "WW2-020",
+      "slug": "Capture_of_U505",
+      "title": "11 Minutes to Sink: How US Sailors Boarded a Live Nazi U-Boat",
+      "target_publish_at_utc": "2026-12-18T11:00:00Z",
+      "target_publish_vn": "2026-12-18 18:00 ICT",
+      "status": "planned_inputs_incomplete",
+      "drive_folder_id": "1sKRvRTnLttHCtz1gLu6mgW2iAA8gKlY-",
+      "note": "Target only; not uploaded or scheduled on YouTube."
+    },
+    {
+      "order": 16,
+      "episode_id": "WW2-021",
+      "slug": "De_Havilland_Mosquito",
+      "title": "The Plywood Bomber: Why Hitler's Best Fighters Couldn't Catch It",
+      "target_publish_at_utc": "2026-12-18T20:00:00Z",
+      "target_publish_vn": "2026-12-19 03:00 ICT",
+      "status": "planned_inputs_incomplete",
+      "drive_folder_id": "11ExWOIlymtMusDaPMbDzPAfBoaRAMpNo",
+      "note": "Target only; not uploaded or scheduled on YouTube."
+    },
+    {
+      "order": 17,
+      "episode_id": "WW2-022",
+      "slug": "Hobarts_Funnies",
+      "title": "Hobart's \"Funnies\": The Weird Tanks That Cracked D-Day Beaches",
+      "target_publish_at_utc": "2026-12-19T11:00:00Z",
+      "target_publish_vn": "2026-12-19 18:00 ICT",
+      "status": "planned_inputs_incomplete",
+      "drive_folder_id": "1ha0LAjs3qjEtQwKYP6P7Ec_EkbD-8tmn",
+      "note": "Target only; not uploaded or scheduled on YouTube."
+    },
+    {
+      "order": 18,
+      "episode_id": "WW2-023",
+      "slug": "Sherman_Firefly",
+      "title": "The 17-Pounder Sherman: Why German Tiger Crews Hunted It First",
+      "target_publish_at_utc": "2026-12-20T02:00:00Z",
+      "target_publish_vn": "2026-12-20 09:00 ICT",
+      "status": "planned_inputs_incomplete",
+      "drive_folder_id": "1UbhhkVmwncusItB39yOUE-79BvMA-7qR",
+      "note": "Target only; not uploaded or scheduled on YouTube."
+    },
+    {
+      "order": 19,
+      "episode_id": "WW2-024",
+      "slug": "Cabanatuan_Raid",
+      "title": "121 Rangers vs 8,000: The Night Raid That Freed 513 POWs",
+      "target_publish_at_utc": "2026-12-20T11:00:00Z",
+      "target_publish_vn": "2026-12-20 18:00 ICT",
+      "status": "planned_inputs_incomplete",
+      "drive_folder_id": "1bLuqiRhrkT4yVvSfzQbU8Q4JfPhgteS9",
+      "note": "Target only; not uploaded or scheduled on YouTube."
     }
-  ]
+  ],
+  "weekly_override": {
+    "start_local_date": "2026-12-14",
+    "end_local_date": "2026-12-20",
+    "videos_per_day": 2,
+    "timezone": "Asia/Bangkok",
+    "source": "CHATGPT_IMAGE_PROMPTS_WEEK_DEC14_20.md",
+    "new_episode_plan": "DRIVE_PRODUCTION_PLAN.json"
+  }
 }

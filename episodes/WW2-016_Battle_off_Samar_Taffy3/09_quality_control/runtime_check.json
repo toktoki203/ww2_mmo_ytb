@@ -1,0 +1,32 @@
+{
+  "purpose": "8-second runtime smoke check only; not the final episode",
+  "render": {
+    "preset": "superfast",
+    "crf": 25,
+    "chunk_sec": 240,
+    "max_chunks": 2
+  },
+  "duration_sec": 8.0,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "pixel_format": "yuv420p",
+  "faststart": true,
+  "technical_errors": [],
+  "technical_warnings": [],
+  "sampled_zero_diff_pairs": {
+    "start": 0,
+    "mid": 0,
+    "end": 0
+  },
+  "actual_stills_inspected": [
+    1.2,
+    4.0,
+    6.5
+  ],
+  "full_motion_playback_reviewed": false,
+  "full_episode_qc_passed": false,
+  "source_audio_sha256": "3fb490fb5a3dde326b5215d5f948e7e0b8d2e207b22559e587b1a20614237bab"
+}

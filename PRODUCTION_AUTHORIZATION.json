@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "owner_authorized_at_utc": "2026-12-14T03:20:59.074937+00:00",
+  "scope": "Owner explicitly authorized pushing the prepared check/upload workflows to main and using the repository YouTube secret for WW2-016 through WW2-024 after full QC.",
+  "repository": "toktoki203/ww2_mmo_ytb",
+  "branch": "main",
+  "episodes": [
+    "WW2-016",
+    "WW2-017",
+    "WW2-018",
+    "WW2-019",
+    "WW2-020",
+    "WW2-021",
+    "WW2-022",
+    "WW2-023",
+    "WW2-024"
+  ],
+  "channel_handle": "know_about_history",
+  "channel_id": "UCdWogGpeerFYFMMwFrdcK1w",
+  "credential_reference": "secrets.YOUTUBE_OAUTH_JSON",
+  "permissions": {
+    "push_current_changes_and_check_upload_workflows": true,
+    "verify_channel_with_repository_secret": true,
+    "upload_and_schedule_after_qc": true
+  },
+  "required_flags": [
+    "--expected-channel",
+    "know_about_history",
+    "--category-id",
+    "22",
+    "--confirm-approved"
+  ],
+  "required_qc": {
+    "video_qc_errors": [],
+    "faststart": true,
+    "sampled_zero_diff_pairs": 0,
+    "actual_frame_review": [
+      "01_start",
+      "03_mid",
+      "05_end"
+    ],
+    "thumbnail_review": "thumbnail_A.png"
+  },
+  "preserve_short_description": true,
+  "preserve_workflow": ".github/workflows/weekly_youtube_audit.yml",
+  "never_log_or_commit_credentials": true,
+  "no_permission_to_publish_without_media_qc": true,
+  "preserved_workflow_sha256": "71b14a8f42212ce907f3e66ce7c7cdcbee1ae86d2b89afabee3006d9e0dbb246"
+}

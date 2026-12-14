@@ -122,6 +122,105 @@
       "video_id": "vdyhV28n8o0",
       "watch_url": "https://www.youtube.com/watch?v=vdyhV28n8o0",
       "studio_url": "https://studio.youtube.com/video/vdyhV28n8o0/edit"
+    },
+    {
+      "episode_id": "WW2-016",
+      "title": "3 Tiny Destroyers vs Yamato: The Suicide Charge Japan Feared",
+      "path": "episodes/WW2-016_Battle_off_Samar_Taffy3",
+      "status": "awaiting_images",
+      "target_publish_at_utc": "2026-12-14T11:00:00Z",
+      "target_publish_vn": "2026-12-14 18:00 ICT",
+      "drive_folder_id": "1kTQ07bhYMIvsk7afP4S9POA9DtY3k77T",
+      "directory_exists_at_plan_creation": true,
+      "note": "Production target only; YouTube upload receipt required before marking scheduled."
+    },
+    {
+      "episode_id": "WW2-017",
+      "title": "The Radar Shell: America's Secret Ammo That Broke the Bulge",
+      "path": "episodes/WW2-017_VT_Proximity_Fuze",
+      "status": "planned_inputs_incomplete",
+      "target_publish_at_utc": "2026-12-15T11:00:00Z",
+      "target_publish_vn": "2026-12-15 18:00 ICT",
+      "drive_folder_id": "1Qyrw2RCTBWr5Q6yi_0CfcBV6AXFkFmAv",
+      "directory_exists_at_plan_creation": false,
+      "note": "Production target only; YouTube upload receipt required before marking scheduled."
+    },
+    {
+      "episode_id": "WW2-018",
+      "title": "4.5 Tons of TNT: The Suicide Ship That Destroyed Hitler's Dock",
+      "path": "episodes/WW2-018_St_Nazaire_Raid",
+      "status": "planned_inputs_incomplete",
+      "target_publish_at_utc": "2026-12-16T11:00:00Z",
+      "target_publish_vn": "2026-12-16 18:00 ICT",
+      "drive_folder_id": "1KZFu8gqeSjF88BftoARipfqhibO9oi5p",
+      "directory_exists_at_plan_creation": false,
+      "note": "Production target only; YouTube upload receipt required before marking scheduled."
+    },
+    {
+      "episode_id": "WW2-019",
+      "title": "60 Feet Above Water: The Spinning Bomb That Broke Nazi Dams",
+      "path": "episodes/WW2-019_Bouncing_Bomb_Dambusters",
+      "status": "planned_inputs_incomplete",
+      "target_publish_at_utc": "2026-12-17T11:00:00Z",
+      "target_publish_vn": "2026-12-17 18:00 ICT",
+      "drive_folder_id": "1_b2igTrroRFasm5ncW_v697MIscejLNX",
+      "directory_exists_at_plan_creation": false,
+      "note": "Production target only; YouTube upload receipt required before marking scheduled."
+    },
+    {
+      "episode_id": "WW2-020",
+      "title": "11 Minutes to Sink: How US Sailors Boarded a Live Nazi U-Boat",
+      "path": "episodes/WW2-020_Capture_of_U505",
+      "status": "planned_inputs_incomplete",
+      "target_publish_at_utc": "2026-12-18T11:00:00Z",
+      "target_publish_vn": "2026-12-18 18:00 ICT",
+      "drive_folder_id": "1sKRvRTnLttHCtz1gLu6mgW2iAA8gKlY-",
+      "directory_exists_at_plan_creation": false,
+      "note": "Production target only; YouTube upload receipt required before marking scheduled."
+    },
+    {
+      "episode_id": "WW2-021",
+      "title": "The Plywood Bomber: Why Hitler's Best Fighters Couldn't Catch It",
+      "path": "episodes/WW2-021_De_Havilland_Mosquito",
+      "status": "planned_inputs_incomplete",
+      "target_publish_at_utc": "2026-12-18T20:00:00Z",
+      "target_publish_vn": "2026-12-19 03:00 ICT",
+      "drive_folder_id": "11ExWOIlymtMusDaPMbDzPAfBoaRAMpNo",
+      "directory_exists_at_plan_creation": false,
+      "note": "Production target only; YouTube upload receipt required before marking scheduled."
+    },
+    {
+      "episode_id": "WW2-022",
+      "title": "Hobart's \"Funnies\": The Weird Tanks That Cracked D-Day Beaches",
+      "path": "episodes/WW2-022_Hobarts_Funnies",
+      "status": "planned_inputs_incomplete",
+      "target_publish_at_utc": "2026-12-19T11:00:00Z",
+      "target_publish_vn": "2026-12-19 18:00 ICT",
+      "drive_folder_id": "1ha0LAjs3qjEtQwKYP6P7Ec_EkbD-8tmn",
+      "directory_exists_at_plan_creation": false,
+      "note": "Production target only; YouTube upload receipt required before marking scheduled."
+    },
+    {
+      "episode_id": "WW2-023",
+      "title": "The 17-Pounder Sherman: Why German Tiger Crews Hunted It First",
+      "path": "episodes/WW2-023_Sherman_Firefly",
+      "status": "planned_inputs_incomplete",
+      "target_publish_at_utc": "2026-12-20T02:00:00Z",
+      "target_publish_vn": "2026-12-20 09:00 ICT",
+      "drive_folder_id": "1UbhhkVmwncusItB39yOUE-79BvMA-7qR",
+      "directory_exists_at_plan_creation": false,
+      "note": "Production target only; YouTube upload receipt required before marking scheduled."
+    },
+    {
+      "episode_id": "WW2-024",
+      "title": "121 Rangers vs 8,000: The Night Raid That Freed 513 POWs",
+      "path": "episodes/WW2-024_Cabanatuan_Raid",
+      "status": "planned_inputs_incomplete",
+      "target_publish_at_utc": "2026-12-20T11:00:00Z",
+      "target_publish_vn": "2026-12-20 18:00 ICT",
+      "drive_folder_id": "1bLuqiRhrkT4yVvSfzQbU8Q4JfPhgteS9",
+      "directory_exists_at_plan_creation": false,
+      "note": "Production target only; YouTube upload receipt required before marking scheduled."
     }
   ]
 }

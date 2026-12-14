@@ -1,0 +1,239 @@
+{
+  "episode_id": "WW2-016",
+  "notes": [
+    "Anchors are editorial decisions tied to spoken content, not equal fractions of the episode duration.",
+    "Scene pools contain only contextually relevant illustrations. Existing build_timeline.py selects actual sentence/pause cuts and varies camera framing within each beat.",
+    "All images are historical illustrations, not archival evidence. The art cannot depict every ship and incident literally; generic carrier and crew shots provide contextual coverage where a dedicated illustration is absent.",
+    "The night passage in scene_03 is confined to the preceding-night strategic setup. It is not used as a literal daytime withdrawal shot.",
+    "Scene_06 explicitly depicts Johnston versus Kumano. Do not use it as a literal image of Hoel, Heermann, or Samuel B. Roberts.",
+    "Scene_12 depicts Johnston's sinking and the reported salute. Do not use it as a literal picture of Roberts's or Gambier Bay's sinking.",
+    "Scenes_05 and _07 depict the Johnston commander; scene_11 depicts Kurita. Avoid using those portraits to stand in for Sprague, Kintberger, Hathaway, or Copeland.",
+    "A single-scene beat can use more than one camera framing when needed. Preserve content alignment rather than alternating to an unrelated picture to meet a fixed visual-change quota.",
+    "After re-synthesizing audio, run build_ww2_016_scene_map.py again without --allow-missing-audio and then rebuild timeline.json from that map."
+  ],
+  "beats": [
+    {
+      "name": "01 - Lookouts sight the approaching fleet",
+      "anchor": "At six forty-five on the morning of October twenty-fifth",
+      "scenes": ["scene_02.png"],
+      "visual_rationale": "American lookouts aboard an escort carrier; the narration opens on Fanshaw Bay."
+    },
+    {
+      "name": "02 - Yamato appears on the horizon",
+      "anchor": "Among them was the Yamato",
+      "scenes": ["scene_01.png"],
+      "visual_rationale": "Wide contrast between small American escorts and Japanese capital ships."
+    },
+    {
+      "name": "03 - Taffy Three faces the mismatch",
+      "anchor": "Facing the pride of the Imperial Japanese Navy",
+      "scenes": ["scene_04.png", "scene_02.png"],
+      "visual_rationale": "The carrier formation and American lookouts illustrate Taffy Three's vulnerability."
+    },
+    {
+      "name": "04 - The charging destroyers question",
+      "anchor": "What happened over the next two and a half hours",
+      "scenes": ["scene_01.png", "scene_05.png"],
+      "visual_rationale": "A wide destroyer charge and Johnston's commander support the opening question; the later torpedo hit is not shown yet.",
+      "fade_black_out": true
+    },
+    {
+      "name": "05 - Philippine campaign and Japanese operational plan",
+      "anchor": "To understand how Taffy Three found itself",
+      "scenes": ["scene_03.png", "scene_11.png"],
+      "visual_rationale": "Geographic/strategic illustration and Japanese command context, not a literal depiction of the Leyte landing or Ozawa's carrier force."
+    },
+    {
+      "name": "06 - Kurita passes San Bernardino after dark",
+      "anchor": "The southern Japanese force was annihilated",
+      "scenes": ["scene_03.png", "scene_11.png"],
+      "visual_rationale": "The narration turns to Kurita's preceding-night transit and the unguarded strait."
+    },
+    {
+      "name": "07 - The dawn encounter off Samar",
+      "anchor": "At dawn on October twenty-fifth",
+      "scenes": ["scene_01.png"],
+      "visual_rationale": "Return from the night context to the fleet approaching at dawn."
+    },
+    {
+      "name": "08 - Escort carrier limitations",
+      "anchor": "Rear Admiral Clifton Ziggy Sprague commanding Taffy Three",
+      "scenes": ["scene_04.png", "scene_02.png"],
+      "visual_rationale": "Casablanca-class carriers and their lookout stations; no portrait of another commander stands in for Sprague."
+    },
+    {
+      "name": "09 - Aircraft launch and smoke screen",
+      "anchor": "Sprague's immediate reaction was pure survival",
+      "scenes": ["scene_04.png"],
+      "visual_rationale": "Aircraft launching from carrier decks while the formation makes smoke."
+    },
+    {
+      "name": "10 - Seven escorts protect the carriers",
+      "anchor": "Even then Sprague knew the math was fatal",
+      "scenes": ["scene_01.png", "scene_02.png"],
+      "visual_rationale": "The small surface screen and the carriers it protects."
+    },
+    {
+      "name": "11 - Evans decides to attack",
+      "anchor": "On the bridge of the destroyer USS Johnston",
+      "scenes": ["scene_05.png", "scene_01.png"],
+      "visual_rationale": "Johnston's commander and the impending charge; no wounded-hand image before the damage is narrated."
+    },
+    {
+      "name": "12 - Johnston charges Kumano",
+      "anchor": "Alone at first",
+      "scenes": ["scene_01.png", "scene_05.png"],
+      "visual_rationale": "A fast destroyer approach, shell splashes, and Evans directing the engagement."
+    },
+    {
+      "name": "13 - Torpedo attack on Kumano",
+      "anchor": "At nine thousand yards",
+      "scenes": ["scene_06.png"],
+      "visual_rationale": "The dedicated Johnston/Kumano illustration appears when the torpedo launch and bow hit are described."
+    },
+    {
+      "name": "14 - Johnston is hit and Evans steers from aft",
+      "anchor": "The price was immediate and brutal",
+      "scenes": ["scene_07.png", "scene_06.png"],
+      "visual_rationale": "Damage, the injured commander, emergency steering, and continuing engagement."
+    },
+    {
+      "name": "15 - Small boys attack",
+      "anchor": "By seven sixteen a.m.",
+      "scenes": ["scene_01.png", "scene_04.png"],
+      "visual_rationale": "A generic Fletcher charge and the carriers it shields introduce the other small escorts."
+    },
+    {
+      "name": "16 - Hoel's stand",
+      "anchor": "Hoel charged straight toward the battleships",
+      "scenes": ["scene_01.png", "scene_02.png"],
+      "visual_rationale": "Generic Fletcher action and American observation coverage. No Johnston-specific torpedo-hit, wounded-Evans, or salute image is used as Hoel."
+    },
+    {
+      "name": "17 - Heermann forces Yamato to evade",
+      "anchor": "Right beside her USS Heermann",
+      "scenes": ["scene_08.png", "scene_01.png"],
+      "visual_rationale": "Yamato's evasive turn between torpedo tracks and a broad small-escort perspective."
+    },
+    {
+      "name": "18 - Kurita loses the battle picture",
+      "anchor": "Think about what that ten-minute detour meant",
+      "scenes": ["scene_11.png", "scene_08.png"],
+      "visual_rationale": "Kurita aboard Yamato and the maneuver that separates him from the battle."
+    },
+    {
+      "name": "19 - Samuel B. Roberts joins the fight",
+      "anchor": "Meanwhile the smallest ship in the charge",
+      "scenes": ["scene_09.png", "scene_04.png"],
+      "visual_rationale": "Roberts's gun crew and the carrier force it protects; do not substitute a Fletcher hull or Evans portrait for Roberts/Copeland."
+    },
+    {
+      "name": "20 - Roberts closes and attacks",
+      "anchor": "Chief Engineer's crew bypassed",
+      "scenes": ["scene_09.png", "scene_04.png"],
+      "visual_rationale": "Contextual Roberts crew and carrier coverage; no dedicated machinery or Roberts torpedo-launch illustration exists."
+    },
+    {
+      "name": "21 - Roberts's sustained gunnery",
+      "anchor": "Then Copeland stayed inside the cruisers",
+      "scenes": ["scene_09.png"],
+      "visual_rationale": "The dedicated gun-mount illustration supports the gunnery and ammunition account. Separate framings may stay on this relevant image."
+    },
+    {
+      "name": "22 - Roberts is lost",
+      "anchor": "At eight fifty-one a.m.",
+      "scenes": ["scene_09.png", "scene_04.png"],
+      "visual_rationale": "Crew and the carriers defended provide contextual coverage; Johnston's specific sinking/salute is withheld."
+    },
+    {
+      "name": "23 - Carrier aircraft attack and make dry runs",
+      "anchor": "While the small boys tore into the Japanese surface line",
+      "scenes": ["scene_10.png", "scene_04.png"],
+      "visual_rationale": "Wildcats/Avengers attacking cruisers, intercut with their carrier origins."
+    },
+    {
+      "name": "24 - Escort carriers under fire",
+      "anchor": "Those minutes were desperately needed",
+      "scenes": ["scene_04.png", "scene_02.png"],
+      "visual_rationale": "Carriers and American lookouts, without misrepresenting a destroyer's sinking as Gambier Bay."
+    },
+    {
+      "name": "25 - Kurita's command perspective",
+      "anchor": "Yet even as Gambier Bay slipped beneath the waves",
+      "scenes": ["scene_11.png"],
+      "visual_rationale": "Kurita and his staff on Yamato's bridge."
+    },
+    {
+      "name": "26 - Smoke and misidentification",
+      "anchor": "Now off Samar his lookouts",
+      "scenes": ["scene_11.png", "scene_04.png", "scene_01.png"],
+      "visual_rationale": "Japanese command perception, the real escort-carrier formation, and the real small destroyers; no invented fleet-carrier imagery."
+    },
+    {
+      "name": "27 - Damage to the heavy cruisers",
+      "anchor": "Even worse Kurita's heavy cruiser force",
+      "scenes": ["scene_06.png", "scene_10.png"],
+      "visual_rationale": "Kumano's bow hit and aircraft pressure on damaged cruisers match the stated causes."
+    },
+    {
+      "name": "28 - Radio traffic and the withdrawal decision",
+      "anchor": "Meanwhile intercepted American plain-language radio calls",
+      "scenes": ["scene_11.png", "scene_04.png"],
+      "visual_rationale": "Kurita assesses the carrier threat. The Yamato torpedo-avoidance picture is not passed off as the later withdrawal."
+    },
+    {
+      "name": "29 - The Americans watch the enemy turn away",
+      "anchor": "On the bridge of Fanshaw Bay",
+      "scenes": ["scene_02.png", "scene_04.png"],
+      "visual_rationale": "American carrier lookouts and the surviving formation."
+    },
+    {
+      "name": "30 - Johnston's final stand",
+      "anchor": "Earlier in the battle the crippled USS Johnston",
+      "scenes": ["scene_07.png", "scene_01.png"],
+      "visual_rationale": "The narration explicitly looks back to Johnston's earlier protective action. The wounded Evans and damaged Johnston illustration supports that recalled engagement."
+    },
+    {
+      "name": "31 - Johnston sinks and survivors remember the salute",
+      "anchor": "Only then surrounded by enemy destroyers",
+      "scenes": ["scene_12.png"],
+      "visual_rationale": "The dedicated sinking, raft survivors, and reported salute illustration."
+    },
+    {
+      "name": "32 - Carrier losses after the surface battle",
+      "anchor": "The battle off Samar was not quite over",
+      "scenes": ["scene_04.png"],
+      "visual_rationale": "Carrier context only; the art does not contain a literal depiction of the kamikaze attack on St. Lo."
+    },
+    {
+      "name": "33 - Cost and surviving sailors",
+      "anchor": "In total Taffy Three lost",
+      "scenes": ["scene_12.png"],
+      "visual_rationale": "Survivors and loss at sea accompany the casualty summary."
+    },
+    {
+      "name": "34 - The protected landing and withdrawal",
+      "anchor": "Yet Kurita never entered Leyte Gulf",
+      "scenes": ["scene_04.png", "scene_11.png"],
+      "visual_rationale": "Surviving American naval support and Japanese command context; no nighttime transit shot is mislabeled as the daytime withdrawal."
+    },
+    {
+      "name": "35 - The material mismatch revisited",
+      "anchor": "The Battle off Samar remains",
+      "scenes": ["scene_01.png"],
+      "visual_rationale": "Return to the wide destroyer-versus-capital-ship contrast."
+    },
+    {
+      "name": "36 - Tactics and air pressure",
+      "anchor": "In reality aggressive tactics",
+      "scenes": ["scene_10.png", "scene_09.png"],
+      "visual_rationale": "Air harassment and small-ship gun crews support the closing explanation."
+    },
+    {
+      "name": "37 - Closing remembrance",
+      "anchor": "When the tin can sailors charged into the smoke",
+      "scenes": ["scene_12.png"],
+      "visual_rationale": "End with the human cost and survivors rather than an unrelated victory illustration."
+    }
+  ]
+}

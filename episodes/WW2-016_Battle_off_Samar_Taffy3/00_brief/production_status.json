@@ -1,24 +1,41 @@
 {
   "episode_id": "WW2-016",
   "title": "3 Tiny Destroyers vs Yamato: The Suicide Charge Japan Feared",
-  "updated_at_utc": "2026-12-14T01:51:25+00:00",
+  "updated_at_utc": "2026-12-14T03:20:59.074937+00:00",
   "stages": {
     "competitor_research": "pending",
-    "historical_research": "pending",
-    "fact_check": "pending",
-    "scriptwriting": "pending",
-    "script_qc": "pending",
-    "audio_generation_or_intake": "pending",
-    "audio_qc": "pending",
-    "subtitle_alignment": "pending",
-    "storyboard_and_visuals": "pending",
+    "historical_research": "source_files_present",
+    "fact_check": "focused_corrections_applied_full_review_pending",
+    "scriptwriting": "complete",
+    "script_qc": "pass_min_15000_chars",
+    "audio_generation_or_intake": "complete_edge_brian_minus_4_percent",
+    "audio_qc": "technical_pass",
+    "subtitle_alignment": "word_boundary_reconciled",
+    "storyboard_and_visuals": "timeline_ready_visuals_3_of_12",
     "video_render_preview": "pending",
     "video_render_final": "pending",
-    "thumbnail_and_metadata": "pending",
+    "thumbnail_and_metadata": "metadata_present_thumbnail_pending",
     "final_qc": "pending",
-    "user_approval": "pending",
-    "youtube_upload": "pending"
+    "user_approval": "explicit_main_push_and_youtube_secret_upload_schedule_authorization_received",
+    "youtube_upload": "not_started"
   },
   "youtube_target_channel": "know_about_history",
-  "blockers": []
+  "blockers": [
+    "Missing scene_04.png through scene_12.png in Drive and local visuals.",
+    "No YouTube OAuth credentials in this runtime."
+  ],
+  "audio": {
+    "duration_sec": 1060.464,
+    "voice": "en-US-BrianNeural",
+    "rate": "-4%",
+    "drive_file_id": "1AaCyfkMmFiRJ9rpyJH6IC4BX5uQlSQEi",
+    "drive_url": "https://drive.google.com/file/d/1AaCyfkMmFiRJ9rpyJH6IC4BX5uQlSQEi/view?usp=drivesdk",
+    "sha256": "3fb490fb5a3dde326b5215d5f948e7e0b8d2e207b22559e587b1a20614237bab",
+    "technical_qc": "PASS",
+    "full_subjective_listening": "not_performed"
+  },
+  "target_publish_at_utc": "2026-12-14T11:00:00Z",
+  "target_publish_vn": "2026-12-14 18:00 ICT",
+  "authorization_file": "PRODUCTION_AUTHORIZATION.json",
+  "youtube_connection_check": "pending_github_actions_preflight"
 }

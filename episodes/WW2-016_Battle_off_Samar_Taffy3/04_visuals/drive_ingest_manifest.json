@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "episode": "WW2-016_Battle_off_Samar_Taffy3",
+  "expected_scenes": [
+    "scene_01.png",
+    "scene_02.png",
+    "scene_03.png",
+    "scene_04.png",
+    "scene_05.png",
+    "scene_06.png",
+    "scene_07.png",
+    "scene_08.png",
+    "scene_09.png",
+    "scene_10.png",
+    "scene_11.png",
+    "scene_12.png"
+  ],
+  "assets": {
+    "scene_01.png": {
+      "scene_id": "scene_01",
+      "input_name": "scene_01.png",
+      "input_sha256": "c4b7fd5302fbb8cc73df7df1178268e3dea0a9ca442aadab188f660e2659bcbf",
+      "output_sha256": "c4b7fd5302fbb8cc73df7df1178268e3dea0a9ca442aadab188f660e2659bcbf",
+      "source": {
+        "provider": "google_drive",
+        "name": "scene_01.png",
+        "file_id": "1fgA5XDrX_bkYCPTZKtlIAi-DsBLquLZ-",
+        "url": "https://drive.google.com/file/d/1fgA5XDrX_bkYCPTZKtlIAi-DsBLquLZ-/view"
+      },
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "mode": "RGB",
+        "max_rgb_channel_spread": 0,
+        "strict_grayscale": true,
+        "exact_16_9": true
+      },
+      "output": {
+        "width": 1920,
+        "height": 1080,
+        "mode": "RGB",
+        "max_rgb_channel_spread": 0,
+        "strict_grayscale": true,
+        "exact_16_9": true
+      },
+      "operation": "copied_unchanged",
+      "ingested_at": "2026-12-14T02:48:11.259141+00:00",
+      "visual_review": "not_performed_by_ingestion"
+    },
+    "scene_02.png": {
+      "scene_id": "scene_02",
+      "input_name": "scene_02.png",
+      "input_sha256": "add1116f7a009787994e6a769d443e6ee472f66d8ea77f6ef34eaa99fe3378a2",
+      "output_sha256": "add1116f7a009787994e6a769d443e6ee472f66d8ea77f6ef34eaa99fe3378a2",
+      "source": {
+        "provider": "google_drive",
+        "name": "scene_02.png",
+        "file_id": "1cjt2k5fdD--bYGIOHLEDF1710xxbPvCH",
+        "url": "https://drive.google.com/file/d/1cjt2k5fdD--bYGIOHLEDF1710xxbPvCH/view"
+      },
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "mode": "RGB",
+        "max_rgb_channel_spread": 0,
+        "strict_grayscale": true,
+        "exact_16_9": true
+      },
+      "output": {
+        "width": 1920,
+        "height": 1080,
+        "mode": "RGB",
+        "max_rgb_channel_spread": 0,
+        "strict_grayscale": true,
+        "exact_16_9": true
+      },
+      "operation": "copied_unchanged",
+      "ingested_at": "2026-12-14T02:48:11.579726+00:00",
+      "visual_review": "not_performed_by_ingestion"
+    },
+    "scene_03.png": {
+      "scene_id": "scene_03",
+      "input_name": "scene_03.png",
+      "input_sha256": "8d66b202c7173f33fe4615383fcf855a00d20b7bcf865986e0a810508a87f027",
+      "output_sha256": "8d66b202c7173f33fe4615383fcf855a00d20b7bcf865986e0a810508a87f027",
+      "source": {
+        "provider": "google_drive",
+        "name": "scene_03.png",
+        "file_id": "1nfbJoO80Qr75NbvS51XXGj_ORSgoJyHh",
+        "url": "https://drive.google.com/file/d/1nfbJoO80Qr75NbvS51XXGj_ORSgoJyHh/view"
+      },
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "mode": "RGB",
+        "max_rgb_channel_spread": 0,
+        "strict_grayscale": true,
+        "exact_16_9": true
+      },
+      "output": {
+        "width": 1920,
+        "height": 1080,
+        "mode": "RGB",
+        "max_rgb_channel_spread": 0,
+        "strict_grayscale": true,
+        "exact_16_9": true
+      },
+      "operation": "copied_unchanged",
+      "ingested_at": "2026-12-14T02:48:11.912318+00:00",
+      "visual_review": "not_performed_by_ingestion"
+    }
+  },
+  "complete_inventory": false,
+  "missing_scenes": [
+    "scene_04.png",
+    "scene_05.png",
+    "scene_06.png",
+    "scene_07.png",
+    "scene_08.png",
+    "scene_09.png",
+    "scene_10.png",
+    "scene_11.png",
+    "scene_12.png"
+  ],
+  "full_visual_qa_passed": false,
+  "visual_qa_status": "manual_content_review_required"
+}

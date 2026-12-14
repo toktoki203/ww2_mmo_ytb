@@ -1,0 +1,40 @@
+{
+  "episode_id": "WW2-016",
+  "check": "scene_map_integration_with_existing_build_timeline",
+  "status": "PASS_PLANNING_ONLY",
+  "timing_status": "measured_audio_duration_matches_word_timing_metadata",
+  "render_ready": false,
+  "script_word_coverage": "exact_normalized_word_boundary_text",
+  "audio_duration_sec": 1060.464,
+  "measured_audio_duration_sec": 1060.464,
+  "beat_count": 37,
+  "shot_count": 63,
+  "unique_scene_count": 12,
+  "full_coverage": [
+    0.0,
+    1060.464
+  ],
+  "shot_duration_range_sec": [
+    7.652,
+    25.535
+  ],
+  "adjacent_same_asset_shots": [
+    16,
+    36,
+    37,
+    45,
+    57
+  ],
+  "errors": [],
+  "limitations": [
+    "This validates the timing plan and normalized transcript text, not full audible fidelity, historical claims, or rendered visual/motion quality.",
+    "Any adjacent same-image shots need review of the differing crop/motion in the actual render.",
+    "Regenerate scene_map.json and timeline.json after any TTS regeneration."
+  ],
+  "source_hashes": {
+    "narration_sha256": "fd1367b14eb110b846d01665c607d1b52de201bfa2ee0a8e90e3150d611125b5",
+    "word_timestamps_sha256": "35c9c79587dbad40a07428a1d825ec6166d27fceb3dd900676cdaa9db06800fa",
+    "scene_plan_sha256": "fc1bbdcb8708087b4e5082f3377fb97f365745336b1a0a1f60115e01dd152a17",
+    "audio_sha256": "3fb490fb5a3dde326b5215d5f948e7e0b8d2e207b22559e587b1a20614237bab"
+  }
+}

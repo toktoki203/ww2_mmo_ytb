@@ -1,0 +1,27 @@
+{
+  "observed_at_utc": "2026-12-14T02:43:30Z",
+  "folder_id": "1kTQ07bhYMIvsk7afP4S9POA9DtY3k77T",
+  "files": [
+    {
+      "id": "1nfbJoO80Qr75NbvS51XXGj_ORSgoJyHh",
+      "title": "scene_03.png",
+      "mime_type": "image/png",
+      "size": "2314043",
+      "url": "https://drive.google.com/file/d/1nfbJoO80Qr75NbvS51XXGj_ORSgoJyHh/view?usp=drivesdk"
+    },
+    {
+      "id": "1cjt2k5fdD--bYGIOHLEDF1710xxbPvCH",
+      "title": "scene_02.png",
+      "mime_type": "image/png",
+      "size": "2386384",
+      "url": "https://drive.google.com/file/d/1cjt2k5fdD--bYGIOHLEDF1710xxbPvCH/view?usp=drivesdk"
+    },
+    {
+      "id": "1fgA5XDrX_bkYCPTZKtlIAi-DsBLquLZ-",
+      "title": "scene_01.png",
+      "mime_type": "image/png",
+      "size": "2173466",
+      "url": "https://drive.google.com/file/d/1fgA5XDrX_bkYCPTZKtlIAi-DsBLquLZ-/view?usp=drivesdk"
+    }
+  ]
+}

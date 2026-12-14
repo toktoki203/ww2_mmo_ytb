@@ -78,5 +78,8 @@
       "status": "failed",
       "error": "OpenAI Image API HTTP 429: {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}"
     }
-  ]
+  ],
+  "current_intake_manifest": "drive_ingest_manifest.json",
+  "legacy_generation_attempts_only": true,
+  "current_status_note": "The prior API failures are historical. Use drive_ingest_manifest.json for current input inventory; do not rerun paid generation. Three pre-existing compliant originals were ingested unchanged on 2026-12-14."
 }
