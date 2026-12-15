@@ -4,12 +4,12 @@
   "publish_request_path": "production/publish_requests/WW2-016.json",
   "publish_request_sha256": "c4958d13aeed351343b20ab36fe024e2814ff2cf28e0d88fe0a877f7e6f7e404",
   "checkpoint_artifact": {
-    "id": 16841926970,
-    "run_id": 49459552080,
+    "id": 16840644819,
+    "run_id": 49460148734,
     "run_attempt": 1,
-    "digest": "sha256:c9a40d75b1077d8b41c4d58ccabee728cae1d947eec7637c025903f86f97a5b1",
+    "digest": "sha256:207e43f4e63a32e98a558a71b04e9b89710ff97e6a262498f7ed636ef34f16c8",
     "repository": "toktoki203/ww2_mmo_ytb",
-    "source_commit": "911dd7247f4bf6c20b70a1665347c72d5a23b1f2"
+    "source_commit": "6f5a97a226004bb83bbd263767afd30f22e84753"
   },
-  "checkpoint_sha256": "7cff356efb5567be91a20b0ae1f467f7845f919ab24f486e68f09a602dadaeee"
+  "checkpoint_sha256": "ef5b3987c7cac136b3d8e010105e1c07a90255a09f0d554a39ba7678a0f2a066"
 }

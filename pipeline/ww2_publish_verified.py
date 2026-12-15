@@ -263,10 +263,18 @@ def finalize(release: Release, checkpoint: Path, *, client_factory=client_from_s
                                selfDeclaredMadeForKids=False)
             youtube.videos().update(part="status", body={"id": video_id,
                 "status": next_status}).execute(num_retries=0)
-        actual = video_record(youtube, video_id)
+        actual = None
+        actual_status = {}
+        for _attempt in range(6):
+            actual = video_record(youtube, video_id)
+            actual_status = actual.get("status", {})
+            if actual_status.get("publishAt") is not None:
+                break
+            import time as _time
+            _time.sleep(3)
         verify_remote_metadata(actual, release)
-        actual_status = actual.get("status", {})
-        require(actual_status.get("privacyStatus") == "private" and utc(actual_status.get("publishAt")) == utc(release.publish_at_utc), "schedule_readback_mismatch")
+        actual_publish = actual_status.get("publishAt")
+        require(actual_status.get("privacyStatus") == "private" and actual_publish is not None and utc(actual_publish) == utc(release.publish_at_utc), "schedule_readback_mismatch")
         captions = youtube.captions().list(part="snippet", videoId=video_id).execute(num_retries=0).get("items", [])
         require(any(c.get("id") == record["caption_id"] and c.get("snippet", {}).get("language") == "en" and c.get("snippet", {}).get("isDraft") is False and c.get("snippet", {}).get("status") != "failed" for c in captions), "caption_readback_mismatch")
         record.update(state="scheduled", step="schedule_readback_verified", schedule_verified=True,
