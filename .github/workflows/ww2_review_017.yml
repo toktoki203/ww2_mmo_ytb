@@ -1,0 +1,50 @@
+name: WW2-017 Extract Review Media
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/ww2_review_017.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  extract:
+    if: github.repository == 'toktoki203/ww2_mmo_ytb' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Verify exact source ZIP and extract bounded review evidence
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --fail --silent --show-error --location --retry 2 --max-time 240 \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            https://api.github.com/repos/toktoki203/ww2_mmo_ytb/actions/artifacts/16870407468/zip \
+            --output source.zip
+          unset GH_TOKEN
+          echo '60927c9ed480fc38b204586d1b349387127097b11c8123d9a189a69c278ec27e  source.zip' | sha256sum -c -
+          mkdir source review
+          unzip -q source.zip -d source \
+            final.mp4 thumbnail_A.png subtitles.srt build_manifest.json 'metadata/*' 'qc/*'
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg)
+          for rel in build_manifest.json thumbnail_A.png subtitles.srt qc/video_qc.json qc/frames/01_start.png qc/frames/03_mid.png qc/frames/05_end.png metadata/youtube_title.txt metadata/youtube_description.txt metadata/youtube_tags.txt; do
+            install -D -m 0644 "source/$rel" "review/$rel"
+          done
+          (cd source && find . -type f -print0 | sort -z | xargs -0 sha256sum) > review/source_sha256.txt
+          duration="$(ffprobe -v error -show_entries format=duration -of csv=p=0 source/final.mp4)"
+          for part in start mid end; do
+            at="$(python3 -c 'import sys; d=float(sys.argv[1]); print({"start":1,"mid":d/2,"end":max(1,d-22)}[sys.argv[2]])' "$duration" "$part")"
+            ffmpeg -v error -ss "$at" -i source/final.mp4 -t 14 -map 0:v:0 -map 0:a:0 \
+              -vf scale=960:-2 -c:v libx264 -preset fast -crf 24 -c:a aac -b:a 96k -movflags +faststart "review/$part.mp4"
+            printf '%s %s\n' "$part" "$at" >> review/sample_times_seconds.txt
+          done
+          test "$(du -sb review | cut -f1)" -lt 20000000
+      - name: Upload review samples and original QC records
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: ww2-017-review-evidence-16870407468
+          path: ${{ runner.temp }}/review/
+          if-no-files-found: error
+          retention-days: 7
