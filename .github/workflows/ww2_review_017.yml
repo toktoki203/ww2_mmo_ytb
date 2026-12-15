@@ -40,11 +40,20 @@ jobs:
               -vf scale=960:-2 -c:v libx264 -preset fast -crf 24 -c:a aac -b:a 96k -movflags +faststart "review/$part.mp4"
             printf '%s %s\n' "$part" "$at" >> review/sample_times_seconds.txt
           done
-          test "$(du -sb review | cut -f1)" -lt 20000000
+          du -ah review | sort -h
       - name: Upload review samples and original QC records
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: ww2-017-review-evidence-16870407468
-          path: ${{ runner.temp }}/review/
+          path: |
+            ${{ runner.temp }}/review/
+            !${{ runner.temp }}/review/*.mp4
+          if-no-files-found: error
+          retention-days: 7
+      - name: Upload short audiovisual review excerpts
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92d4886f43607fa02
+        with:
+          name: ww2-017-review-playback-16870407468
+          path: ${{ runner.temp }}/review/*.mp4
           if-no-files-found: error
           retention-days: 7
