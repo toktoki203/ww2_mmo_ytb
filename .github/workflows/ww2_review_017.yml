@@ -51,7 +51,7 @@ jobs:
           if-no-files-found: error
           retention-days: 7
       - name: Upload short audiovisual review excerpts
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92d4886f43607fa02
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: ww2-017-review-playback-16870407468
           path: ${{ runner.temp }}/review/*.mp4
