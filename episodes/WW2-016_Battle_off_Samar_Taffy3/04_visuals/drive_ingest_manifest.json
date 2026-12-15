@@ -24,8 +24,8 @@
       "source": {
         "provider": "google_drive",
         "name": "scene_01.png",
-        "file_id": "1fgA5XDrX_bkYCPTZKtlIAi-DsBLquLZ-",
-        "url": "https://drive.google.com/file/d/1fgA5XDrX_bkYCPTZKtlIAi-DsBLquLZ-/view"
+        "file_id": "10LNyPKgDgTungsnHgUKGyQHXbodlY82Z",
+        "url": null
       },
       "input": {
         "width": 1920,
@@ -44,7 +44,7 @@
         "exact_16_9": true
       },
       "operation": "copied_unchanged",
-      "ingested_at": "2026-12-14T02:48:11.259141+00:00",
+      "ingested_at": "2026-12-15T03:44:27.663519+00:00",
       "visual_review": "not_performed_by_ingestion"
     },
     "scene_02.png": {
@@ -55,8 +55,8 @@
       "source": {
         "provider": "google_drive",
         "name": "scene_02.png",
-        "file_id": "1cjt2k5fdD--bYGIOHLEDF1710xxbPvCH",
-        "url": "https://drive.google.com/file/d/1cjt2k5fdD--bYGIOHLEDF1710xxbPvCH/view"
+        "file_id": "1kyszKirINm0oc_BRcc2LKp6jUEa8GeAB",
+        "url": null
       },
       "input": {
         "width": 1920,
@@ -75,7 +75,7 @@
         "exact_16_9": true
       },
       "operation": "copied_unchanged",
-      "ingested_at": "2026-12-14T02:48:11.579726+00:00",
+      "ingested_at": "2026-12-15T03:44:28.181575+00:00",
       "visual_review": "not_performed_by_ingestion"
     },
     "scene_03.png": {
@@ -86,8 +86,8 @@
       "source": {
         "provider": "google_drive",
         "name": "scene_03.png",
-        "file_id": "1nfbJoO80Qr75NbvS51XXGj_ORSgoJyHh",
-        "url": "https://drive.google.com/file/d/1nfbJoO80Qr75NbvS51XXGj_ORSgoJyHh/view"
+        "file_id": "1sTGrwR31mK9UTzJOeFWci1KwrjpxKkV7",
+        "url": null
       },
       "input": {
         "width": 1920,
@@ -106,22 +106,291 @@
         "exact_16_9": true
       },
       "operation": "copied_unchanged",
-      "ingested_at": "2026-12-14T02:48:11.912318+00:00",
+      "ingested_at": "2026-12-15T03:44:28.698409+00:00",
+      "visual_review": "not_performed_by_ingestion"
+    },
+    "scene_04.png": {
+      "scene_id": "scene_04",
+      "input_name": "scene_04.png",
+      "input_sha256": "1c60d82839f72a2ee3aab8fb0eeb478a5a1fc0039d3c942efcec88e26494e65f",
+      "output_sha256": "1c60d82839f72a2ee3aab8fb0eeb478a5a1fc0039d3c942efcec88e26494e65f",
+      "source": {
+        "provider": "google_drive",
+        "name": "scene_04.png",
+        "file_id": "1sylVhg4OsV8WPXp-fS6qr_wvDSvS0W32",
+        "url": null
+      },
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "mode": "RGB",
+        "max_rgb_channel_spread": 0,
+        "strict_grayscale": true,
+        "exact_16_9": true
+      },
+      "output": {
+        "width": 1920,
+        "height": 1080,
+        "mode": "RGB",
+        "max_rgb_channel_spread": 0,
+        "strict_grayscale": true,
+        "exact_16_9": true
+      },
+      "operation": "copied_unchanged",
+      "ingested_at": "2026-12-15T03:44:29.226638+00:00",
+      "visual_review": "not_performed_by_ingestion"
+    },
+    "scene_05.png": {
+      "scene_id": "scene_05",
+      "input_name": "scene_05.png",
+      "input_sha256": "6ab34affb6ccc41826b46408bd5056b9c808a05c97a41a09e8f34f87d10824e1",
+      "output_sha256": "6ab34affb6ccc41826b46408bd5056b9c808a05c97a41a09e8f34f87d10824e1",
+      "source": {
+        "provider": "google_drive",
+        "name": "scene_05.png",
+        "file_id": "1w2exsOXaTf-jGi2pwJb0aBNsJkUna8GV",
+        "url": null
+      },
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "mode": "RGB",
+        "max_rgb_channel_spread": 0,
+        "strict_grayscale": true,
+        "exact_16_9": true
+      },
+      "output": {
+        "width": 1920,
+        "height": 1080,
+        "mode": "RGB",
+        "max_rgb_channel_spread": 0,
+        "strict_grayscale": true,
+        "exact_16_9": true
+      },
+      "operation": "copied_unchanged",
+      "ingested_at": "2026-12-15T03:44:29.805799+00:00",
+      "visual_review": "not_performed_by_ingestion"
+    },
+    "scene_06.png": {
+      "scene_id": "scene_06",
+      "input_name": "scene_06.png",
+      "input_sha256": "d3ac87809eb108055f2eaee992f2755d1fccb77e96713be0fd7a0bc0895ceea3",
+      "output_sha256": "d3ac87809eb108055f2eaee992f2755d1fccb77e96713be0fd7a0bc0895ceea3",
+      "source": {
+        "provider": "google_drive",
+        "name": "scene_06.png",
+        "file_id": "1bnGvxZRRZ8rwvfAvhcZJsdW6OPXsdCVc",
+        "url": null
+      },
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "mode": "RGB",
+        "max_rgb_channel_spread": 0,
+        "strict_grayscale": true,
+        "exact_16_9": true
+      },
+      "output": {
+        "width": 1920,
+        "height": 1080,
+        "mode": "RGB",
+        "max_rgb_channel_spread": 0,
+        "strict_grayscale": true,
+        "exact_16_9": true
+      },
+      "operation": "copied_unchanged",
+      "ingested_at": "2026-12-15T03:44:30.353722+00:00",
+      "visual_review": "not_performed_by_ingestion"
+    },
+    "scene_07.png": {
+      "scene_id": "scene_07",
+      "input_name": "scene_07.png",
+      "input_sha256": "74289d20a59dacc3b62f74275bd7c0d706e9da8dec721152e3c0e339e6d0f4a8",
+      "output_sha256": "74289d20a59dacc3b62f74275bd7c0d706e9da8dec721152e3c0e339e6d0f4a8",
+      "source": {
+        "provider": "google_drive",
+        "name": "scene_07.png",
+        "file_id": "1spb5eoRNk67A9AuuH4qpLxWoquWP3FLh",
+        "url": null
+      },
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "mode": "RGB",
+        "max_rgb_channel_spread": 0,
+        "strict_grayscale": true,
+        "exact_16_9": true
+      },
+      "output": {
+        "width": 1920,
+        "height": 1080,
+        "mode": "RGB",
+        "max_rgb_channel_spread": 0,
+        "strict_grayscale": true,
+        "exact_16_9": true
+      },
+      "operation": "copied_unchanged",
+      "ingested_at": "2026-12-15T03:44:30.931132+00:00",
+      "visual_review": "not_performed_by_ingestion"
+    },
+    "scene_08.png": {
+      "scene_id": "scene_08",
+      "input_name": "scene_08.png",
+      "input_sha256": "148384cb1b8530979670d3bd109546fa3f7b0897cf19fc132640849b996b67c0",
+      "output_sha256": "148384cb1b8530979670d3bd109546fa3f7b0897cf19fc132640849b996b67c0",
+      "source": {
+        "provider": "google_drive",
+        "name": "scene_08.png",
+        "file_id": "1jJoEv2uqb1bCF-FvkolKypvvdDvE98gw",
+        "url": null
+      },
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "mode": "RGB",
+        "max_rgb_channel_spread": 0,
+        "strict_grayscale": true,
+        "exact_16_9": true
+      },
+      "output": {
+        "width": 1920,
+        "height": 1080,
+        "mode": "RGB",
+        "max_rgb_channel_spread": 0,
+        "strict_grayscale": true,
+        "exact_16_9": true
+      },
+      "operation": "copied_unchanged",
+      "ingested_at": "2026-12-15T03:44:31.460938+00:00",
+      "visual_review": "not_performed_by_ingestion"
+    },
+    "scene_09.png": {
+      "scene_id": "scene_09",
+      "input_name": "scene_09.png",
+      "input_sha256": "ca3d0efec9056607cfab1ce9d018f4b9557ec50d72d2186c32435cc692954151",
+      "output_sha256": "ca3d0efec9056607cfab1ce9d018f4b9557ec50d72d2186c32435cc692954151",
+      "source": {
+        "provider": "google_drive",
+        "name": "scene_09.png",
+        "file_id": "1myhTIeae1l4mliNBaftjy1URz0ybliL5",
+        "url": null
+      },
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "mode": "RGB",
+        "max_rgb_channel_spread": 0,
+        "strict_grayscale": true,
+        "exact_16_9": true
+      },
+      "output": {
+        "width": 1920,
+        "height": 1080,
+        "mode": "RGB",
+        "max_rgb_channel_spread": 0,
+        "strict_grayscale": true,
+        "exact_16_9": true
+      },
+      "operation": "copied_unchanged",
+      "ingested_at": "2026-12-15T03:44:32.043401+00:00",
+      "visual_review": "not_performed_by_ingestion"
+    },
+    "scene_10.png": {
+      "scene_id": "scene_10",
+      "input_name": "scene_10.png",
+      "input_sha256": "76335f1714b29b9a0d39592b2f6d32a95a042e77a58de06951326e3851b4521d",
+      "output_sha256": "76335f1714b29b9a0d39592b2f6d32a95a042e77a58de06951326e3851b4521d",
+      "source": {
+        "provider": "google_drive",
+        "name": "scene_10.png",
+        "file_id": "1N5RlUrF1pn5TM5alryQb_f8uEx5VuhTu",
+        "url": null
+      },
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "mode": "RGB",
+        "max_rgb_channel_spread": 0,
+        "strict_grayscale": true,
+        "exact_16_9": true
+      },
+      "output": {
+        "width": 1920,
+        "height": 1080,
+        "mode": "RGB",
+        "max_rgb_channel_spread": 0,
+        "strict_grayscale": true,
+        "exact_16_9": true
+      },
+      "operation": "copied_unchanged",
+      "ingested_at": "2026-12-15T03:44:32.601801+00:00",
+      "visual_review": "not_performed_by_ingestion"
+    },
+    "scene_11.png": {
+      "scene_id": "scene_11",
+      "input_name": "scene_11.png",
+      "input_sha256": "05246c8ba33d50c63838937413a71fb049fb641289b48378a10ec90f394ea4da",
+      "output_sha256": "05246c8ba33d50c63838937413a71fb049fb641289b48378a10ec90f394ea4da",
+      "source": {
+        "provider": "google_drive",
+        "name": "scene_11.png",
+        "file_id": "1EkwBO0sZ_IJSnCU51P5TM8GGG1TT482l",
+        "url": null
+      },
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "mode": "RGB",
+        "max_rgb_channel_spread": 0,
+        "strict_grayscale": true,
+        "exact_16_9": true
+      },
+      "output": {
+        "width": 1920,
+        "height": 1080,
+        "mode": "RGB",
+        "max_rgb_channel_spread": 0,
+        "strict_grayscale": true,
+        "exact_16_9": true
+      },
+      "operation": "copied_unchanged",
+      "ingested_at": "2026-12-15T03:44:33.183442+00:00",
+      "visual_review": "not_performed_by_ingestion"
+    },
+    "scene_12.png": {
+      "scene_id": "scene_12",
+      "input_name": "scene_12.png",
+      "input_sha256": "e40f2b7f02bdb7780e7346e7b66fbfcf0ef88389c8588bfdb7a662a9fd8f91d3",
+      "output_sha256": "e40f2b7f02bdb7780e7346e7b66fbfcf0ef88389c8588bfdb7a662a9fd8f91d3",
+      "source": {
+        "provider": "google_drive",
+        "name": "scene_12.png",
+        "file_id": "1K-KA-Wkbbz7Hg0bMyWS0YB7ldlvQM8bE",
+        "url": null
+      },
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "mode": "RGB",
+        "max_rgb_channel_spread": 0,
+        "strict_grayscale": true,
+        "exact_16_9": true
+      },
+      "output": {
+        "width": 1920,
+        "height": 1080,
+        "mode": "RGB",
+        "max_rgb_channel_spread": 0,
+        "strict_grayscale": true,
+        "exact_16_9": true
+      },
+      "operation": "copied_unchanged",
+      "ingested_at": "2026-12-15T03:44:33.804357+00:00",
       "visual_review": "not_performed_by_ingestion"
     }
   },
-  "complete_inventory": false,
-  "missing_scenes": [
-    "scene_04.png",
-    "scene_05.png",
-    "scene_06.png",
-    "scene_07.png",
-    "scene_08.png",
-    "scene_09.png",
-    "scene_10.png",
-    "scene_11.png",
-    "scene_12.png"
-  ],
+  "complete_inventory": true,
+  "missing_scenes": [],
   "full_visual_qa_passed": false,
   "visual_qa_status": "manual_content_review_required"
 }

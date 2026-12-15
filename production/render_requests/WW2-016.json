@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "episode_id": "WW2-016",
+  "episode_dir": "episodes/WW2-016_Battle_off_Samar_Taffy3",
+  "timeline_mode": "semantic_anchors",
+  "audio_mode": "brian_in_runner",
+  "thumbnail_file": "production_inputs/WW2-016/thumbnail_A.png",
+  "scene_files": {
+    "scene_01": "production_inputs/WW2-016/scene_01.png",
+    "scene_02": "production_inputs/WW2-016/scene_02.png",
+    "scene_03": "production_inputs/WW2-016/scene_03.png",
+    "scene_04": "production_inputs/WW2-016/scene_04.png",
+    "scene_05": "production_inputs/WW2-016/scene_05.png",
+    "scene_06": "production_inputs/WW2-016/scene_06.png",
+    "scene_07": "production_inputs/WW2-016/scene_07.png",
+    "scene_08": "production_inputs/WW2-016/scene_08.png",
+    "scene_09": "production_inputs/WW2-016/scene_09.png",
+    "scene_10": "production_inputs/WW2-016/scene_10.png",
+    "scene_11": "production_inputs/WW2-016/scene_11.png",
+    "scene_12": "production_inputs/WW2-016/scene_12.png"
+  },
+  "input_sha256": {
+    "episodes/WW2-016_Battle_off_Samar_Taffy3/02_script/narration.txt": "fd1367b14eb110b846d01665c607d1b52de201bfa2ee0a8e90e3150d611125b5",
+    "episodes/WW2-016_Battle_off_Samar_Taffy3/04_visuals/scenes_spec.json": "19a7faa2dabd8134a775e0ac31a3db36cce5ca7b24b1b944e72138a6f5e2c738",
+    "episodes/WW2-016_Battle_off_Samar_Taffy3/05_timeline/scene_map_plan.json": "fc1bbdcb8708087b4e5082f3377fb97f365745336b1a0a1f60115e01dd152a17",
+    "episodes/WW2-016_Battle_off_Samar_Taffy3/08_metadata/youtube_description.txt": "ccb77309b198f399b349a4bca9c0ffa76bc373ee038929293c39b89b0afead31",
+    "episodes/WW2-016_Battle_off_Samar_Taffy3/08_metadata/youtube_tags.txt": "5475e8e81aa689c0054d8ea52af835a1170fc956457ddcacd59a8c0f56f83811",
+    "episodes/WW2-016_Battle_off_Samar_Taffy3/08_metadata/youtube_title.txt": "fbbf811e2293ad8b3725de604aeabb0d0a21a972c15034e247a4050529288fb4",
+    "production_inputs/WW2-016/scene_01.png": "c4b7fd5302fbb8cc73df7df1178268e3dea0a9ca442aadab188f660e2659bcbf",
+    "production_inputs/WW2-016/scene_02.png": "add1116f7a009787994e6a769d443e6ee472f66d8ea77f6ef34eaa99fe3378a2",
+    "production_inputs/WW2-016/scene_03.png": "8d66b202c7173f33fe4615383fcf855a00d20b7bcf865986e0a810508a87f027",
+    "production_inputs/WW2-016/scene_04.png": "1c60d82839f72a2ee3aab8fb0eeb478a5a1fc0039d3c942efcec88e26494e65f",
+    "production_inputs/WW2-016/scene_05.png": "6ab34affb6ccc41826b46408bd5056b9c808a05c97a41a09e8f34f87d10824e1",
+    "production_inputs/WW2-016/scene_06.png": "d3ac87809eb108055f2eaee992f2755d1fccb77e96713be0fd7a0bc0895ceea3",
+    "production_inputs/WW2-016/scene_07.png": "74289d20a59dacc3b62f74275bd7c0d706e9da8dec721152e3c0e339e6d0f4a8",
+    "production_inputs/WW2-016/scene_08.png": "148384cb1b8530979670d3bd109546fa3f7b0897cf19fc132640849b996b67c0",
+    "production_inputs/WW2-016/scene_09.png": "ca3d0efec9056607cfab1ce9d018f4b9557ec50d72d2186c32435cc692954151",
+    "production_inputs/WW2-016/scene_10.png": "76335f1714b29b9a0d39592b2f6d32a95a042e77a58de06951326e3851b4521d",
+    "production_inputs/WW2-016/scene_11.png": "05246c8ba33d50c63838937413a71fb049fb641289b48378a10ec90f394ea4da",
+    "production_inputs/WW2-016/scene_12.png": "e40f2b7f02bdb7780e7346e7b66fbfcf0ef88389c8588bfdb7a662a9fd8f91d3",
+    "production_inputs/WW2-016/thumbnail_A.png": "8c14304aac5baff92909aff9f3f9edaabe5b40139ceef422f23d7b3b33ac6aa6"
+  }
+}
