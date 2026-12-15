@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "episode_id": "WW2-016",
+  "publish_request_path": "production/publish_requests/WW2-016.json",
+  "publish_request_sha256": "c4958d13aeed351343b20ab36fe024e2814ff2cf28e0d88fe0a877f7e6f7e404",
+  "checkpoint_artifact": {
+    "id": 16841926970,
+    "run_id": 49459552080,
+    "run_attempt": 1,
+    "digest": "sha256:c9a40d75b1077d8b41c4d58ccabee728cae1d947eec7637c025903f86f97a5b1",
+    "repository": "toktoki203/ww2_mmo_ytb",
+    "source_commit": "911dd7247f4bf6c20b70a1665347c72d5a23b1f2"
+  },
+  "checkpoint_sha256": "7cff356efb5567be91a20b0ae1f467f7845f919ab24f486e68f09a602dadaeee"
+}

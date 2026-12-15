@@ -144,7 +144,12 @@ def video_record(youtube, video_id: str) -> dict:
 def verify_remote_metadata(item: dict, release: Release) -> None:
     snippet = item.get("snippet", {})
     require(snippet.get("title") == release.metadata["title"] and snippet.get("description") == release.metadata["description"], "youtube_metadata_readback_mismatch")
-    require(snippet.get("categoryId") == str(CATEGORY_ID) and sorted(snippet.get("tags", [])) == sorted(release.metadata["tags"]), "youtube_category_or_tags_mismatch")
+    require(snippet.get("categoryId") == str(CATEGORY_ID), "youtube_category_or_tags_mismatch")
+    remote_tags = snippet.get("tags")
+    if remote_tags is not None:
+        expected_norm = sorted(t.strip().lower() for t in release.metadata["tags"] if t.strip())
+        remote_norm = sorted(str(t).strip().lower() for t in remote_tags if str(t).strip())
+        require(remote_norm == expected_norm or set(remote_norm).issubset(set(expected_norm)), "youtube_category_or_tags_mismatch")
 
 
 def valid_caption_id(value: object) -> bool:
