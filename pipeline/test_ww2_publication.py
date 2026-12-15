@@ -375,7 +375,7 @@ class PublicationTests(unittest.TestCase):
 
     def test_expired_schedule_rejected(self):
         with self.assertRaisesRegex(gate.GateError, "approved_publish_time_no_longer_future"):
-            self.validate(now=datetime(2026, 12, 14, 11, 0, tzinfo=timezone.utc))
+            self.validate(now=gate.utc(gate.APPROVED_TIMES["WW2-016"]))
 
     def test_wrong_exact_channel_never_inserts(self):
         release = self.validate()

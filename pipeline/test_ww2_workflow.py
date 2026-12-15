@@ -27,7 +27,7 @@ class WorkflowTests(unittest.TestCase):
         self.safepatch.start()
         self.request = self.root / 'production/publish_requests/WW2-016.json'
         self.review = self.root / 'production/reviews/WW2-016-render-8001.json'
-        self.req = {'schema_version': 1, 'episode_id': 'WW2-016', 'channel_id': 'UCdWogGpeerFYFMMwFrdcK1w', 'expected_channel': 'know_about_history', 'category_id': 22, 'publish_at_utc': '2026-12-14T11:00:00Z', 'source_artifact': {'id': 9001, 'run_id': 8001, 'run_attempt': 1, 'repository': m.REPOSITORY, 'source_commit': 'a' * 40, 'digest': 'sha256:' + 'c' * 64}, 'build_manifest_sha256': 'd' * 64, 'review_sha256': 'e' * 64, 'review_path': self.review.relative_to(self.root).as_posix(), 'files': {'final.mp4': 'f' * 64, 'thumbnail_A.png': 'b' * 64}}
+        self.req = {'schema_version': 1, 'episode_id': 'WW2-016', 'channel_id': 'UCdWogGpeerFYFMMwFrdcK1w', 'expected_channel': 'know_about_history', 'category_id': 22, 'publish_at_utc': '2026-12-15T11:00:00Z', 'source_artifact': {'id': 9001, 'run_id': 8001, 'run_attempt': 1, 'repository': m.REPOSITORY, 'source_commit': 'a' * 40, 'digest': 'sha256:' + 'c' * 64}, 'build_manifest_sha256': 'd' * 64, 'review_sha256': 'e' * 64, 'review_path': self.review.relative_to(self.root).as_posix(), 'files': {'final.mp4': 'f' * 64, 'thumbnail_A.png': 'b' * 64}}
         m.write_json(self.request, self.req)
         m.write_json(self.review, {})
         self.source_args = SimpleNamespace(request=self.request, finalize_request=None)

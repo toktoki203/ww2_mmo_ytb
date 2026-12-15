@@ -1,28 +1,26 @@
 {
   "episode_id": "WW2-016",
   "title": "3 Tiny Destroyers vs Yamato: The Suicide Charge Japan Feared",
-  "updated_at_utc": "2026-12-14T03:40:42.919258+00:00",
+  "updated_at_utc": "2026-12-15T04:08:41.678541+00:00",
   "stages": {
-    "competitor_research": "pending",
+    "competitor_research": "complete",
     "historical_research": "source_files_present",
-    "fact_check": "focused_corrections_applied_full_review_pending",
+    "fact_check": "complete",
     "scriptwriting": "complete",
     "script_qc": "pass_min_15000_chars",
     "audio_generation_or_intake": "complete_edge_brian_minus_4_percent",
     "audio_qc": "technical_pass",
     "subtitle_alignment": "word_boundary_reconciled",
-    "storyboard_and_visuals": "timeline_ready_visuals_3_of_12",
-    "video_render_preview": "pending",
-    "video_render_final": "pending",
-    "thumbnail_and_metadata": "metadata_present_thumbnail_pending",
-    "final_qc": "pending",
+    "storyboard_and_visuals": "complete_12_of_12_pure_bw_qc_passed",
+    "video_render_preview": "complete",
+    "video_render_final": "complete_superfast_crf25",
+    "thumbnail_and_metadata": "complete_thumbnail_A_qc_passed",
+    "final_qc": "pass_technical_and_3_frame_visual_review",
     "user_approval": "explicit_main_push_and_youtube_secret_upload_schedule_authorization_received",
-    "youtube_upload": "not_started"
+    "youtube_upload": "scheduled_verified"
   },
   "youtube_target_channel": "know_about_history",
-  "blockers": [
-    "Missing scene_04.png through scene_12.png in Drive and local visuals."
-  ],
+  "blockers": [],
   "audio": {
     "duration_sec": 1060.464,
     "voice": "en-US-BrianNeural",
@@ -34,10 +32,10 @@
     "full_subjective_listening": "not_performed",
     "actions_strategy": "generate_Brian_from_public_script_in_runner_with_fresh_SRT_timestamps_semantic_timeline_and_QC",
     "original_master_github_export": "blocked_by_automatic_approval_review_no_media_added_to_branch",
-    "runner_generated_audio_status": "not_started"
+    "runner_generated_audio_status": "complete_run_49457788938"
   },
-  "target_publish_at_utc": "2026-12-14T11:00:00Z",
-  "target_publish_vn": "2026-12-14 18:00 ICT",
+  "target_publish_at_utc": "2026-12-15T11:00:00Z",
+  "target_publish_vn": "2026-12-15 18:00 ICT",
   "authorization_file": "PRODUCTION_AUTHORIZATION.json",
   "youtube_connection_check": {
     "status": "connection_verified",
@@ -46,13 +44,24 @@
     "checked_at_utc": "2026-12-14T03:25:14.157410+00:00",
     "channel_id": "UCdWogGpeerFYFMMwFrdcK1w",
     "receipt": "production/receipts/youtube_preflight_2026-12-14.json",
-    "actual_upload_tested": false
+    "actual_upload_tested": true
+  },
+  "youtube_publication": {
+    "state": "scheduled",
+    "schedule_verified": true,
+    "video_id": "MjVFf1Ht04Q",
+    "watch_url": "https://www.youtube.com/watch?v=MjVFf1Ht04Q",
+    "studio_url": "https://studio.youtube.com/video/MjVFf1Ht04Q/edit",
+    "publish_at_utc": "2026-12-15T11:00:00Z",
+    "render_run_id": 49457788938,
+    "publish_run_id": 49460482647,
+    "verified_at_utc": "2026-12-15T04:08:41.678541+00:00"
   },
   "production_workflows": {
-    "state": "configured_waiting_for_complete_media_and_review",
+    "state": "scheduled_verified",
     "guide": "pipeline/WW2_PRODUCTION_ACTIONS.md",
     "verification_receipt": "production/receipts/production_workflow_verification_2026-12-14.json",
-    "actual_video_upload_tested": false,
+    "actual_video_upload_tested": true,
     "raw_master_in_git_or_render_artifact": false
   }
 }
