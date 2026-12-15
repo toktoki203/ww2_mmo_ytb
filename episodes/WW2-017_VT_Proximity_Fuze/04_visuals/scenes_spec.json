@@ -1,0 +1,62 @@
+[
+  {
+    "id": "scene_01",
+    "filename": "scene_01.png",
+    "prompt": "Ardennes winter and civilians. Non-graphic historical illustration; black-and-white copperplate engraving, full-bleed 16:9, no text or diagram."
+  },
+  {
+    "id": "scene_02",
+    "filename": "scene_02.png",
+    "prompt": "Museum display of a closed historical object. Non-graphic historical illustration; black-and-white copperplate engraving, full-bleed 16:9, no text or diagram."
+  },
+  {
+    "id": "scene_03",
+    "filename": "scene_03.png",
+    "prompt": "Wartime researchers meeting. Non-graphic historical illustration; black-and-white copperplate engraving, full-bleed 16:9, no text or diagram."
+  },
+  {
+    "id": "scene_04",
+    "filename": "scene_04.png",
+    "prompt": "Laboratory staff reviewing records. Non-graphic historical illustration; black-and-white copperplate engraving, full-bleed 16:9, no text or diagram."
+  },
+  {
+    "id": "scene_05",
+    "filename": "scene_05.png",
+    "prompt": "Factory workers at benches. Non-graphic historical illustration; black-and-white copperplate engraving, full-bleed 16:9, no text or diagram."
+  },
+  {
+    "id": "scene_06",
+    "filename": "scene_06.png",
+    "prompt": "Sailors looking across the sea. Non-graphic historical illustration; black-and-white copperplate engraving, full-bleed 16:9, no text or diagram."
+  },
+  {
+    "id": "scene_07",
+    "filename": "scene_07.png",
+    "prompt": "British civil-defense street scene. Non-graphic historical illustration; black-and-white copperplate engraving, full-bleed 16:9, no text or diagram."
+  },
+  {
+    "id": "scene_08",
+    "filename": "scene_08.png",
+    "prompt": "Storage depot and sealed crates. Non-graphic historical illustration; black-and-white copperplate engraving, full-bleed 16:9, no text or diagram."
+  },
+  {
+    "id": "scene_09",
+    "filename": "scene_09.png",
+    "prompt": "Winter landscape of the Ardennes. Non-graphic historical illustration; black-and-white copperplate engraving, full-bleed 16:9, no text or diagram."
+  },
+  {
+    "id": "scene_10",
+    "filename": "scene_10.png",
+    "prompt": "Civilians with belongings at the roadside. Non-graphic historical illustration; black-and-white copperplate engraving, full-bleed 16:9, no text or diagram."
+  },
+  {
+    "id": "scene_11",
+    "filename": "scene_11.png",
+    "prompt": "Damaged buildings and rebuilding. Non-graphic historical illustration; black-and-white copperplate engraving, full-bleed 16:9, no text or diagram."
+  },
+  {
+    "id": "scene_12",
+    "filename": "scene_12.png",
+    "prompt": "Museum gallery and exhibits. Non-graphic historical illustration; black-and-white copperplate engraving, full-bleed 16:9, no text or diagram."
+  }
+]

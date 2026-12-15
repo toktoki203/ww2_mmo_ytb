@@ -136,14 +136,10 @@
     },
     {
       "episode_id": "WW2-017",
-      "title": "The Radar Shell: America's Secret Ammo That Broke the Bulge",
+      "title": "Secret Radio Fuze: How WWII Air Defense Changed",
       "path": "episodes/WW2-017_VT_Proximity_Fuze",
-      "status": "planned_inputs_incomplete",
-      "target_publish_at_utc": "2026-12-15T11:00:00Z",
-      "target_publish_vn": "2026-12-15 18:00 ICT",
-      "drive_folder_id": "1Qyrw2RCTBWr5Q6yi_0CfcBV6AXFkFmAv",
-      "directory_exists_at_plan_creation": false,
-      "note": "Production target only; YouTube upload receipt required before marking scheduled."
+      "status": "initialized",
+      "created_at_utc": "2026-12-15T10:23:49+00:00"
     },
     {
       "episode_id": "WW2-018",

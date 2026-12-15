@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "episode_id": "WW2-017",
+  "episode_dir": "episodes/WW2-017_VT_Proximity_Fuze",
+  "timeline_mode": "semantic_anchors",
+  "audio_mode": "brian_in_runner",
+  "thumbnail_file": "production_inputs/WW2-017/thumbnail_A.png",
+  "scene_files": {
+    "scene_01": "production_inputs/WW2-017/scene_01.png",
+    "scene_02": "production_inputs/WW2-017/scene_02.png",
+    "scene_03": "production_inputs/WW2-017/scene_03.png",
+    "scene_04": "production_inputs/WW2-017/scene_04.png",
+    "scene_05": "production_inputs/WW2-017/scene_05.png",
+    "scene_06": "production_inputs/WW2-017/scene_06.png",
+    "scene_07": "production_inputs/WW2-017/scene_07.png",
+    "scene_08": "production_inputs/WW2-017/scene_08.png",
+    "scene_09": "production_inputs/WW2-017/scene_09.png",
+    "scene_10": "production_inputs/WW2-017/scene_10.png",
+    "scene_11": "production_inputs/WW2-017/scene_11.png",
+    "scene_12": "production_inputs/WW2-017/scene_12.png"
+  },
+  "input_sha256": {
+    "episodes/WW2-017_VT_Proximity_Fuze/02_script/narration.txt": "d3b2a4aa9b68f26b3205b9afef7b16a3ad2c9e0966ee9e7d7dbf69f0629feabf",
+    "episodes/WW2-017_VT_Proximity_Fuze/04_visuals/scenes_spec.json": "3075bf550191405da9443f90a8f221c8b76e0e967e2ba359443fc520bd15362f",
+    "episodes/WW2-017_VT_Proximity_Fuze/05_timeline/scene_map_plan.json": "d6c7c969481588ce80945f455804c8279b4cbcb58c26fa7959546cf84195fd53",
+    "episodes/WW2-017_VT_Proximity_Fuze/08_metadata/youtube_description.txt": "ccb77309b198f399b349a4bca9c0ffa76bc373ee038929293c39b89b0afead31",
+    "episodes/WW2-017_VT_Proximity_Fuze/08_metadata/youtube_tags.txt": "f926228f473609b3d365a6c2e553c4d72baa667deaa2ae81b2dfcd3c6672d6af",
+    "episodes/WW2-017_VT_Proximity_Fuze/08_metadata/youtube_title.txt": "bd36a3c4a71ac0adb48139e646bf9c970cbc198440b0544989d27b8a3fae83ed",
+    "production_inputs/WW2-017/scene_01.png": "d9d8a2ef2ad8a4e46c4f88eceae9bd34d8996397e0caff35c11c380762e5a2ca",
+    "production_inputs/WW2-017/scene_02.png": "4f0f34ef3fc8f8a67b305c1c011fa292ca3f215f164082ad5685f69ef808d70e",
+    "production_inputs/WW2-017/scene_03.png": "5626f12285c54d86aa9fccc90c6d55ff931637a0ebbadfa755858b5c159e9abf",
+    "production_inputs/WW2-017/scene_04.png": "5da0468aa0a628b74fb9ed9c00845ce6303f5b2484621e65a9517e9009fd9911",
+    "production_inputs/WW2-017/scene_05.png": "a7c9f36c061eecda070b6f6b90dbcfd4c60715d49d76a8d9d45b8031a8774643",
+    "production_inputs/WW2-017/scene_06.png": "eda4f266c73f56af333eb60e8a0f899b4fdfb9cf99d0b9f1d0dbba4bb6684e08",
+    "production_inputs/WW2-017/scene_07.png": "f3f7d514f3531d0089a0921ddd2f78620b33623ce19ac690e337e0c78d1ceab9",
+    "production_inputs/WW2-017/scene_08.png": "b7529366f5af48194f103369239ea20a7ac1e996135344e26ed46c7fbd42eecc",
+    "production_inputs/WW2-017/scene_09.png": "677ada7e45435681fe18ccadcfb039fb504519849f9f0dbf0f33cfab449be0e2",
+    "production_inputs/WW2-017/scene_10.png": "05cc590ca48cd53b7871edbd0532598d535fb9155bebac6dc1f114ecab38e36d",
+    "production_inputs/WW2-017/scene_11.png": "de412409f5463bfe5eac349be4f2699b5e6715414e301c5f6aaf514466e017a8",
+    "production_inputs/WW2-017/scene_12.png": "4572e8d99e5e79b916649edbadbccb609d7c6fa8a2de6eba1445a10518c3b349",
+    "production_inputs/WW2-017/thumbnail_A.png": "80cbc18384ffed1d825e193ec053a9ff1ac86c133345b9e2c752e268ff68887a"
+  }
+}

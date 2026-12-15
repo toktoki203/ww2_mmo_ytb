@@ -1,0 +1,26 @@
+{
+  "episode_id": "WW2-017",
+  "title": "Secret Radio Fuze: How WWII Air Defense Changed",
+  "updated_at_utc": "2026-12-15T10:23:49+00:00",
+  "stages": {
+    "competitor_research": "pending",
+    "historical_research": "sources_compared",
+    "fact_check": "complete",
+    "scriptwriting": "prepared",
+    "script_qc": "pass_15596_characters",
+    "audio_generation_or_intake": "pending",
+    "audio_qc": "pending",
+    "subtitle_alignment": "pending",
+    "storyboard_and_visuals": "12_native_1080p_grayscale_checked",
+    "video_render_preview": "pending",
+    "video_render_final": "pending",
+    "thumbnail_and_metadata": "prepared",
+    "final_qc": "pending",
+    "user_approval": "public_render_artifacts_and_verified_youtube_schedule_authorized",
+    "youtube_upload": "not_started"
+  },
+  "youtube_target_channel": "know_about_history",
+  "blockers": [],
+  "target_publish_at_utc": "2026-12-18T20:00:00Z",
+  "target_publish_vn": "2026-12-19 03:00 ICT"
+}

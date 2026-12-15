@@ -1,0 +1,101 @@
+{
+  "episode_id": "WW2-017",
+  "beats": [
+    {
+      "name": "Ardennes winter and civilians",
+      "anchor": "In December nineteen forty-four, victory in Europe seemed closer than it had at any earlier point in the war",
+      "scenes": [
+        "scene_01.png"
+      ],
+      "visual_rationale": "Editorial illustration, not archival footage or a literal depiction of a particular person or incident."
+    },
+    {
+      "name": "Museum display of a closed historical object",
+      "anchor": "The idea behind proximity fuzes did not suddenly appear during the Battle of the Bulge",
+      "scenes": [
+        "scene_02.png"
+      ],
+      "visual_rationale": "Editorial illustration, not archival footage or a literal depiction of a particular person or incident."
+    },
+    {
+      "name": "Wartime researchers meeting",
+      "anchor": "British researchers were already investigating proximity concepts before the United States entered the war",
+      "scenes": [
+        "scene_03.png"
+      ],
+      "visual_rationale": "Editorial illustration, not archival footage or a literal depiction of a particular person or incident."
+    },
+    {
+      "name": "Laboratory staff reviewing records",
+      "anchor": "The next challenge was proving that an invention could live up to its promise",
+      "scenes": [
+        "scene_04.png"
+      ],
+      "visual_rationale": "Editorial illustration, not archival footage or a literal depiction of a particular person or incident."
+    },
+    {
+      "name": "Factory workers at benches",
+      "anchor": "Even a dependable experimental object would have had limited influence if only a handful could be made",
+      "scenes": [
+        "scene_05.png"
+      ],
+      "visual_rationale": "Editorial illustration, not archival footage or a literal depiction of a particular person or incident."
+    },
+    {
+      "name": "Sailors looking across the sea",
+      "anchor": "The United States Navy was among the earliest military users of the radio proximity fuze",
+      "scenes": [
+        "scene_06.png"
+      ],
+      "visual_rationale": "Editorial illustration, not archival footage or a literal depiction of a particular person or incident."
+    },
+    {
+      "name": "British civil-defense street scene",
+      "anchor": "By nineteen forty-four, another threat was confronting Britain",
+      "scenes": [
+        "scene_07.png"
+      ],
+      "visual_rationale": "Editorial illustration, not archival footage or a literal depiction of a particular person or incident."
+    },
+    {
+      "name": "Storage depot and sealed crates",
+      "anchor": "A useful invention did not automatically become available everywhere",
+      "scenes": [
+        "scene_08.png"
+      ],
+      "visual_rationale": "Editorial illustration, not archival footage or a literal depiction of a particular person or incident."
+    },
+    {
+      "name": "Winter landscape of the Ardennes",
+      "anchor": "The winter of nineteen forty-four brought the story back to the land war",
+      "scenes": [
+        "scene_09.png"
+      ],
+      "visual_rationale": "Editorial illustration, not archival footage or a literal depiction of a particular person or incident."
+    },
+    {
+      "name": "Civilians with belongings at the roadside",
+      "anchor": "There is a temptation in the history of military technology to explain a famous victory through a famous invention",
+      "scenes": [
+        "scene_10.png"
+      ],
+      "visual_rationale": "Editorial illustration, not archival footage or a literal depiction of a particular person or incident."
+    },
+    {
+      "name": "Damaged buildings and rebuilding",
+      "anchor": "By January nineteen forty-five, the German offensive had been defeated",
+      "scenes": [
+        "scene_11.png"
+      ],
+      "visual_rationale": "Editorial illustration, not archival footage or a literal depiction of a particular person or incident."
+    },
+    {
+      "name": "Museum gallery and exhibits",
+      "anchor": "The story did not end when the secret became public",
+      "scenes": [
+        "scene_12.png"
+      ],
+      "visual_rationale": "Editorial illustration, not archival footage or a literal depiction of a particular person or incident."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# Source register
+- Johns Hopkins Applied Physics Laboratory, [History](https://www.jhuapl.edu/about/history), [Merle A. Tuve](https://www.jhuapl.edu/about/people/merle-tuve), and [People, Places, and History](https://www.jhuapl.edu/about/history/people-and-places): program origins, institution, staff and photographs.
+- Naval History and Heritage Command, [Antiaircraft Action Summary](https://www.history.navy.mil/content/history/nhhc/research/library/online-reading-room/title-list-alphabetically/a/antiaircraft-action-summary.html): official wartime report documenting early naval use and air-defense context. The narration uses the month only because Navy sources differ by one day on the Helena account.
+- Smithsonian, [archival object record](https://www.si.edu/object/nasm_A19940233000): museum context and wartime development history.
+- U.S. Army, [Battle of the Bulge Ends](https://www.army.mil/article/15949/battle_of_the_bulge_ends_25_january_1945): campaign chronology. Technology was a contributing factor, not a standalone cause of victory.
+- Internal editorial and fact-check notes compare British flying-bomb defense across institutional accounts; use a qualitative claim without attributing all results to one development.
