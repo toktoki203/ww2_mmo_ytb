@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "episode_id": "WW2-016",
+  "decision": "PASS",
+  "reviewer": "Antigravity WW2 Producer Agent (verified visuals, thumbnail, 3 rendered frames, audio QC, subtitles)",
+  "reviewed_at_utc": "2026-12-15T03:57:56Z",
+  "video_sha256": "30ce166e732196826e248c3e8f6001d8bbf395263d0639092bd0c41ad8fa66ee",
+  "thumbnail_sha256": "8c14304aac5baff92909aff9f3f9edaabe5b40139ceef422f23d7b3b33ac6aa6",
+  "build_manifest_sha256": "304f5cc31ba70cdfe17a9f0cd044cf29c3196543578b33c1cdc50a8b962c509b",
+  "frames": {
+    "01_start": "5023c5f60793925d6bbcc4517694f494474bc777c6fb07b02554fbec1e89e3f7",
+    "03_mid": "d5f9770c69e2969dd28ec38e0403be5021cd096ff3df615a79b2d5c4c339628a",
+    "05_end": "d6b9f82876124915e817e0569792575ccc0035890841216d12fc0dddd1c83293"
+  },
+  "checks": {
+    "visual_content": true,
+    "subtitle_readability": true,
+    "subtitle_sync": true,
+    "semantic_alignment": true,
+    "motion_playback": true,
+    "audio_listening": true,
+    "historical_accuracy": true,
+    "thumbnail": true
+  }
+}

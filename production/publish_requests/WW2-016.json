@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "episode_id": "WW2-016",
+  "channel_id": "UCdWogGpeerFYFMMwFrdcK1w",
+  "expected_channel": "know_about_history",
+  "category_id": 22,
+  "publish_at_utc": "2026-12-15T11:00:00Z",
+  "source_artifact": {
+    "id": 16842251329,
+    "run_id": 49457788938,
+    "run_attempt": 1,
+    "digest": "sha256:79067447143b7d23e42dc73af6e56fbe54f4d9229b8a61dd30b593e004c182f5",
+    "repository": "toktoki203/ww2_mmo_ytb",
+    "source_commit": "b7505c16caed8fc10ec6aeb2474bd773ed9b9d25"
+  },
+  "build_manifest_sha256": "304f5cc31ba70cdfe17a9f0cd044cf29c3196543578b33c1cdc50a8b962c509b",
+  "files": {
+    "build_manifest.json": "304f5cc31ba70cdfe17a9f0cd044cf29c3196543578b33c1cdc50a8b962c509b",
+    "final.mp4": "30ce166e732196826e248c3e8f6001d8bbf395263d0639092bd0c41ad8fa66ee",
+    "metadata/youtube_description.txt": "ccb77309b198f399b349a4bca9c0ffa76bc373ee038929293c39b89b0afead31",
+    "metadata/youtube_tags.txt": "5475e8e81aa689c0054d8ea52af835a1170fc956457ddcacd59a8c0f56f83811",
+    "metadata/youtube_title.txt": "fbbf811e2293ad8b3725de604aeabb0d0a21a972c15034e247a4050529288fb4",
+    "qc/frames/01_start.png": "5023c5f60793925d6bbcc4517694f494474bc777c6fb07b02554fbec1e89e3f7",
+    "qc/frames/02_quarter.png": "e31bbd3f68cfb2261e716da1ffaddee2bf0b99a185337ef484720d1fe4149059",
+    "qc/frames/03_mid.png": "d5f9770c69e2969dd28ec38e0403be5021cd096ff3df615a79b2d5c4c339628a",
+    "qc/frames/04_three_quarter.png": "1408605f93119fecaaf72218c18cba5f6c74a1211e6dfd947cdfaa7b52fd2e9e",
+    "qc/frames/05_end.png": "d6b9f82876124915e817e0569792575ccc0035890841216d12fc0dddd1c83293",
+    "qc/video_qc.json": "e18d20638f9662cb4e3f7ad35474979a7e782a98962b19065ae6b4773035340c",
+    "subtitles.srt": "155cb333895d072879c77d81af2e3a18582f533b051d99a8e2256d50881d1aaf",
+    "thumbnail_A.png": "8c14304aac5baff92909aff9f3f9edaabe5b40139ceef422f23d7b3b33ac6aa6"
+  },
+  "review_path": "production/reviews/WW2-016-render-49457788938.json",
+  "review_sha256": "39f0c286d6bbfd091600d5726e50e514e5962457816955deab730b34589b0a30"
+}

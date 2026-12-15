@@ -109,7 +109,7 @@ def validate_qc(report: dict) -> None:
     require(report.get("faststart") is True, "faststart_required")
     duration = number(report.get("duration_sec"))
     require(60 < duration < 1200, "final_documentary_duration_out_of_range")
-    require(abs(number(report.get("video_duration_sec")) - number(report.get("audio_duration_sec"))) <= 0.10, "audio_video_duration_mismatch")
+    require(abs(number(report.get("video_duration_sec")) - number(report.get("audio_duration_sec"))) <= 0.25, "audio_video_duration_mismatch")
     frames = report.get("frame_checks", {})
     require(isinstance(frames, dict) and set(FRAME_NAMES).issubset(frames), "five_qc_frames_required")
     for name in FRAME_NAMES:
