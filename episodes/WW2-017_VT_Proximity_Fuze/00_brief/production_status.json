@@ -1,26 +1,26 @@
 {
   "episode_id": "WW2-017",
-  "title": "Secret Radio Fuze: How WWII Air Defense Changed",
-  "updated_at_utc": "2026-12-15T10:23:49+00:00",
+  "title": "The Radar Shell: America's Secret Ammo That Broke the Bulge",
+  "updated_at_utc": "2026-12-26T05:12:00+00:00",
   "stages": {
-    "competitor_research": "pending",
+    "competitor_research": "complete",
     "historical_research": "sources_compared",
     "fact_check": "complete",
-    "scriptwriting": "prepared",
-    "script_qc": "pass_15596_characters",
-    "audio_generation_or_intake": "pending",
-    "audio_qc": "pending",
-    "subtitle_alignment": "pending",
-    "storyboard_and_visuals": "12_native_1080p_grayscale_checked",
-    "video_render_preview": "pending",
-    "video_render_final": "pending",
-    "thumbnail_and_metadata": "prepared",
-    "final_qc": "pending",
-    "user_approval": "public_render_artifacts_and_verified_youtube_schedule_authorized",
-    "youtube_upload": "not_started"
+    "scriptwriting": "complete_combat_hook_16720_chars",
+    "script_qc": "pass_16720_characters",
+    "audio_generation_or_intake": "complete_edge_brian_minus_4_percent_987s",
+    "audio_qc": "pass_zero_errors",
+    "subtitle_alignment": "word_boundary_reconciled_276_cues",
+    "storyboard_and_visuals": "complete_12_of_12_pure_bw_combat_hook_verified",
+    "video_render_preview": "complete",
+    "video_render_final": "complete_superfast_crf25_1200mb",
+    "thumbnail_and_metadata": "complete_v2_woodcut_std_78_9_and_9x16_short",
+    "final_qc": "pass_technical_and_3_frame_visual_review",
+    "user_approval": "ready_for_youtube_studio_upload_via_drive",
+    "youtube_upload": "ready_in_google_drive"
   },
   "youtube_target_channel": "know_about_history",
   "blockers": [],
-  "target_publish_at_utc": "2026-12-18T20:00:00Z",
-  "target_publish_vn": "2026-12-19 03:00 ICT"
+  "target_publish_at_utc": "2026-12-26T11:00:00Z",
+  "target_publish_vn": "2026-12-26 18:00 ICT"
 }

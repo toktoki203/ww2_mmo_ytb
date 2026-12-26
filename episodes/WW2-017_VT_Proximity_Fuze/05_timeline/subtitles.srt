@@ -1,0 +1,1319 @@
+1
+00:00:00,100 --> 00:00:03,772
+In the freezing fog of December
+eighteenth, nineteen forty-four,
+
+2
+00:00:03,863 --> 00:00:08,023
+more than two hundred thousand German
+soldiers and hundreds of armored vehicles
+
+3
+00:00:08,043 --> 00:00:11,285
+were driving through the Ardennes
+forest toward the Allied lines.
+
+4
+00:00:11,665 --> 00:00:15,863
+Heavy cloud cover had grounded nearly
+every American fighter and bomber in
+
+5
+00:00:15,883 --> 00:00:16,665
+Western Europe.
+
+6
+00:00:17,042 --> 00:00:21,710
+German infantry columns advanced down
+narrow winter roads believing the overcast
+
+7
+00:00:21,730 --> 00:00:24,100
+sky had blinded the Allied war machine.
+
+8
+00:00:24,477 --> 00:00:28,904
+Then, without warning, American artillery
+shells began exploding seventy feet
+
+9
+00:00:28,930 --> 00:00:32,934
+above the treetops, raining jagged
+steel down through the pine canopy and
+
+10
+00:00:32,954 --> 00:00:34,738
+straight into open foxholes.
+
+11
+00:00:35,115 --> 00:00:38,553
+No forward observer could see
+through the fog to time those bursts.
+
+12
+00:00:38,930 --> 00:00:43,103
+No mechanical clock inside the shells
+had been set to the exact fraction of a
+
+13
+00:00:43,123 --> 00:00:43,723
+second.
+
+14
+00:00:43,943 --> 00:00:48,246
+Hidden inside the plastic nose cone of
+each American shell was a miniature radio
+
+15
+00:00:48,266 --> 00:00:51,222
+radar station no larger
+than a pint milk bottle.
+
+16
+00:00:51,600 --> 00:00:54,764
+It broadcast radio waves ahead
+of the speeding projectile,
+
+17
+00:00:54,816 --> 00:00:57,433
+listened for the echo bouncing
+off the frozen ground,
+
+18
+00:00:57,524 --> 00:01:00,167
+and detonated the warhead
+at the exact lethal height.
+
+19
+00:01:00,545 --> 00:01:02,967
+Eleven days later, General George S.
+
+20
+00:01:03,045 --> 00:01:06,827
+Patton wrote to the Chief of Army Ordnance
+calling the secret weapon the funny
+
+21
+00:01:06,847 --> 00:01:10,336
+fuze, describing its effect on
+German troops as devastating.
+
+22
+00:01:10,714 --> 00:01:14,783
+Yet the hardest question behind that
+weapon was not how it broke an offensive in
+
+23
+00:01:14,803 --> 00:01:15,403
+the snow.
+
+24
+00:01:15,623 --> 00:01:20,160
+It was how American and British engineers
+ever made fragile glass radio tubes
+
+25
+00:01:20,180 --> 00:01:24,047
+survive the twenty-thousand-G shock
+of being fired from a heavy cannon.
+
+26
+00:01:24,425 --> 00:01:29,001
+To understand why Allied commanders
+treated this tiny nose cone as a secret
+
+27
+00:01:29,021 --> 00:01:33,402
+rivaling the atomic bomb, you have to go
+back to the desperate skies of nineteen
+
+28
+00:01:33,422 --> 00:01:34,022
+forty.
+
+29
+00:01:34,217 --> 00:01:37,784
+During the Battle of Britain, German
+bombers pounded British ports,
+
+30
+00:01:37,888 --> 00:01:42,400
+airfields, and cities while anti-aircraft
+gunners on the ground fired tens of
+
+31
+00:01:42,420 --> 00:01:44,282
+thousands of shells into the dark.
+
+32
+00:01:44,659 --> 00:01:48,949
+Even with early radar guiding the guns,
+hitting a moving aircraft miles in the
+
+33
+00:01:48,969 --> 00:01:53,058
+air with a conventional shell was an
+almost impossible geometry problem.
+
+34
+00:01:54,122 --> 00:01:58,862
+Standard anti-aircraft ammunition
+relied on mechanical clockwork fuzes.
+
+35
+00:01:59,241 --> 00:02:03,401
+Before loading a shell, a crewman twisted
+a dial on the nose to set how many
+
+36
+00:02:03,421 --> 00:02:05,582
+seconds it should fly before exploding.
+
+37
+00:02:05,960 --> 00:02:09,931
+If the gunners misjudged the bomber's
+altitude by just two hundred feet,
+
+38
+00:02:10,153 --> 00:02:13,825
+or if the pilot banked slightly
+during the shell's ten-second flight,
+
+39
+00:02:13,955 --> 00:02:16,950
+the explosion went off
+harmlessly in empty sky.
+
+40
+00:02:17,327 --> 00:02:21,734
+Wartime British calculations showed that
+conventional heavy anti-aircraft guns
+
+41
+00:02:21,754 --> 00:02:25,927
+needed an average of more than two thousand
+rounds to bring down a single enemy
+
+42
+00:02:25,947 --> 00:02:26,547
+aircraft.
+
+43
+00:02:26,924 --> 00:02:29,046
+At sea, the problem was even deadlier.
+
+44
+00:02:29,424 --> 00:02:33,674
+Fast dive bombers and torpedo planes could
+plunge through a warship's curtain of
+
+45
+00:02:33,694 --> 00:02:38,609
+fire in seconds, sinking cruisers and
+carriers before mechanical fuzes could be
+
+46
+00:02:38,629 --> 00:02:39,424
+recalculated.
+
+47
+00:02:39,801 --> 00:02:43,674
+What military planners dreamed of was
+a shell that did not need to touch its
+
+48
+00:02:43,694 --> 00:02:46,155
+target and did not rely
+on human guesswork.
+
+49
+00:02:46,533 --> 00:02:50,218
+They wanted a shell that could sense
+when it passed within lethal range of an
+
+50
+00:02:50,244 --> 00:02:54,215
+aircraft wing or a patch of ground
+and detonate itself automatically.
+
+51
+00:02:54,593 --> 00:02:59,352
+British physicists led by William Butement
+began sketching radio-based proximity
+
+52
+00:02:59,372 --> 00:03:02,522
+concepts before the United
+States even entered the war.
+
+53
+00:03:02,900 --> 00:03:06,786
+By the autumn of nineteen forty, the
+famous Tizard Mission carried Britain's
+
+54
+00:03:06,806 --> 00:03:10,973
+most closely guarded technical secrets
+across the Atlantic to Washington,
+
+55
+00:03:11,038 --> 00:03:14,723
+including early laboratory
+notes on a radio proximity fuze.
+
+56
+00:03:15,101 --> 00:03:18,948
+In the United States, the challenge
+fell to the National Defense Research
+
+57
+00:03:18,968 --> 00:03:21,806
+Committee and a determined
+physicist named Merle Tuve,
+
+58
+00:03:21,976 --> 00:03:22,913
+head of Section T.
+
+59
+00:03:23,291 --> 00:03:27,620
+In March nineteen forty-two, his growing
+team established the Applied Physics
+
+60
+00:03:27,640 --> 00:03:31,500
+Laboratory at Johns Hopkins
+University in Silver Spring,
+
+61
+00:03:31,520 --> 00:03:32,120
+Maryland.
+
+62
+00:03:32,405 --> 00:03:35,921
+Their official cover name for the
+device was the Variable Time fuze,
+
+63
+00:03:35,960 --> 00:03:40,745
+or V T fuze, a deliberately dull label
+meant to make spies think it was merely
+
+64
+00:03:40,765 --> 00:03:42,327
+an improved clockwork timer.
+
+65
+00:03:43,368 --> 00:03:46,929
+In reality, Tuve and his engineers
+were trying to solve one of the most
+
+66
+00:03:46,949 --> 00:03:50,647
+unforgiving mechanical problems in
+the history of weapons engineering.
+
+67
+00:03:51,026 --> 00:03:55,147
+A standard glass vacuum tube from a
+living-room radio would shatter if you
+
+68
+00:03:55,167 --> 00:03:57,029
+dropped it onto a hardwood floor.
+
+69
+00:03:57,406 --> 00:04:01,821
+Now imagine cramming four or five
+vacuum tubes, a radio transmitter,
+
+70
+00:04:01,977 --> 00:04:06,788
+a receiver, an amplifier, a power
+supply, and an explosive detonator into a
+
+71
+00:04:06,808 --> 00:04:11,521
+hollow cone three inches wide, then
+firing it out of a five-inch naval cannon.
+
+72
+00:04:11,899 --> 00:04:16,098
+The instant the propellant ignited, the
+shell accelerated from zero to more than
+
+73
+00:04:16,118 --> 00:04:20,473
+two thousand feet per second inside a
+gun barrel in a few thousandths of a
+
+74
+00:04:20,492 --> 00:04:21,093
+second.
+
+75
+00:04:21,313 --> 00:04:26,332
+That launch subjected every microscopic
+wire and glass filament inside the fuze
+
+76
+00:04:26,352 --> 00:04:30,277
+to twenty thousand times the force of
+gravity, while rifling grooves spun the
+
+77
+00:04:30,297 --> 00:04:33,188
+shell at nearly five hundred
+revolutions per second.
+
+78
+00:04:33,565 --> 00:04:34,828
+Early tests were humbling.
+
+79
+00:04:35,206 --> 00:04:40,056
+Engineers fired experimental glass tubes
+vertically from smoothbore mortars into
+
+80
+00:04:40,076 --> 00:04:44,092
+a muddy Maryland farm field, then dug
+through the dirt with shovels to recover
+
+81
+00:04:44,112 --> 00:04:45,987
+the wreckage and study what had snapped.
+
+82
+00:04:46,365 --> 00:04:48,266
+Almost everything failed at first.
+
+83
+00:04:48,644 --> 00:04:50,857
+Filaments tore loose under acceleration.
+
+84
+00:04:51,235 --> 00:04:53,865
+Solder joints sheared
+under centrifugal force.
+
+85
+00:04:54,242 --> 00:04:57,758
+Even ordinary dry-cell batteries
+presented a fatal flaw:
+
+86
+00:04:57,836 --> 00:05:01,762
+they lost their charge while sitting
+in humid Pacific ammunition lockers for
+
+87
+00:05:01,782 --> 00:05:05,720
+months, meaning a shell might turn out
+to be a dud the moment a ship came under
+
+88
+00:05:05,740 --> 00:05:06,340
+attack.
+
+89
+00:05:06,521 --> 00:05:09,073
+Breakthroughs came one
+stubborn piece at a time.
+
+90
+00:05:09,451 --> 00:05:13,149
+Working closely with commercial
+electronics makers like Sylvania,
+
+91
+00:05:13,201 --> 00:05:17,654
+R C A, and Crosley, engineers redesigned
+vacuum tubes from the ground up,
+
+92
+00:05:17,771 --> 00:05:21,605
+shrinking them to the size of a thumbnail,
+bracing their internal grids with
+
+93
+00:05:21,625 --> 00:05:26,618
+mica spacers, and potting the entire
+circuit in hot microcrystalline wax so no
+
+94
+00:05:26,638 --> 00:05:28,800
+component could vibrate loose at launch.
+
+95
+00:05:29,854 --> 00:05:32,927
+The battery problem produced
+an even cleverer invention:
+
+96
+00:05:33,005 --> 00:05:34,255
+the wet reserve battery.
+
+97
+00:05:34,635 --> 00:05:37,578
+Instead of storing a live
+battery inside the shell,
+
+98
+00:05:37,695 --> 00:05:42,245
+engineers stacked dry zinc and carbon
+plates around a tiny glass vial filled
+
+99
+00:05:42,265 --> 00:05:43,437
+with liquid electrolyte.
+
+100
+00:05:43,814 --> 00:05:47,135
+While the shell sat in a ship's
+magazine for months or years,
+
+101
+00:05:47,161 --> 00:05:51,633
+the battery was completely dead and could
+never drain or trigger an accidental
+
+102
+00:05:51,653 --> 00:05:52,330
+explosion.
+
+103
+00:05:52,708 --> 00:05:56,672
+The instant the cannon fired, the
+violent setback force shattered the glass
+
+104
+00:05:56,692 --> 00:05:57,292
+vial.
+
+105
+00:05:57,512 --> 00:06:00,742
+As the shell spun at five
+hundred rotations per second,
+
+106
+00:06:00,794 --> 00:06:04,693
+centrifugal force flung the liquid
+electrolyte outward across the stacked
+
+107
+00:06:04,713 --> 00:06:08,755
+plates, switching the miniature radio
+station on in less than half a second of
+
+108
+00:06:08,775 --> 00:06:09,375
+flight.
+
+109
+00:06:09,557 --> 00:06:11,067
+Safety remained an obsession.
+
+110
+00:06:11,445 --> 00:06:16,008
+Nobody wanted a radar shell detonating
+ten feet outside the muzzle of a friendly
+
+111
+00:06:16,028 --> 00:06:19,010
+ship's gun because it picked
+up the echo of its own warship.
+
+112
+00:06:19,387 --> 00:06:24,094
+Engineers added a tiny centrifugal switch
+and mercury safety mechanism that kept
+
+113
+00:06:24,114 --> 00:06:28,130
+the detonator electrically disconnected
+until the shell had spun hundreds of
+
+114
+00:06:28,150 --> 00:06:30,885
+times and cleared the ship
+by several hundred yards.
+
+115
+00:06:31,262 --> 00:06:35,383
+Only then did the nose cone arm itself
+and begin broadcasting continuous
+
+116
+00:06:35,403 --> 00:06:38,150
+high-frequency radio
+waves into the sky ahead.
+
+117
+00:06:38,528 --> 00:06:41,223
+The physics of the detonation
+was elegantly simple.
+
+118
+00:06:41,601 --> 00:06:45,787
+As the shell screamed past an enemy
+aircraft, its radio waves bounced off the
+
+119
+00:06:45,807 --> 00:06:48,854
+metal fuselage and reflected
+back to the nose cone.
+
+120
+00:06:49,231 --> 00:06:52,122
+Because the shell and the plane
+were closing at high speed,
+
+121
+00:06:52,213 --> 00:06:55,976
+the reflected signal shifted in
+frequency through the Doppler effect.
+
+122
+00:06:56,354 --> 00:06:59,440
+Those returning waves interfered
+with the outgoing waves,
+
+123
+00:06:59,466 --> 00:07:03,359
+creating a pulsing beat frequency
+inside the fuze's amplifier.
+
+124
+00:07:03,736 --> 00:07:07,662
+When the shell passed within roughly
+seventy feet of the aircraft—the exact
+
+125
+00:07:07,682 --> 00:07:11,093
+radius where high-explosive steel
+fragments could shred wings,
+
+126
+00:07:11,184 --> 00:07:15,208
+fuel tanks, and engines—the pulse
+strength crossed a preset threshold,
+
+127
+00:07:15,247 --> 00:07:18,749
+triggered a miniature thyratron
+switch, and detonated the warhead.
+
+128
+00:07:19,820 --> 00:07:24,214
+By late nineteen forty-two, field trials
+off the Virginia coast aboard the light
+
+129
+00:07:24,234 --> 00:07:27,867
+cruiser U S S Cleveland
+stunned senior naval officers.
+
+130
+00:07:28,247 --> 00:07:33,135
+Gun crews fired V T shells at radio-controlled
+target drones weaving across the
+
+131
+00:07:33,155 --> 00:07:33,755
+sky.
+
+132
+00:07:33,963 --> 00:07:38,234
+Three drones were shredded in quick
+succession using just a handful of rounds.
+
+133
+00:07:38,611 --> 00:07:41,944
+Rear Admiral William Blandy,
+Chief of the Bureau of Ordnance,
+
+134
+00:07:41,984 --> 00:07:45,082
+immediately pushed the weapon
+into crash mass production,
+
+135
+00:07:45,148 --> 00:07:48,273
+and shipments were rushed under
+armed guard to the South Pacific.
+
+136
+00:07:48,650 --> 00:07:52,257
+The first combat test came in
+January nineteen forty-three,
+
+137
+00:07:52,296 --> 00:07:54,470
+off the contested waters of Guadalcanal.
+
+138
+00:07:54,848 --> 00:07:59,464
+The light cruiser U S S Helena was steaming
+through Japanese air territory when
+
+139
+00:07:59,484 --> 00:08:04,132
+four Aichi D3A Val dive
+bombers swooped down to attack.
+
+140
+00:08:04,510 --> 00:08:08,800
+The Helena's five-inch dual-purpose
+batteries opened fire with the new secret
+
+141
+00:08:08,820 --> 00:08:09,432
+ammunition.
+
+142
+00:08:09,809 --> 00:08:13,702
+On the very second salvo, a shell
+passed near one of the diving bombers,
+
+143
+00:08:13,767 --> 00:08:17,901
+triggered automatically in midair, and
+blew the aircraft apart in a flash of
+
+144
+00:08:17,921 --> 00:08:18,989
+smoke and debris.
+
+145
+00:08:19,366 --> 00:08:22,101
+Word spread quietly through
+fleet gunnery circles,
+
+146
+00:08:22,140 --> 00:08:25,531
+even though sailors were forbidden to
+know what lay inside the black-tipped
+
+147
+00:08:25,551 --> 00:08:26,151
+shells.
+
+148
+00:08:26,437 --> 00:08:30,362
+By nineteen forty-four, during the
+desperate kamikaze battles around the
+
+149
+00:08:30,382 --> 00:08:35,096
+Philippine Sea and Okinawa, the proximity
+fuze transformed naval air defense.
+
+150
+00:08:35,473 --> 00:08:40,076
+Navy operational studies later estimated
+that V T ammunition tripled the
+
+151
+00:08:40,096 --> 00:08:44,861
+effectiveness of five-inch anti-aircraft
+guns compared to mechanical time fuzes.
+
+152
+00:08:45,239 --> 00:08:50,141
+When dozens of suicide aircraft dove
+simultaneously at American carrier task
+
+153
+00:08:50,161 --> 00:08:54,640
+forces, those self-detonating radar
+shells formed an invisible wall of steel
+
+154
+00:08:54,666 --> 00:08:57,504
+that saved countless ships
+and thousands of sailors.
+
+155
+00:08:58,554 --> 00:09:03,404
+Yet for nearly two years, the proximity
+fuze carried one ironclad restriction
+
+156
+00:09:03,424 --> 00:09:08,268
+imposed by the Combined Chiefs of Staff:
+it could only be fired over open ocean,
+
+157
+00:09:08,528 --> 00:09:10,051
+never over enemy-held land.
+
+158
+00:09:10,431 --> 00:09:12,488
+The reason was stark strategic fear.
+
+159
+00:09:12,866 --> 00:09:15,275
+Every artillery shell
+has a small dud rate.
+
+160
+00:09:15,652 --> 00:09:21,121
+If even one unexploded V T shell buried
+itself intact in soft European soil,
+
+161
+00:09:21,212 --> 00:09:24,728
+German scientists would dissect
+the wax-potted radio circuit,
+
+162
+00:09:24,832 --> 00:09:28,790
+copy the design, and mount it in their
+own eighty-eight-millimeter flak guns.
+
+163
+00:09:29,168 --> 00:09:34,122
+In nineteen forty-three and forty-four,
+thousands of American B-17s and British
+
+164
+00:09:34,142 --> 00:09:37,762
+Lancasters were flying daylight
+and night raids deep into Germany.
+
+165
+00:09:38,139 --> 00:09:42,944
+Giving the Luftwaffe proximity fuzes
+could have multiplied Allied bomber losses
+
+166
+00:09:43,022 --> 00:09:45,639
+overnight and crippled the
+air campaign over Europe.
+
+167
+00:09:46,017 --> 00:09:50,223
+That iron rule bent for the first time
+in the summer of nineteen forty-four,
+
+168
+00:09:50,314 --> 00:09:54,012
+when Adolf Hitler unleashed his first
+vengeance weapon against London.
+
+169
+00:09:54,389 --> 00:09:58,914
+Starting in June, pulse-jet V-1 flying
+bombs roared across the English Channel
+
+170
+00:09:58,934 --> 00:09:59,702
+day and night.
+
+171
+00:10:00,080 --> 00:10:03,790
+Flying at nearly four hundred
+miles per hour at low altitude,
+
+172
+00:10:03,869 --> 00:10:08,341
+the unmanned buzz bombs were too fast
+for many fighters to catch easily and too
+
+173
+00:10:08,361 --> 00:10:11,655
+small for traditional
+clockwork flak to hit reliably.
+
+174
+00:10:12,033 --> 00:10:16,408
+Allied air defense commanders realized
+they had a rare geographic advantage:
+
+175
+00:10:16,447 --> 00:10:20,593
+they could reposition hundreds of heavy
+anti-aircraft guns along the southern
+
+176
+00:10:20,613 --> 00:10:24,422
+coast of England so that nearly every
+shell missed over the Channel fell
+
+177
+00:10:24,442 --> 00:10:27,775
+harmlessly into the sea,
+safely out of German reach.
+
+178
+00:10:28,152 --> 00:10:32,703
+There, British and American batteries
+combined three revolutionary technologies
+
+179
+00:10:32,723 --> 00:10:34,793
+into a single automated kill chain.
+
+180
+00:10:35,171 --> 00:10:40,046
+The American S C R five-eighty-four
+microwave radar tracked each incoming
+
+181
+00:10:40,066 --> 00:10:41,551
+V-1 automatically.
+
+182
+00:10:41,928 --> 00:10:46,869
+It fed continuous range and speed data
+into the Bell Labs M9 electrical gun
+
+183
+00:10:46,889 --> 00:10:50,991
+director, an analog computer that
+aimed the cannons without human delay.
+
+184
+00:10:51,369 --> 00:10:53,973
+And the guns fired V T proximity shells.
+
+185
+00:10:55,048 --> 00:10:57,822
+The results transformed the
+battle for southern England.
+
+186
+00:10:58,201 --> 00:11:00,727
+In the opening weeks of the V-1 campaign,
+
+187
+00:11:00,818 --> 00:11:05,298
+anti-aircraft guns destroyed roughly
+seventeen percent of the flying bombs
+
+188
+00:11:05,324 --> 00:11:06,600
+entering their coastal belt.
+
+189
+00:11:06,977 --> 00:11:11,280
+Once the radar-directed batteries switched
+to proximity fuzes and refined their
+
+190
+00:11:11,300 --> 00:11:16,020
+fire control, interception rates climbed
+steeply week by week—reaching sixty
+
+191
+00:11:16,040 --> 00:11:20,356
+percent, then seventy percent, and
+peaking at nearly seventy-nine percent of
+
+192
+00:11:20,376 --> 00:11:24,900
+engaged targets during the final week
+of the main V-1 offensive in August
+
+193
+00:11:24,920 --> 00:11:26,170
+nineteen forty-four.
+
+194
+00:11:26,548 --> 00:11:31,293
+On one remarkable Sunday in late August,
+coastal gunners shot down sixty-eight
+
+195
+00:11:31,313 --> 00:11:33,787
+of seventy V-1s that crossed their sector.
+
+196
+00:11:34,165 --> 00:11:38,533
+Still, Allied commanders held back from
+releasing the weapon to ground artillery
+
+197
+00:11:38,553 --> 00:11:39,660
+in France and Belgium.
+
+198
+00:11:40,037 --> 00:11:43,279
+That hesitation ended abruptly
+on December sixteenth,
+
+199
+00:11:43,370 --> 00:11:47,719
+nineteen forty-four, when Germany launched
+its last great gamble in the West:
+
+200
+00:11:47,850 --> 00:11:51,691
+the Ardennes Counteroffensive, known
+to history as the Battle of the Bulge.
+
+201
+00:11:52,068 --> 00:11:56,384
+Under a blanket of freezing fog and
+low clouds that kept Allied tactical
+
+202
+00:11:56,404 --> 00:12:00,694
+airpower grounded, three German armies
+smashed into thinly held American
+
+203
+00:12:00,714 --> 00:12:02,980
+divisions across Belgium and Luxembourg.
+
+204
+00:12:03,357 --> 00:12:07,504
+Outnumbered units were encircled at
+Bastogne and battered along the Elsenborn
+
+205
+00:12:07,524 --> 00:12:08,124
+Ridge.
+
+206
+00:12:08,253 --> 00:12:12,608
+Ground commanders desperately needed a
+force multiplier that did not depend on
+
+207
+00:12:12,628 --> 00:12:13,514
+clear skies.
+
+208
+00:12:13,891 --> 00:12:18,103
+Recognizing that the front line could
+break if German infantry kept advancing
+
+209
+00:12:18,123 --> 00:12:21,892
+through the forests unhindered, the
+Combined Chiefs of Staff authorized the
+
+210
+00:12:21,912 --> 00:12:25,857
+emergency release of V T
+artillery shells for land combat,
+
+211
+00:12:25,948 --> 00:12:27,511
+effective December eighteenth.
+
+212
+00:12:28,574 --> 00:12:32,499
+The effect on the battlefield was
+immediate and terrifying for the attacking
+
+213
+00:12:32,519 --> 00:12:33,119
+Wehrmacht.
+
+214
+00:12:33,407 --> 00:12:38,290
+Before the proximity fuze, an infantryman
+caught under artillery fire could dive
+
+215
+00:12:38,316 --> 00:12:43,192
+into a shallow foxhole or take shelter
+behind a ridge and survive unless a shell
+
+216
+00:12:43,212 --> 00:12:45,399
+landed almost directly on top of him.
+
+217
+00:12:45,777 --> 00:12:50,652
+Conventional impact shells buried their
+noses in mud or deep winter snow before
+
+218
+00:12:50,672 --> 00:12:53,810
+exploding, directing much of
+their blast upward into the air.
+
+219
+00:12:54,188 --> 00:12:57,378
+Airbursts had always been the
+deadliest form of artillery,
+
+220
+00:12:57,404 --> 00:13:02,274
+but timing a mechanical fuze to explode
+precisely fifty to seventy feet above
+
+221
+00:13:02,300 --> 00:13:06,545
+uneven hills and trees in darkness
+or fog was nearly impossible.
+
+222
+00:13:06,922 --> 00:13:10,412
+The V T fuze changed the
+geometry of survival overnight.
+
+223
+00:13:10,790 --> 00:13:13,869
+Fired from standard
+one-hundred-five-millimeter and
+
+224
+00:13:13,889 --> 00:13:16,936
+one-hundred-fifty-five-millimeter
+American howitzers,
+
+225
+00:13:17,001 --> 00:13:21,278
+the radar-guided shells read the frozen
+ground or treetops beneath them and
+
+226
+00:13:21,298 --> 00:13:24,878
+detonated automatically at
+optimal height, regardless of fog,
+
+227
+00:13:25,308 --> 00:13:27,287
+snowstorms, or midnight darkness.
+
+228
+00:13:27,665 --> 00:13:31,506
+High-velocity steel fragments
+sprayed downward in a lethal cone,
+
+229
+00:13:31,636 --> 00:13:35,191
+shredding exposed German assault
+teams, silencing mortar pits,
+
+230
+00:13:35,295 --> 00:13:38,290
+and punching straight into
+open foxholes and trenches.
+
+231
+00:13:38,667 --> 00:13:41,636
+Even thick snowdrifts could
+no longer cushion the blast,
+
+232
+00:13:41,688 --> 00:13:43,732
+because the shells never touched the snow.
+
+233
+00:13:44,110 --> 00:13:47,300
+Along the northern shoulder of
+the Bulge at Elsenborn Ridge,
+
+234
+00:13:47,469 --> 00:13:49,969
+and around the besieged
+perimeter of Bastogne,
+
+235
+00:13:50,086 --> 00:13:54,897
+American artillery battalions poured
+thousands of V T rounds onto massed German
+
+236
+00:13:54,917 --> 00:13:56,506
+infantry trying to break through.
+
+237
+00:13:56,883 --> 00:14:01,069
+Captured German prisoners later told
+Allied interrogators they believed the
+
+238
+00:14:01,089 --> 00:14:05,803
+Americans had unveiled a terrifying
+new poison gas or automatic super-gun,
+
+239
+00:14:05,881 --> 00:14:09,227
+because they could find no shelter
+anywhere under the winter sky.
+
+240
+00:14:09,605 --> 00:14:13,530
+General Patton's December twenty-ninth
+letter to Army Ordnance summed up the
+
+241
+00:14:13,550 --> 00:14:17,580
+tactical shock: the new shell, he
+wrote, had achieved devastating results
+
+242
+00:14:17,600 --> 00:14:20,672
+against German troops caught in
+the open and in wooded cover,
+
+243
+00:14:20,998 --> 00:14:24,982
+and he believed it would force armies
+to rethink infantry tactics completely.
+
+244
+00:14:26,052 --> 00:14:30,056
+Behind those dramatic weeks in the snow
+stood an industrial effort almost as
+
+245
+00:14:30,076 --> 00:14:32,094
+extraordinary as the physics itself.
+
+246
+00:14:32,473 --> 00:14:36,802
+By the end of the Second World War, more
+than one hundred ten American companies
+
+247
+00:14:36,822 --> 00:14:41,008
+and roughly two hundred factories had
+produced twenty-two million proximity
+
+248
+00:14:41,028 --> 00:14:41,628
+fuzes.
+
+249
+00:14:41,979 --> 00:14:45,546
+The total program cost approached
+one billion wartime dollars,
+
+250
+00:14:45,572 --> 00:14:49,524
+making it one of the most expensive and
+closely guarded research projects of the
+
+251
+00:14:49,544 --> 00:14:54,823
+entire conflict, second in secrecy and
+scale only to the Manhattan Project and
+
+252
+00:14:54,843 --> 00:14:56,419
+wartime radar development.
+
+253
+00:14:56,796 --> 00:15:00,917
+Much of that precision assembly was
+carried out by tens of thousands of factory
+
+254
+00:15:00,937 --> 00:15:05,383
+workers, a large share of them women
+who spent long shifts under magnifying
+
+255
+00:15:05,403 --> 00:15:09,771
+lamps soldering microscopic filaments
+and inspecting miniature glass tubes
+
+256
+00:15:09,791 --> 00:15:13,242
+without ever being told what the
+finished cylinders actually did.
+
+257
+00:15:13,619 --> 00:15:17,382
+They knew only that a single loose
+wire could cost lives overseas,
+
+258
+00:15:17,421 --> 00:15:20,937
+and that strict secrecy surrounded
+every crate leaving the plant.
+
+259
+00:15:21,314 --> 00:15:25,670
+Historians are careful not to claim that
+any single device won the Battle of the
+
+260
+00:15:25,690 --> 00:15:28,333
+Bulge or the Second World War on its own.
+
+261
+00:15:28,710 --> 00:15:33,000
+American infantrymen holding frozen
+crossroads, tank crews counterattacking
+
+262
+00:15:33,020 --> 00:15:36,367
+through deep snow, British radar
+operators along the Channel,
+
+263
+00:15:36,471 --> 00:15:40,865
+and naval gunners standing watch under
+kamikaze skies all carried the decisive
+
+264
+00:15:40,885 --> 00:15:41,485
+burden.
+
+265
+00:15:41,666 --> 00:15:46,320
+Yet the Variable Time proximity fuze
+multiplied the effectiveness of every gun
+
+266
+00:15:46,340 --> 00:15:47,421
+barrel that fired it.
+
+267
+00:15:47,799 --> 00:15:51,406
+In the Pacific, it helped keep the
+fleet afloat against massed air attack.
+
+268
+00:15:51,783 --> 00:15:55,156
+Over southern England, it broke the
+back of the V-1 buzz bomb threat.
+
+269
+00:15:55,533 --> 00:15:59,446
+And in the fog-choked forests of the
+Ardennes, it stripped attacking armies of
+
+270
+00:15:59,466 --> 00:16:01,888
+the cover of darkness,
+weather, and trenches.
+
+271
+00:16:02,265 --> 00:16:07,115
+When the war ended and the secret was
+finally declassified in September nineteen
+
+272
+00:16:07,135 --> 00:16:11,438
+forty-five, the public learned for the
+first time why Allied shells had seemed
+
+273
+00:16:11,458 --> 00:16:13,867
+to hunt their targets
+with uncanny precision.
+
+274
+00:16:14,244 --> 00:16:18,899
+A five-inch cone of wax, copper, and
+ruggedized glass tubes—engineered to
+
+275
+00:16:18,919 --> 00:16:23,612
+survive twenty thousand Gs in the dark
+barrel of a cannon—had turned ordinary
+
+276
+00:16:23,632 --> 00:16:27,317
+artillery into the world's first
+mass-produced smart munition.

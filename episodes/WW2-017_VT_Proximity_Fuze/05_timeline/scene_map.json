@@ -1,0 +1,446 @@
+{
+  "episode_id": "WW2-017",
+  "shots": [
+    {
+      "shot_id": 1,
+      "start_sec": 0.0,
+      "end_sec": 5.5,
+      "asset": "04_visuals/scene_01.png",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_id": 2,
+      "start_sec": 5.5,
+      "end_sec": 11.0,
+      "asset": "04_visuals/scene_12.png",
+      "motion": "pan_right"
+    },
+    {
+      "shot_id": 3,
+      "start_sec": 11.0,
+      "end_sec": 16.5,
+      "asset": "04_visuals/scene_01.png",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_id": 4,
+      "start_sec": 16.5,
+      "end_sec": 22.5,
+      "asset": "04_visuals/scene_02.png",
+      "motion": "pan_left"
+    },
+    {
+      "shot_id": 5,
+      "start_sec": 22.5,
+      "end_sec": 28.5,
+      "asset": "04_visuals/scene_12.png",
+      "motion": "zoom_in_slow"
+    },
+    {
+      "shot_id": 6,
+      "start_sec": 28.5,
+      "end_sec": 34.5,
+      "asset": "04_visuals/scene_02.png",
+      "motion": "pan_up_right"
+    },
+    {
+      "shot_id": 7,
+      "start_sec": 34.5,
+      "end_sec": 40.5,
+      "asset": "04_visuals/scene_01.png",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_id": 8,
+      "start_sec": 40.5,
+      "end_sec": 46.5,
+      "asset": "04_visuals/scene_02.png",
+      "motion": "pan_right"
+    },
+    {
+      "shot_id": 9,
+      "start_sec": 46.5,
+      "end_sec": 63.75,
+      "asset": "04_visuals/scene_07.png",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_id": 10,
+      "start_sec": 63.75,
+      "end_sec": 81.0,
+      "asset": "04_visuals/scene_03.png",
+      "motion": "pan_left"
+    },
+    {
+      "shot_id": 11,
+      "start_sec": 81.0,
+      "end_sec": 98.25,
+      "asset": "04_visuals/scene_04.png",
+      "motion": "zoom_in_slow"
+    },
+    {
+      "shot_id": 12,
+      "start_sec": 98.25,
+      "end_sec": 115.5,
+      "asset": "04_visuals/scene_07.png",
+      "motion": "pan_up_right"
+    },
+    {
+      "shot_id": 13,
+      "start_sec": 115.5,
+      "end_sec": 132.75,
+      "asset": "04_visuals/scene_03.png",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_id": 14,
+      "start_sec": 132.75,
+      "end_sec": 150.0,
+      "asset": "04_visuals/scene_02.png",
+      "motion": "pan_right"
+    },
+    {
+      "shot_id": 15,
+      "start_sec": 150.0,
+      "end_sec": 166.667,
+      "asset": "04_visuals/scene_03.png",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_id": 16,
+      "start_sec": 166.667,
+      "end_sec": 183.333,
+      "asset": "04_visuals/scene_02.png",
+      "motion": "pan_left"
+    },
+    {
+      "shot_id": 17,
+      "start_sec": 183.333,
+      "end_sec": 200.0,
+      "asset": "04_visuals/scene_04.png",
+      "motion": "zoom_in_slow"
+    },
+    {
+      "shot_id": 18,
+      "start_sec": 200.0,
+      "end_sec": 216.667,
+      "asset": "04_visuals/scene_02.png",
+      "motion": "pan_up_right"
+    },
+    {
+      "shot_id": 19,
+      "start_sec": 216.667,
+      "end_sec": 233.333,
+      "asset": "04_visuals/scene_05.png",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_id": 20,
+      "start_sec": 233.333,
+      "end_sec": 250.0,
+      "asset": "04_visuals/scene_02.png",
+      "motion": "pan_right"
+    },
+    {
+      "shot_id": 21,
+      "start_sec": 250.0,
+      "end_sec": 266.667,
+      "asset": "04_visuals/scene_03.png",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_id": 22,
+      "start_sec": 266.667,
+      "end_sec": 283.333,
+      "asset": "04_visuals/scene_02.png",
+      "motion": "pan_left"
+    },
+    {
+      "shot_id": 23,
+      "start_sec": 283.333,
+      "end_sec": 300.0,
+      "asset": "04_visuals/scene_04.png",
+      "motion": "zoom_in_slow"
+    },
+    {
+      "shot_id": 24,
+      "start_sec": 300.0,
+      "end_sec": 316.667,
+      "asset": "04_visuals/scene_12.png",
+      "motion": "pan_up_right"
+    },
+    {
+      "shot_id": 25,
+      "start_sec": 316.667,
+      "end_sec": 333.333,
+      "asset": "04_visuals/scene_02.png",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_id": 26,
+      "start_sec": 333.333,
+      "end_sec": 350.0,
+      "asset": "04_visuals/scene_05.png",
+      "motion": "pan_right"
+    },
+    {
+      "shot_id": 27,
+      "start_sec": 350.0,
+      "end_sec": 368.333,
+      "asset": "04_visuals/scene_06.png",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_id": 28,
+      "start_sec": 368.333,
+      "end_sec": 386.667,
+      "asset": "04_visuals/scene_12.png",
+      "motion": "pan_left"
+    },
+    {
+      "shot_id": 29,
+      "start_sec": 386.667,
+      "end_sec": 405.0,
+      "asset": "04_visuals/scene_06.png",
+      "motion": "zoom_in_slow"
+    },
+    {
+      "shot_id": 30,
+      "start_sec": 405.0,
+      "end_sec": 423.333,
+      "asset": "04_visuals/scene_02.png",
+      "motion": "pan_up_right"
+    },
+    {
+      "shot_id": 31,
+      "start_sec": 423.333,
+      "end_sec": 441.667,
+      "asset": "04_visuals/scene_06.png",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_id": 32,
+      "start_sec": 441.667,
+      "end_sec": 460.0,
+      "asset": "04_visuals/scene_12.png",
+      "motion": "pan_right"
+    },
+    {
+      "shot_id": 33,
+      "start_sec": 460.0,
+      "end_sec": 478.333,
+      "asset": "04_visuals/scene_08.png",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_id": 34,
+      "start_sec": 478.333,
+      "end_sec": 496.667,
+      "asset": "04_visuals/scene_06.png",
+      "motion": "pan_left"
+    },
+    {
+      "shot_id": 35,
+      "start_sec": 496.667,
+      "end_sec": 515.0,
+      "asset": "04_visuals/scene_12.png",
+      "motion": "zoom_in_slow"
+    },
+    {
+      "shot_id": 36,
+      "start_sec": 515.0,
+      "end_sec": 531.25,
+      "asset": "04_visuals/scene_08.png",
+      "motion": "pan_up_right"
+    },
+    {
+      "shot_id": 37,
+      "start_sec": 531.25,
+      "end_sec": 547.5,
+      "asset": "04_visuals/scene_07.png",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_id": 38,
+      "start_sec": 547.5,
+      "end_sec": 563.75,
+      "asset": "04_visuals/scene_02.png",
+      "motion": "pan_right"
+    },
+    {
+      "shot_id": 39,
+      "start_sec": 563.75,
+      "end_sec": 580.0,
+      "asset": "04_visuals/scene_12.png",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_id": 40,
+      "start_sec": 580.0,
+      "end_sec": 596.25,
+      "asset": "04_visuals/scene_07.png",
+      "motion": "pan_left"
+    },
+    {
+      "shot_id": 41,
+      "start_sec": 596.25,
+      "end_sec": 612.5,
+      "asset": "04_visuals/scene_12.png",
+      "motion": "zoom_in_slow"
+    },
+    {
+      "shot_id": 42,
+      "start_sec": 612.5,
+      "end_sec": 628.75,
+      "asset": "04_visuals/scene_08.png",
+      "motion": "pan_up_right"
+    },
+    {
+      "shot_id": 43,
+      "start_sec": 628.75,
+      "end_sec": 645.0,
+      "asset": "04_visuals/scene_07.png",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_id": 44,
+      "start_sec": 645.0,
+      "end_sec": 662.273,
+      "asset": "04_visuals/scene_09.png",
+      "motion": "pan_right"
+    },
+    {
+      "shot_id": 45,
+      "start_sec": 662.273,
+      "end_sec": 679.545,
+      "asset": "04_visuals/scene_01.png",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_id": 46,
+      "start_sec": 679.545,
+      "end_sec": 696.818,
+      "asset": "04_visuals/scene_10.png",
+      "motion": "pan_left"
+    },
+    {
+      "shot_id": 47,
+      "start_sec": 696.818,
+      "end_sec": 714.091,
+      "asset": "04_visuals/scene_12.png",
+      "motion": "zoom_in_slow"
+    },
+    {
+      "shot_id": 48,
+      "start_sec": 714.091,
+      "end_sec": 731.364,
+      "asset": "04_visuals/scene_01.png",
+      "motion": "pan_up_right"
+    },
+    {
+      "shot_id": 49,
+      "start_sec": 731.364,
+      "end_sec": 748.636,
+      "asset": "04_visuals/scene_11.png",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_id": 50,
+      "start_sec": 748.636,
+      "end_sec": 765.909,
+      "asset": "04_visuals/scene_01.png",
+      "motion": "pan_right"
+    },
+    {
+      "shot_id": 51,
+      "start_sec": 765.909,
+      "end_sec": 783.182,
+      "asset": "04_visuals/scene_12.png",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_id": 52,
+      "start_sec": 783.182,
+      "end_sec": 800.455,
+      "asset": "04_visuals/scene_09.png",
+      "motion": "pan_left"
+    },
+    {
+      "shot_id": 53,
+      "start_sec": 800.455,
+      "end_sec": 817.727,
+      "asset": "04_visuals/scene_01.png",
+      "motion": "zoom_in_slow"
+    },
+    {
+      "shot_id": 54,
+      "start_sec": 817.727,
+      "end_sec": 835.0,
+      "asset": "04_visuals/scene_10.png",
+      "motion": "pan_up_right"
+    },
+    {
+      "shot_id": 55,
+      "start_sec": 835.0,
+      "end_sec": 851.974,
+      "asset": "04_visuals/scene_05.png",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_id": 56,
+      "start_sec": 851.974,
+      "end_sec": 868.948,
+      "asset": "04_visuals/scene_08.png",
+      "motion": "pan_right"
+    },
+    {
+      "shot_id": 57,
+      "start_sec": 868.948,
+      "end_sec": 885.923,
+      "asset": "04_visuals/scene_05.png",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_id": 58,
+      "start_sec": 885.923,
+      "end_sec": 902.897,
+      "asset": "04_visuals/scene_02.png",
+      "motion": "pan_left"
+    },
+    {
+      "shot_id": 59,
+      "start_sec": 902.897,
+      "end_sec": 919.871,
+      "asset": "04_visuals/scene_06.png",
+      "motion": "zoom_in_slow"
+    },
+    {
+      "shot_id": 60,
+      "start_sec": 919.871,
+      "end_sec": 936.845,
+      "asset": "04_visuals/scene_01.png",
+      "motion": "pan_up_right"
+    },
+    {
+      "shot_id": 61,
+      "start_sec": 936.845,
+      "end_sec": 953.82,
+      "asset": "04_visuals/scene_12.png",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_id": 62,
+      "start_sec": 953.82,
+      "end_sec": 970.794,
+      "asset": "04_visuals/scene_02.png",
+      "motion": "pan_right"
+    },
+    {
+      "shot_id": 63,
+      "start_sec": 970.794,
+      "end_sec": 987.768,
+      "asset": "04_visuals/scene_12.png",
+      "motion": "zoom_out"
+    }
+  ]
+}
